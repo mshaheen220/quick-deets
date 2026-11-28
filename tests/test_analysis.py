@@ -210,6 +210,12 @@ def test_existing_fixtures_have_no_plate_name(analyzed):
     assert analyzed[1]["plate_name"] == {"name": None, "marker": False}
 
 
+def test_supertack_marker_is_cryogrip():
+    r = run("; PLATE_TYPE = Supertack Plate\n")
+    assert r["plate"] == {"kind": "cryogrip", "label": "CryoGrip", "raw": "Supertack Plate",
+                          "recognized": True, "source": "marker"}
+
+
 def test_unrendered_placeholder_is_unrecognized():
     # If the placeholder isn't expanded (e.g. pasted into the wrong field)
     r = run("; PLATE_TYPE = {curr_bed_type}\n")
@@ -226,6 +232,9 @@ def test_no_plate_info():
     ("Smooth PEI Plate", "smooth"),
     ("Cool Plate", "cryogrip"),
     ("cool plate", "cryogrip"),
+    ("Supertack Plate", "cryogrip"),
+    ("SuperTack Plate", "cryogrip"),
+    ("Cool Plate (SuperTack)", "cryogrip"),
     ("Engineering Plate", "unknown"),
     ("Textured Cool Plate", "unknown"),
     ("", "none"),

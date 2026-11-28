@@ -16,7 +16,10 @@ PLATE_NAMES = {
     "textured pei plate": "textured",
     "high temp plate": "smooth",  # Orca's internal name for the smooth PEI plate
     "smooth pei plate": "smooth",
-    "cool plate": "cryogrip",  # BIQU CryoGrip Pro Glacier is sliced as "Cool Plate"
+    # BIQU CryoGrip Pro Glacier: Orca's "Cool Plate (SuperTack)" bed type, written as "Supertack Plate"
+    "supertack plate": "cryogrip",
+    "cool plate (supertack)": "cryogrip",
+    "cool plate": "cryogrip",  # earlier choice for the CryoGrip, kept so older slices still match
 }
 
 

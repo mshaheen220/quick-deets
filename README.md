@@ -58,7 +58,7 @@ QuickDeets also reads `curr_bed_type` from the config block that Orca writes at 
 |---|---|
 | Textured PEI Plate | Textured |
 | High Temp Plate, Smooth PEI Plate | Smooth |
-| Cool Plate | CryoGrip (for the BIQU CryoGrip Pro Glacier) |
+| Supertack Plate ("Cool Plate (SuperTack)" in Orca), Cool Plate | CryoGrip (for the BIQU CryoGrip Pro Glacier) |
 | anything else | the raw Orca name, with an **unrecognized** badge |
 
 ### Things that should already be on

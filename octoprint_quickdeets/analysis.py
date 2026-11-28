@@ -30,7 +30,7 @@ from . import plates
 
 #: Bump whenever the shape or meaning of the analysis result changes. Cached
 #: results with a different version are discarded and the file is re-analyzed.
-ANALYZER_VERSION = 4
+ANALYZER_VERSION = 5
 
 _FLOAT = r"[-+]?\d*\.?\d+"
 _M73_RE = re.compile(r"^M73\b(?=.*\bP(?P<p>" + _FLOAT + r"))?(?=.*\bR(?P<r>" + _FLOAT + r"))?", re.I)
