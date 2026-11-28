@@ -7,6 +7,7 @@ QuickDeets adds a **QuickDeets** tab and a compact sidebar panel to OctoPrint. T
 | **Layer** | Current layer of total layers, plus the current Z height |
 | **Time left** | Time remaining for the whole print. Uses the slicer's own estimate (`M73` lines) when the file has them, otherwise OctoPrint's estimate. |
 | **Next color swap** | Countdown to the next filament change (`M600`, or a tool-changing `T` command), the layer it happens on, the color to load, and how many swaps are left. Shows **Swap now** while the printer is waiting for filament. |
+| **Color swaps** | Every color change in the file, in order: the color, the layer, your swap message, and when it happens. Before printing, times count from the start of the print. During a print, they count down from now, finished swaps get a ✓, and the one the printer is waiting on is marked **now**. Hidden for single-color prints. |
 | **Build plate** | Which plate the gcode was sliced for: **Smooth**, **Textured** or **CryoGrip** |
 | **Objects** | The objects on the plate, by name. Several objects with the same name are shown once with a count, e.g. `sack collar (2)` |
 

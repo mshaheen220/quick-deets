@@ -133,7 +133,7 @@ QuickDeets.registerField({
 
 - `tone` is one of `ok`, `info`, `warn`, `alert`, `muted`. It sets the card's colored edge.
 - `swatch` is an optional CSS color shown as a dot.
-- `list` is an optional array of strings. The tab card shows it as a bulleted list instead of `value`; the sidebar still shows `value`, so keep that a one-line summary. The Objects field uses this.
+- `list` is an optional array of strings, or of `{text, swatch, cls}` objects for per-row color dots and styling. The tab card shows it as a bulleted list instead of `value`; the sidebar still shows `value`, so keep that a one-line summary. The Objects field uses this.
 - `cls` is an optional extra CSS class.
 - If `render` throws, that card shows "?" instead of breaking the page.
 

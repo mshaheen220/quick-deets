@@ -17,7 +17,7 @@
                 <span class="badge qd-badge" data-bind="visible: badge, text: badge"></span>
             </div>
             <ul class="qd-card-list" data-bind="visible: list.length, foreach: list">
-                <li data-bind="text: $data"></li>
+                <li data-bind="css: cls"><span class="qd-swatch" aria-hidden="true" data-bind="visible: swatch, style: {backgroundColor: swatch}"></span><span data-bind="text: text"></span></li>
             </ul>
             <div class="qd-card-sub" data-bind="text: sub, visible: sub"></div>
         </div>

@@ -116,6 +116,31 @@ class LiveJob:
         done = total if state == "done" else (bisect_left(offs, pos) if pos else 0)
         remaining = total - done
         awaiting = bool(self.awaiting_swap and state in ("printing", "paused") and done > 0)
+        now_left = remaining_at(a, pos or 0)
+
+        def eta(ev):
+            """(seconds from now until this swap, source)"""
+            swap_left = remaining_at(a, ev["offset"])
+            if now_left is not None and swap_left is not None:
+                return int(round(max(now_left - swap_left, 0.0))), "slicer"
+            if octo_left is not None and a.get("size"):
+                # no M73 in file: scale OctoPrint's estimate by the byte distance
+                left_bytes = max(a["size"] - (pos or 0), 1)
+                return int(round(octo_left * (ev["offset"] - (pos or 0)) / left_bytes)), "approx"
+            return None, "none"
+
+        # Every swap in the file, in order. status: done | now | upcoming
+        listing = []
+        for i, ev in enumerate(events):
+            if awaiting and i == done - 1:
+                status, in_s, source = "now", 0, None
+            elif i < done:
+                status, in_s, source = "done", None, None
+            else:
+                status = "upcoming"
+                in_s, source = eta(ev)
+            listing.append(dict(_swap_info(ev), index=i + 1, status=status, in_s=in_s, source=source))
+
         result = {
             "total": total,
             "remaining": remaining,
@@ -123,25 +148,13 @@ class LiveJob:
             # the swap the printer is waiting on right now (what to load)
             "current": _swap_info(events[done - 1]) if awaiting else None,
             "next": None,
+            "events": listing,
         }
-        if remaining <= 0 or state == "done":
-            return result
-
-        ev = events[done]
-        now_left = remaining_at(a, pos or 0)
-        swap_left = remaining_at(a, ev["offset"])
-        if now_left is not None and swap_left is not None:
-            eta, source = max(now_left - swap_left, 0.0), "slicer"
-        elif octo_left is not None and a.get("size"):
-            # no M73 in file: scale OctoPrint's estimate by the byte distance
-            left_bytes = max(a["size"] - (pos or 0), 1)
-            eta, source = octo_left * (ev["offset"] - (pos or 0)) / left_bytes, "approx"
-        else:
-            eta, source = None, "none"
-
-        result["next"] = dict(
-            _swap_info(ev), in_s=int(round(eta)) if eta is not None else None, source=source
-        )
+        if remaining > 0 and state != "done":
+            nxt = listing[done]
+            result["next"] = dict(
+                _swap_info(events[done]), in_s=nxt["in_s"], source=nxt["source"]
+            )
         return result
 
 

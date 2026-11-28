@@ -44,8 +44,8 @@
      * @param {number} [f.order]   sort order (lower first), default 100
      * @param {boolean} [f.sidebar] also show in the compact sidebar panel
      * @param {function} f.render  (snapshot) => {value, sub?, badge?, tone?, swatch?, list?} or null to hide
-     *        list: array of strings; the tab card shows them as a list instead of `value`
-     *              (the sidebar still shows `value`, so keep it a short summary)
+     *        list: array of strings or {text, swatch?, cls?}; the tab card shows them as a list
+     *              instead of `value` (the sidebar still shows `value`, so keep it a short summary)
      *        tone: "ok" | "warn" | "alert" | "muted" | "info"
      */
     function registerField(f) {
@@ -122,6 +122,39 @@
                 badge: w.remaining + " left",
                 swatch: n.colour,
                 tone: n.in_s !== null && n.in_s < 300 ? "warn" : undefined
+            };
+        }
+    });
+
+    registerField({
+        id: "swaplist",
+        label: "Color swaps",
+        icon: "fa-solid fa-list-ol",
+        order: 35,
+        sidebar: false,
+        render: function (s) {
+            var w = s.swaps || {};
+            var events = w.events || [];
+            if (!events.length) return null; // single colour: the Next color swap card already says so
+            var idle = s.state === "idle";
+            return {
+                value: events.length + " swaps",
+                sub: idle ? "times are from the start of the print" : "",
+                list: events.map(function (e) {
+                    var when;
+                    if (e.status === "done") when = "done";
+                    else if (e.status === "now") when = "now";
+                    else if (e.in_s === null || e.in_s === undefined) when = "";
+                    else when = (idle ? "at " : "in ") + fmtDuration(e.in_s) + (e.source === "approx" ? " (approx)" : "");
+                    var bits = ["Layer " + e.layer];
+                    if (e.message) bits.push(e.message);
+                    if (when) bits.push(when);
+                    return {
+                        text: (e.status === "done" ? "✓ " : "") + bits.join(" · "),
+                        swatch: e.colour,
+                        cls: "qd-swap-" + e.status
+                    };
+                })
             };
         }
     });
@@ -214,7 +247,11 @@
                         sub: r.sub || "",
                         badge: r.badge || "",
                         swatch: r.swatch || "",
-                        list: r.list || [],
+                        list: (r.list || []).map(function (item) {
+                            return typeof item === "string"
+                                ? { text: item, swatch: "", cls: "" }
+                                : { text: item.text, swatch: item.swatch || "", cls: item.cls || "" };
+                        }),
                         css: ["qd-card", "qd-field-" + f.id, r.tone ? "qd-tone-" + r.tone : "", r.cls || ""].join(" ")
                     };
                 })

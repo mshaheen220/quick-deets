@@ -118,3 +118,44 @@ def test_remaining_at_interpolates():
     assert tracker.remaining_at(a, 250) == pytest.approx(30)
     assert tracker.remaining_at(a, 300) == 0
     assert tracker.remaining_at({"time": {}}, 10) is None
+
+
+def test_swap_list_through_a_print(cat):
+    job = tracker.LiveJob("cat.gcode", analysis=cat)
+    ev1, ev2 = cat["swaps"]["events"]
+
+    def listing(**kw):
+        return job.snapshot(**kw)["swaps"]["events"]
+
+    idle = listing(state="idle")
+    assert [(e["index"], e["layer"], e["colour"], e["status"]) for e in idle] == [
+        (1, 117, "#ff0000", "upcoming"), (2, 132, "#FFFFFF", "upcoming")]
+    assert 0 < idle[0]["in_s"] < idle[1]["in_s"]  # times from print start, increasing
+    assert idle[0]["message"] == "Change to Extruder 1"
+
+    job.on_swap_sent()
+    at_swap = listing(state="paused", filepos=line_end(cat, ev1["offset"]))
+    assert [e["status"] for e in at_swap] == ["now", "upcoming"]
+    assert at_swap[0]["in_s"] == 0 and at_swap[1]["in_s"] > 0
+
+    job.on_motion_sent()
+    after = listing(state="printing", filepos=line_end(cat, ev1["offset"]) + 100)
+    assert [e["status"] for e in after] == ["done", "upcoming"]
+    assert after[0]["in_s"] is None
+
+    done = listing(state="done")
+    assert [e["status"] for e in done] == ["done", "done"]
+
+
+def test_swap_list_empty_for_single_colour():
+    a = analysis.analyze_file(str(FIXTURES / "snowman_nose_single_textured.gcode"))
+    assert tracker.LiveJob("n.gcode", analysis=a).snapshot("idle")["swaps"]["events"] == []
+
+
+def test_four_swap_list_order():
+    a = analysis.analyze_file(str(FIXTURES / "ferrero_bases_4swaps_smooth.gcode"))
+    ev = tracker.LiveJob("f.gcode", analysis=a).snapshot("idle")["swaps"]["events"]
+    assert [e["layer"] for e in ev] == [40, 47, 66, 73]
+    assert [e["colour"] for e in ev] == ["#ae8301", "#6c4938", "#ae8301", "#6c4938"]
+    times = [e["in_s"] for e in ev]
+    assert times == sorted(times)

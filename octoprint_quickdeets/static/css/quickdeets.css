@@ -20,6 +20,11 @@
 .qd-card-sub { font-size: 12px; opacity: 0.8; margin-top: 2px; word-break: break-word; }
 .qd-badge { vertical-align: middle; font-size: 11px; margin-left: 4px; }
 .qd-card-list { margin: 6px 0 0 18px; font-size: 15px; font-weight: bold; line-height: 1.4; word-break: break-word; }
+.qd-field-swaplist { grid-column: span 2; }
+.qd-field-swaplist .qd-card-list { list-style: none; margin-left: 0; font-weight: normal; }
+.qd-field-swaplist .qd-card-list li { padding: 2px 0; }
+.qd-card-list li.qd-swap-done { opacity: 0.5; }
+.qd-card-list li.qd-swap-now { color: #b94a48; font-weight: bold; }
 
 .qd-swatch {
     display: inline-block; width: 0.8em; height: 0.8em; border-radius: 50%;
