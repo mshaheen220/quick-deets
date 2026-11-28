@@ -39,6 +39,7 @@ M104 S220 ; set nozzle temperature
 ;0.2
 G1 E-1.2 F2400
 G1 E1.2 F2400
+; printing object cat body id:0 copy 0
 M73 P8 R53
 M73 P9 R53
 ;LAYER_CHANGE
@@ -47,12 +48,14 @@ M73 P9 R53
 ;0.36
 G1 E-.84 F2400
 G1 X99.454 Y113.554 E-.36
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:0.52
 ;BEFORE_LAYER_CHANGE
 ;0.52
 G1 E-.84 F2400
 G1 X118.706 Y109.726 E-.08092
+; printing object cat body id:0 copy 0
 M73 P10 R53
 M73 P10 R52
 ;LAYER_CHANGE
@@ -61,12 +64,14 @@ M73 P10 R52
 ;0.68
 G1 E-.84 F2400
 G1 X109.017 Y112.67 E-.18328
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:0.84
 ;BEFORE_LAYER_CHANGE
 ;0.84
 G1 E-.84 F2400
 G1 X109.159 Y112.655 E-.11176
+; printing object cat body id:0 copy 0
 M73 P11 R52
 ;LAYER_CHANGE
 ;Z:1
@@ -74,12 +79,14 @@ M73 P11 R52
 ;1
 G1 E-.84 F2400
 G1 X109.159 Y112.655 E-.1048
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:1.16
 ;BEFORE_LAYER_CHANGE
 ;1.16
 G1 E-.84 F2400
 G1 X109.159 Y112.655 E-.09772
+; printing object cat body id:0 copy 0
 M73 P12 R52
 M73 P12 R51
 ;LAYER_CHANGE
@@ -88,12 +95,14 @@ M73 P12 R51
 ;1.32
 G1 E-.84 F2400
 G1 X109.159 Y112.655 E-.09054
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:1.48
 ;BEFORE_LAYER_CHANGE
 ;1.48
 G1 E-.84 F2400
 G1 X109.159 Y112.655 E-.0833
+; printing object cat body id:0 copy 0
 M73 P13 R51
 ;LAYER_CHANGE
 ;Z:1.64
@@ -101,12 +110,14 @@ M73 P13 R51
 ;1.64
 G1 E-.84 F2400
 G1 X109.159 Y112.655 E-.07601
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:1.8
 ;BEFORE_LAYER_CHANGE
 ;1.8
 G1 E-.84 F2400
 G1 X109.159 Y112.655 E-.0687
+; printing object cat body id:0 copy 0
 M73 P13 R50
 M73 P14 R50
 ;LAYER_CHANGE
@@ -115,12 +126,14 @@ M73 P14 R50
 ;1.96
 G1 E-.84 F2400
 G1 X109.159 Y112.655 E-.06137
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:2.12
 ;BEFORE_LAYER_CHANGE
 ;2.12
 G1 E-.84 F2400
 G1 X109.159 Y112.655 E-.05406
+; printing object cat body id:0 copy 0
 M73 P15 R50
 ;LAYER_CHANGE
 ;Z:2.28
@@ -128,6 +141,7 @@ M73 P15 R50
 ;2.28
 G1 E-.84 F2400
 G1 X109.159 Y112.655 E-.04677
+; printing object cat body id:0 copy 0
 M73 P15 R49
 ;LAYER_CHANGE
 ;Z:2.44
@@ -135,6 +149,7 @@ M73 P15 R49
 ;2.44
 G1 E-.84 F2400
 G1 X109.159 Y112.655 E-.03952
+; printing object cat body id:0 copy 0
 M73 P16 R49
 ;LAYER_CHANGE
 ;Z:2.6
@@ -142,18 +157,21 @@ M73 P16 R49
 ;2.6
 G1 E-.84 F2400
 G1 X109.159 Y112.655 E-.03232
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:2.76
 ;BEFORE_LAYER_CHANGE
 ;2.76
 G1 E-.84 F2400
 G1 X109.159 Y112.655 E-.02519
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:2.92
 ;BEFORE_LAYER_CHANGE
 ;2.92
 G1 E-.84 F2400
 G1 X108.563 Y112.551 E-.28991
+; printing object cat body id:0 copy 0
 M73 P17 R49
 M73 P17 R48
 ;LAYER_CHANGE
@@ -162,12 +180,14 @@ M73 P17 R48
 ;3.08
 G1 E-.84 F2400
 G1 X108.563 Y112.551 E-.28321
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:3.24
 ;BEFORE_LAYER_CHANGE
 ;3.24
 G1 E-.84 F2400
 G1 X108.563 Y112.551 E-.27654
+; printing object cat body id:0 copy 0
 M73 P18 R48
 ;LAYER_CHANGE
 ;Z:3.4
@@ -175,12 +195,14 @@ M73 P18 R48
 ;3.4
 G1 E-.84 F2400
 G1 X108.563 Y112.551 E-.26998
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:3.56
 ;BEFORE_LAYER_CHANGE
 ;3.56
 G1 E-.84 F2400
 G1 X108.563 Y112.551 E-.26351
+; printing object cat body id:0 copy 0
 M73 P18 R47
 M73 P19 R47
 ;LAYER_CHANGE
@@ -189,18 +211,21 @@ M73 P19 R47
 ;3.72
 G1 E-.84 F2400
 G1 X108.563 Y112.551 E-.2572
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:3.88
 ;BEFORE_LAYER_CHANGE
 ;3.88
 G1 E-.84 F2400
 G1 X108.563 Y112.551 E-.25105
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:4.04
 ;BEFORE_LAYER_CHANGE
 ;4.04
 G1 E-.84 F2400
 G1 X108.563 Y112.551 E-.24506
+; printing object cat body id:0 copy 0
 M73 P20 R47
 ;LAYER_CHANGE
 ;Z:4.2
@@ -208,6 +233,7 @@ M73 P20 R47
 ;4.2
 G1 E-.84 F2400
 G1 X108.563 Y112.551 E-.23924
+; printing object cat body id:0 copy 0
 M73 P20 R46
 ;LAYER_CHANGE
 ;Z:4.36
@@ -215,6 +241,7 @@ M73 P20 R46
 ;4.36
 G1 E-.84 F2400
 G1 X108.563 Y112.551 E-.23359
+; printing object cat body id:0 copy 0
 M73 P21 R46
 ;LAYER_CHANGE
 ;Z:4.52
@@ -222,12 +249,14 @@ M73 P21 R46
 ;4.52
 G1 E-.84 F2400
 G1 X108.563 Y112.551 E-.2281
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:4.68
 ;BEFORE_LAYER_CHANGE
 ;4.68
 G1 E-.84 F2400
 G1 X108.563 Y112.551 E-.22277
+; printing object cat body id:0 copy 0
 M73 P22 R46
 M73 P22 R45
 ;LAYER_CHANGE
@@ -236,12 +265,14 @@ M73 P22 R45
 ;4.84
 G1 E-.84 F2400
 G1 X108.563 Y112.551 E-.21761
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:5
 ;BEFORE_LAYER_CHANGE
 ;5
 G1 E-.84 F2400
 G1 X108.563 Y112.551 E-.21262
+; printing object cat body id:0 copy 0
 M73 P23 R45
 ;LAYER_CHANGE
 ;Z:5.16
@@ -249,12 +280,14 @@ M73 P23 R45
 ;5.16
 G1 E-.84 F2400
 G1 X108.563 Y112.551 E-.20779
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:5.32
 ;BEFORE_LAYER_CHANGE
 ;5.32
 G1 E-.84 F2400
 G1 X108.563 Y112.551 E-.20312
+; printing object cat body id:0 copy 0
 M73 P23 R44
 M73 P24 R44
 ;LAYER_CHANGE
@@ -263,12 +296,14 @@ M73 P24 R44
 ;5.48
 G1 E-1.07563 F2400
 G1 X110.762 Y111.301 E-.03422
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:5.64
 ;BEFORE_LAYER_CHANGE
 ;5.64
 G1 E-.84 F2400
 G1 X108.586 Y108.021 E-.36
+; printing object cat body id:0 copy 0
 M73 P25 R44
 ;LAYER_CHANGE
 ;Z:5.8
@@ -276,12 +311,14 @@ M73 P25 R44
 ;5.8
 G1 E-.84 F2400
 G1 X108.497 Y111.878 E-.36
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:5.96
 ;BEFORE_LAYER_CHANGE
 ;5.96
 G1 E-.88 F2400
 G1 X109.004 Y107.345 E-.11995
+; printing object cat body id:0 copy 0
 M73 P25 R43
 ;LAYER_CHANGE
 ;Z:6.12
@@ -289,6 +326,7 @@ M73 P25 R43
 ;6.12
 G1 E-.88 F2400
 G1 X108.998 Y107.183 E-.07166
+; printing object cat body id:0 copy 0
 M73 P26 R43
 ;LAYER_CHANGE
 ;Z:6.28
@@ -296,12 +334,14 @@ M73 P26 R43
 ;6.28
 G1 E-.88 F2400
 G1 X108.429 Y107.165 E-.25392
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:6.44
 ;BEFORE_LAYER_CHANGE
 ;6.44
 G1 E-.88 F2400
 G1 X108.581 Y106.948 E-.13154
+; printing object cat body id:0 copy 0
 M73 P27 R43
 M73 P27 R42
 ;LAYER_CHANGE
@@ -310,12 +350,14 @@ M73 P27 R42
 ;6.6
 G1 E-.88 F2400
 G1 X108.56 Y106.789 E-.07927
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:6.76
 ;BEFORE_LAYER_CHANGE
 ;6.76
 G1 E-.88 F2400
 G1 X108.178 Y106.747 E-.17107
+; printing object cat body id:0 copy 0
 M73 P28 R42
 ;LAYER_CHANGE
 ;Z:6.92
@@ -323,12 +365,14 @@ M73 P28 R42
 ;6.92
 G1 E-.88 F2400
 G1 X108.15 Y106.586 E-.11155
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:7.08
 ;BEFORE_LAYER_CHANGE
 ;7.08
 G1 E-.88 F2400
 G1 X107.763 Y106.58 E-.20568
+; printing object cat body id:0 copy 0
 M73 P28 R41
 M73 P29 R41
 ;LAYER_CHANGE
@@ -337,18 +381,21 @@ M73 P29 R41
 ;7.24
 G1 E-.88 F2400
 G1 X107.646 Y106.462 E-.18248
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:7.4
 ;BEFORE_LAYER_CHANGE
 ;7.4
 G1 E-.88 F2400
 G1 X107.276 Y106.487 E-.27308
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:7.56
 ;BEFORE_LAYER_CHANGE
 ;7.56
 G1 E-.88 F2400
 G1 X107.481 Y106.184 E-.09629
+; printing object cat body id:0 copy 0
 M73 P30 R41
 ;LAYER_CHANGE
 ;Z:7.72
@@ -356,6 +403,7 @@ M73 P30 R41
 ;7.72
 G1 E-.88 F2400
 G1 X107.263 Y106.121 E-.11141
+; printing object cat body id:0 copy 0
 M73 P30 R40
 ;LAYER_CHANGE
 ;Z:7.88
@@ -363,6 +411,7 @@ M73 P30 R40
 ;7.88
 G1 E-.88 F2400
 G1 X107.214 Y105.965 E-.04489
+; printing object cat body id:0 copy 0
 M73 P31 R40
 ;LAYER_CHANGE
 ;Z:8.04
@@ -370,6 +419,7 @@ M73 P31 R40
 ;8.04
 G1 E-.88 F2400
 G1 X98.734 Y112.863 E-.29023
+; printing object cat body id:0 copy 0
 M73 P32 R40
 ;LAYER_CHANGE
 ;Z:8.2
@@ -377,6 +427,7 @@ M73 P32 R40
 ;8.2
 G1 E-.84 F2400
 G1 X111.026 Y104.495 E-.25293
+; printing object cat body id:0 copy 0
 M73 P32 R39
 ;LAYER_CHANGE
 ;Z:8.36
@@ -384,6 +435,7 @@ M73 P32 R39
 ;8.36
 G1 E-.88 F2400
 G1 X98.641 Y112.602 E-.29809
+; printing object cat body id:0 copy 0
 M73 P33 R39
 ;LAYER_CHANGE
 ;Z:8.52
@@ -391,24 +443,28 @@ M73 P33 R39
 ;8.52
 G1 E-.88 F2400
 G1 X116.642 Y101.52 E-.25718
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:8.68
 ;BEFORE_LAYER_CHANGE
 ;8.68
 G1 E-.88 F2400
 G1 X116.503 Y101.449 E-.2202
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:8.84
 ;BEFORE_LAYER_CHANGE
 ;8.84
 G1 E-.88 F2400
 G1 X116.413 Y101.56 E-.24428
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:9
 ;BEFORE_LAYER_CHANGE
 ;9
 G1 E-.88 F2400
 G1 X100.457 Y103.883 E-.32
+; printing object cat body id:0 copy 0
 M73 P34 R39
 M73 P34 R38
 ;LAYER_CHANGE
@@ -417,24 +473,28 @@ M73 P34 R38
 ;9.16
 G1 E-.88 F2400
 G1 X100.853 Y103.507 E-.1722
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:9.32
 ;BEFORE_LAYER_CHANGE
 ;9.32
 G1 E-.88 F2400
 G1 X100.849 Y103.653 E-.28888
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:9.48
 ;BEFORE_LAYER_CHANGE
 ;9.48
 G1 E-.88 F2400
 G1 X101.322 Y103.185 E-.0973
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:9.64
 ;BEFORE_LAYER_CHANGE
 ;9.64
 G1 E-.88 F2400
 G1 X101.324 Y103.272 E-.19788
+; printing object cat body id:0 copy 0
 M73 P35 R38
 ;LAYER_CHANGE
 ;Z:9.8
@@ -442,18 +502,21 @@ M73 P35 R38
 ;9.8
 G1 E-.88 F2400
 G1 X100.092 Y105.087 E-.18193
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:9.96
 ;BEFORE_LAYER_CHANGE
 ;9.96
 G1 E-.88 F2400
 G1 X100.095 Y105.112 E-.09406
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:10.12
 ;BEFORE_LAYER_CHANGE
 ;10.12
 G1 E-.88 F2400
 G1 X100.382 Y104.638 E-.2131
+; printing object cat body id:0 copy 0
 M73 P35 R37
 ;LAYER_CHANGE
 ;Z:10.28
@@ -461,6 +524,7 @@ M73 P35 R37
 ;10.28
 G1 E-.88 F2400
 G1 X100.658 Y104.227 E-.29133
+; printing object cat body id:0 copy 0
 M73 P36 R37
 ;LAYER_CHANGE
 ;Z:10.44
@@ -468,24 +532,28 @@ M73 P36 R37
 ;10.44
 G1 E-.88 F2400
 G1 X100.948 Y103.837 E-.32
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:10.6
 ;BEFORE_LAYER_CHANGE
 ;10.6
 G1 E-.88 F2400
 G1 X103.66 Y101.384 E-.21915
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:10.76
 ;BEFORE_LAYER_CHANGE
 ;10.76
 G1 E-.88 F2400
 G1 X103.66 Y101.384 E-.10146
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:10.92
 ;BEFORE_LAYER_CHANGE
 ;10.92
 G1 E-.88 F2400
 G1 X104.278 Y101.034 E-.32
+; printing object cat body id:0 copy 0
 M73 P37 R37
 ;LAYER_CHANGE
 ;Z:11.08
@@ -493,12 +561,14 @@ M73 P37 R37
 ;11.08
 G1 E-.88 F2400
 G1 X104.392 Y100.966 E-.32
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:11.24
 ;BEFORE_LAYER_CHANGE
 ;11.24
 G1 E-.88 F2400
 G1 X104.493 Y100.905 E-.31842
+; printing object cat body id:0 copy 0
 M73 P37 R36
 ;LAYER_CHANGE
 ;Z:11.4
@@ -506,12 +576,14 @@ M73 P37 R36
 ;11.4
 G1 E-.88 F2400
 G1 X104.493 Y100.9 E-.2739
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:11.56
 ;BEFORE_LAYER_CHANGE
 ;11.56
 G1 E-.88 F2400
 G1 X104.492 Y100.894 E-.23095
+; printing object cat body id:0 copy 0
 M73 P38 R36
 ;LAYER_CHANGE
 ;Z:11.72
@@ -519,24 +591,28 @@ M73 P38 R36
 ;11.72
 G1 E-.88 F2400
 G1 X104.491 Y100.886 E-.18845
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:11.88
 ;BEFORE_LAYER_CHANGE
 ;11.88
 G1 E-.88 F2400
 G1 X119.23 Y114.861 E-.32
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:12.04
 ;BEFORE_LAYER_CHANGE
 ;12.04
 G1 E-.88 F2400
 G1 X119.18 Y115.043 E-.22832
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:12.2
 ;BEFORE_LAYER_CHANGE
 ;12.2
 G1 E-.88 F2400
 G1 X119.26 Y114.971 E-.2497
+; printing object cat body id:0 copy 0
 M73 P39 R36
 M73 P39 R35
 ;LAYER_CHANGE
@@ -545,24 +621,28 @@ M73 P39 R35
 ;12.36
 G1 E-.88 F2400
 G1 X119.268 Y115.042 E-.21152
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:12.52
 ;BEFORE_LAYER_CHANGE
 ;12.52
 G1 E-.88 F2400
 G1 X119.287 Y115.094 E-.17441
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:12.68
 ;BEFORE_LAYER_CHANGE
 ;12.68
 G1 E-.88 F2400
 G1 X119.502 Y114.734 E-.32
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:12.84
 ;BEFORE_LAYER_CHANGE
 ;12.84
 G1 E-.88 F2400
 G1 X119.305 Y115.243 E-.07671
+; printing object cat body id:0 copy 0
 M73 P40 R35
 ;LAYER_CHANGE
 ;Z:13
@@ -570,18 +650,21 @@ M73 P40 R35
 ;13
 G1 E-.88 F2400
 G1 X119.419 Y115.119 E-.1152
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:13.16
 ;BEFORE_LAYER_CHANGE
 ;13.16
 G1 E-.88 F2400
 G1 X119.971 Y106.92 E-.22592
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:13.32
 ;BEFORE_LAYER_CHANGE
 ;13.32
 G1 E-.88 F2400
 G1 X100.937 Y103.391 E-.32
+; printing object cat body id:0 copy 0
 M73 P40 R34
 ;LAYER_CHANGE
 ;Z:13.48
@@ -589,6 +672,7 @@ M73 P40 R34
 ;13.48
 G1 E-.88 F2400
 G1 X101.12 Y103.16 E-.32
+; printing object cat body id:0 copy 0
 M73 P41 R34
 ;LAYER_CHANGE
 ;Z:13.64
@@ -596,24 +680,28 @@ M73 P41 R34
 ;13.64
 G1 E-.88 F2400
 G1 X101.281 Y102.95 E-.32
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:13.8
 ;BEFORE_LAYER_CHANGE
 ;13.8
 G1 E-.88 F2400
 G1 X101.558 Y102.641 E-.2328
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:13.96
 ;BEFORE_LAYER_CHANGE
 ;13.96
 G1 E-.88 F2400
 G1 X101.556 Y102.607 E-.27988
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:14.12
 ;BEFORE_LAYER_CHANGE
 ;14.12
 G1 E-.88 F2400
 G1 X101.559 Y102.569 E-.31079
+; printing object cat body id:0 copy 0
 M73 P42 R34
 ;LAYER_CHANGE
 ;Z:14.28
@@ -621,12 +709,14 @@ M73 P42 R34
 ;14.28
 G1 E-.88 F2400
 G1 X101.825 Y102.3 E-.19204
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:14.44
 ;BEFORE_LAYER_CHANGE
 ;14.44
 G1 E-.88 F2400
 G1 X101.643 Y102.458 E-.32
+; printing object cat body id:0 copy 0
 M73 P42 R33
 ;LAYER_CHANGE
 ;Z:14.6
@@ -634,12 +724,14 @@ M73 P42 R33
 ;14.6
 G1 E-.88 F2400
 G1 X119.902 Y113.576 E-.16146
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:14.76
 ;BEFORE_LAYER_CHANGE
 ;14.76
 G1 E-.88 F2400
 G1 X120.048 Y113.037 E-.32
+; printing object cat body id:0 copy 0
 M73 P43 R33
 ;LAYER_CHANGE
 ;Z:14.92
@@ -647,24 +739,28 @@ M73 P43 R33
 ;14.92
 G1 E-.88 F2400
 G1 X120.029 Y113.033 E-.25439
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:15.08
 ;BEFORE_LAYER_CHANGE
 ;15.08
 G1 E-.88 F2400
 G1 X120.008 Y113.032 E-.18169
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:15.24
 ;BEFORE_LAYER_CHANGE
 ;15.24
 G1 E-.88 F2400
 G1 X119.262 Y105.46 E-.32
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:15.4
 ;BEFORE_LAYER_CHANGE
 ;15.4
 G1 E-.88 F2400
 G1 X118.31 Y103.919 E-.32
+; printing object cat body id:0 copy 0
 M73 P44 R33
 ;LAYER_CHANGE
 ;Z:15.56
@@ -672,6 +768,7 @@ M73 P44 R33
 ;15.56
 G1 E-.88 F2400
 G1 X118.02 Y103.57 E-.17478
+; printing object cat body id:0 copy 0
 M73 P44 R32
 ;LAYER_CHANGE
 ;Z:15.72
@@ -679,18 +776,21 @@ M73 P44 R32
 ;15.72
 G1 E-.88 F2400
 G1 X118.162 Y103.808 E-.32
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:15.88
 ;BEFORE_LAYER_CHANGE
 ;15.88
 G1 E-.88 F2400
 G1 X118.017 Y103.629 E-.26284
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:16.04
 ;BEFORE_LAYER_CHANGE
 ;16.04
 G1 E-.88 F2400
 G1 X118.017 Y103.66 E-.30744
+; printing object cat body id:0 copy 0
 M73 P45 R32
 ;LAYER_CHANGE
 ;Z:16.2
@@ -698,18 +798,21 @@ M73 P45 R32
 ;16.2
 G1 E-.88 F2400
 G1 X117.734 Y103.346 E-.17417
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:16.36
 ;BEFORE_LAYER_CHANGE
 ;16.36
 G1 E-.88 F2400
 G1 X117.894 Y103.576 E-.32
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:16.52
 ;BEFORE_LAYER_CHANGE
 ;16.52
 G1 E-.88 F2400
 G1 X117.606 Y103.257 E-.18867
+; printing object cat body id:0 copy 0
 M73 P45 R31
 ;LAYER_CHANGE
 ;Z:16.68
@@ -717,6 +820,7 @@ M73 P45 R31
 ;16.68
 G1 E-.88 F2400
 G1 X117.58 Y103.256 E-.22627
+; printing object cat body id:0 copy 0
 M73 P46 R31
 ;LAYER_CHANGE
 ;Z:16.84
@@ -724,24 +828,28 @@ M73 P46 R31
 ;16.84
 G1 E-.88 F2400
 G1 X117.555 Y103.258 E-.26798
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:17
 ;BEFORE_LAYER_CHANGE
 ;17
 G1 E-.88 F2400
 G1 X117.529 Y103.258 E-.3125
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:17.16
 ;BEFORE_LAYER_CHANGE
 ;17.16
 G1 E-.88 F2400
 G1 X118.481 Y104.549 E-.32
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:17.32
 ;BEFORE_LAYER_CHANGE
 ;17.32
 G1 E-.88 F2400
 G1 X118.378 Y104.441 E-.32
+; printing object cat body id:0 copy 0
 M73 P47 R31
 ;LAYER_CHANGE
 ;Z:17.48
@@ -749,12 +857,14 @@ M73 P47 R31
 ;17.48
 G1 E-.88 F2400
 G1 X118.4 Y104.491 E-.22651
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:17.64
 ;BEFORE_LAYER_CHANGE
 ;17.64
 G1 E-.88 F2400
 G1 X118.196 Y104.226 E-.27297
+; printing object cat body id:0 copy 0
 M73 P47 R30
 ;LAYER_CHANGE
 ;Z:17.8
@@ -762,12 +872,14 @@ M73 P47 R30
 ;17.8
 G1 E-.88 F2400
 G1 X114.627 Y101.06 E-.1814
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:17.96
 ;BEFORE_LAYER_CHANGE
 ;17.96
 G1 E-.88 F2400
 G1 X114.295 Y100.891 E-.24628
+; printing object cat body id:0 copy 0
 M73 P48 R30
 ;LAYER_CHANGE
 ;Z:18.12
@@ -775,24 +887,28 @@ M73 P48 R30
 ;18.12
 G1 E-.88 F2400
 G1 X114.295 Y100.891 E-.1884
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:18.28
 ;BEFORE_LAYER_CHANGE
 ;18.28
 G1 E-.88 F2400
 G1 X114.295 Y100.891 E-.13358
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:18.44
 ;BEFORE_LAYER_CHANGE
 ;18.44
 G1 E-.88 F2400
 G1 X114.295 Y100.891 E-.08218
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:18.6
 ;BEFORE_LAYER_CHANGE
 ;18.6
 G1 E-.88 F2400
 G1 X99.933 Y114.941 E-.12172
+; printing object cat body id:0 copy 0
 M73 P49 R30
 ;LAYER_CHANGE
 ;Z:18.76
@@ -805,6 +921,7 @@ M117 Change to Extruder 1
 M600
 ; MANUAL_TOOL_CHANGE T0
 M104 S210 ; set nozzle temperature
+; printing object cat body id:0 copy 0
 G1 E2 F2400
 G1 X109.176 Y120.998 E.00283
 M73 P49 R29
@@ -814,24 +931,28 @@ M73 P49 R29
 ;18.92
 G1 E-.88 F2400
 G1 X99.616 Y114.48 E-.27841
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:19.08
 ;BEFORE_LAYER_CHANGE
 ;19.08
 G1 E-.88 F2400
 G1 X99.494 Y114.602 E-.23911
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:19.24
 ;BEFORE_LAYER_CHANGE
 ;19.24
 G1 E-.88 F2400
 G1 X99.327 Y114.627 E-.24083
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:19.4
 ;BEFORE_LAYER_CHANGE
 ;19.4
 G1 E-.88 F2400
 G1 X99.096 Y114.48 E-.32
+; printing object cat body id:0 copy 0
 M73 P50 R29
 ;LAYER_CHANGE
 ;Z:19.56
@@ -839,30 +960,35 @@ M73 P50 R29
 ;19.56
 G1 E-.88 F2400
 G1 X99.043 Y114.788 E-.20516
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:19.72
 ;BEFORE_LAYER_CHANGE
 ;19.72
 G1 E-.88 F2400
 G1 X98.875 Y114.811 E-.22047
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:19.88
 ;BEFORE_LAYER_CHANGE
 ;19.88
 G1 E-.88 F2400
 G1 X98.02 Y112.622 E-.17925
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:20.04
 ;BEFORE_LAYER_CHANGE
 ;20.04
 G1 E-.88 F2400
 G1 X116.922 Y101.417 E-.32
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:20.2
 ;BEFORE_LAYER_CHANGE
 ;20.2
 G1 E-.88 F2400
 G1 X118.203 Y102.649 E-.3145
+; printing object cat body id:0 copy 0
 M73 P50 R28
 M73 P51 R28
 ;LAYER_CHANGE
@@ -871,30 +997,35 @@ M73 P51 R28
 ;20.36
 G1 E-.88 F2400
 G1 X118.213 Y102.661 E-.32
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:20.52
 ;BEFORE_LAYER_CHANGE
 ;20.52
 G1 E-.88 F2400
 G1 X118.225 Y102.676 E-.32
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:20.68
 ;BEFORE_LAYER_CHANGE
 ;20.68
 G1 E-.88 F2400
 G1 X118.233 Y102.685 E-.32
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:20.84
 ;BEFORE_LAYER_CHANGE
 ;20.84
 G1 E-.88 F2400
 G1 X118.327 Y102.791 E-.26637
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:21
 ;BEFORE_LAYER_CHANGE
 ;21
 G1 E-.88 F2400
 G1 X118.223 Y102.701 E-.32
+; printing object cat body id:0 copy 0
 M73 P52 R28
 ;LAYER_CHANGE
 ;Z:21.16
@@ -908,6 +1039,7 @@ M600
 ; MANUAL_TOOL_CHANGE T2
 M104 S220 ; set nozzle temperature
 ; filament start gcode
+; printing object cat body id:0 copy 0
 G1 E2 F2400
 G1 X108.559 Y120.952 E.02262
 ;LAYER_CHANGE
@@ -916,6 +1048,7 @@ G1 X108.559 Y120.952 E.02262
 ;21.32
 G1 E-.88 F2400
 G1 X99.175 Y113.2 E-.07775
+; printing object cat body id:0 copy 0
 M73 P52 R27
 ;LAYER_CHANGE
 ;Z:21.48
@@ -923,6 +1056,7 @@ M73 P52 R27
 ;21.48
 G1 E-.88 F2400
 G1 X99.162 Y113.016 E-.10506
+; printing object cat body id:0 copy 0
 M73 P53 R27
 ;LAYER_CHANGE
 ;Z:21.64
@@ -930,24 +1064,28 @@ M73 P53 R27
 ;21.64
 G1 E-.88 F2400
 G1 X99.162 Y113.016 E-.06123
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:21.8
 ;BEFORE_LAYER_CHANGE
 ;21.8
 G1 E-.88 F2400
 G1 X116.277 Y102.036 E-.21911
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:21.96
 ;BEFORE_LAYER_CHANGE
 ;21.96
 G1 E-.88 F2400
 G1 X103.153 Y119.063 E-.32
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:22.12
 ;BEFORE_LAYER_CHANGE
 ;22.12
 G1 E-.88 F2400
 G1 X116.436 Y101.755 E-.28322
+; printing object cat body id:0 copy 0
 M73 P54 R27
 ;LAYER_CHANGE
 ;Z:22.28
@@ -955,6 +1093,7 @@ M73 P54 R27
 ;22.28
 G1 E-.88 F2400
 G1 X116.471 Y101.752 E-.32
+; printing object cat body id:0 copy 0
 M73 P54 R26
 ;LAYER_CHANGE
 ;Z:22.44
@@ -962,18 +1101,21 @@ M73 P54 R26
 ;22.44
 G1 E-.88 F2400
 G1 X116.116 Y101.506 E-.16339
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:22.6
 ;BEFORE_LAYER_CHANGE
 ;22.6
 G1 E-.88 F2400
 G1 X116.413 Y101.647 E-.32
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:22.76
 ;BEFORE_LAYER_CHANGE
 ;22.76
 G1 E-.88 F2400
 G1 X116.35 Y101.56 E-.30739
+; printing object cat body id:0 copy 0
 M73 P55 R26
 ;LAYER_CHANGE
 ;Z:22.92
@@ -981,24 +1123,28 @@ M73 P55 R26
 ;22.92
 G1 E-.88 F2400
 G1 X116.337 Y101.506 E-.32
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:23.08
 ;BEFORE_LAYER_CHANGE
 ;23.08
 G1 E-.88 F2400
 G1 X116.297 Y101.441 E-.32
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:23.24
 ;BEFORE_LAYER_CHANGE
 ;23.24
 G1 E-.88 F2400
 G1 X116.258 Y101.364 E-.32
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:23.4
 ;BEFORE_LAYER_CHANGE
 ;23.4
 G1 E-.88 F2400
 G1 X116.158 Y101.251 E-.29424
+; printing object cat body id:0 copy 0
 M73 P56 R26
 M73 P56 R25
 ;LAYER_CHANGE
@@ -1007,24 +1153,28 @@ M73 P56 R25
 ;23.56
 G1 E-.88 F2400
 G1 X116.169 Y101.201 E-.32
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:23.72
 ;BEFORE_LAYER_CHANGE
 ;23.72
 G1 E-.88 F2400
 G1 X115.914 Y101.016 E-.23297
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:23.88
 ;BEFORE_LAYER_CHANGE
 ;23.88
 G1 E-.88 F2400
 G1 X116.056 Y101.011 E-.32
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:24.04
 ;BEFORE_LAYER_CHANGE
 ;24.04
 G1 E-.88 F2400
 G1 X115.974 Y100.916 E-.32
+; printing object cat body id:0 copy 0
 M73 P57 R25
 ;LAYER_CHANGE
 ;Z:24.2
@@ -1032,18 +1182,21 @@ M73 P57 R25
 ;24.2
 G1 E-.88 F2400
 G1 X115.544 Y100.673 E-.16814
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:24.36
 ;BEFORE_LAYER_CHANGE
 ;24.36
 G1 E-.88 F2400
 G1 X115.806 Y100.713 E-.32
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:24.52
 ;BEFORE_LAYER_CHANGE
 ;24.52
 G1 E-.88 F2400
 G1 X115.697 Y100.587 E-.32
+; printing object cat body id:0 copy 0
 M73 P57 R24
 ;LAYER_CHANGE
 ;Z:24.68
@@ -1051,6 +1204,7 @@ M73 P57 R24
 ;24.68
 G1 E-.88 F2400
 G1 X117.146 Y101.095 E-.32
+; printing object cat body id:0 copy 0
 M73 P58 R24
 ;LAYER_CHANGE
 ;Z:24.84
@@ -1058,24 +1212,28 @@ M73 P58 R24
 ;24.84
 G1 E-.88 F2400
 G1 X116.998 Y100.927 E-.32
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:25
 ;BEFORE_LAYER_CHANGE
 ;25
 G1 E-.88 F2400
 G1 X116.787 Y100.748 E-.32
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:25.16
 ;BEFORE_LAYER_CHANGE
 ;25.16
 G1 E-.88 F2400
 G1 X116.657 Y100.609 E-.27057
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:25.32
 ;BEFORE_LAYER_CHANGE
 ;25.32
 G1 E-.88 F2400
 G1 X124.129 Y106.881 E-.15249
+; printing object cat body id:0 copy 0
 M73 P59 R24
 ;LAYER_CHANGE
 ;Z:25.48
@@ -1083,6 +1241,7 @@ M73 P59 R24
 ;25.48
 G1 E-.88 F2400
 G1 X121.803 Y114.571 E-.17014
+; printing object cat body id:0 copy 0
 M73 P59 R23
 ;LAYER_CHANGE
 ;Z:25.64
@@ -1090,18 +1249,21 @@ M73 P59 R23
 ;25.64
 G1 E-.88 F2400
 G1 X121.543 Y114.878 E-.3147
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:25.8
 ;BEFORE_LAYER_CHANGE
 ;25.8
 G1 E-.88 F2400
 G1 X120.144 Y115.965 E-.32
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:25.96
 ;BEFORE_LAYER_CHANGE
 ;25.96
 G1 E-.88 F2400
 G1 X120.152 Y116.031 E-.32
+; printing object cat body id:0 copy 0
 M73 P60 R23
 ;LAYER_CHANGE
 ;Z:26.12
@@ -1109,24 +1271,28 @@ M73 P60 R23
 ;26.12
 G1 E-.88 F2400
 G1 X120.156 Y116.09 E-.32
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:26.28
 ;BEFORE_LAYER_CHANGE
 ;26.28
 G1 E-.88 F2400
 G1 X120.161 Y116.153 E-.32
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:26.44
 ;BEFORE_LAYER_CHANGE
 ;26.44
 G1 E-.88 F2400
 G1 X120.166 Y116.217 E-.32
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:26.6
 ;BEFORE_LAYER_CHANGE
 ;26.6
 G1 E-.88 F2400
 G1 X125.173 Y107.642 E-.2524
+; printing object cat body id:0 copy 0
 M73 P61 R23
 M73 P61 R22
 ;LAYER_CHANGE
@@ -1135,18 +1301,21 @@ M73 P61 R22
 ;26.76
 G1 E-.88 F2400
 G1 X125.249 Y107.64 E-.2804
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:26.92
 ;BEFORE_LAYER_CHANGE
 ;26.92
 G1 E-.88 F2400
 G1 X125.417 Y108.157 E-.09528
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:27.08
 ;BEFORE_LAYER_CHANGE
 ;27.08
 G1 E-.88 F2400
 G1 X125.482 Y108.17 E-.12092
+; printing object cat body id:0 copy 0
 M73 P62 R22
 ;LAYER_CHANGE
 ;Z:27.24
@@ -1154,18 +1323,21 @@ M73 P62 R22
 ;27.24
 G1 E-.88 F2400
 G1 X125.52 Y108.034 E-.19782
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:27.4
 ;BEFORE_LAYER_CHANGE
 ;27.4
 G1 E-.88 F2400
 G1 X125.572 Y108.031 E-.22075
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:27.56
 ;BEFORE_LAYER_CHANGE
 ;27.56
 G1 E-.88 F2400
 G1 X100.913 Y99.776 E-.12232
+; printing object cat body id:0 copy 0
 M73 P62 R21
 ;LAYER_CHANGE
 ;Z:27.72
@@ -1173,6 +1345,7 @@ M73 P62 R21
 ;27.72
 G1 E-.88 F2400
 G1 X125.715 Y108.441 E-.10252
+; printing object cat body id:0 copy 0
 M73 P63 R21
 ;LAYER_CHANGE
 ;Z:27.88
@@ -1180,24 +1353,28 @@ M73 P63 R21
 ;27.88
 G1 E-.88 F2400
 G1 X125.718 Y108.16 E-.23751
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:28.04
 ;BEFORE_LAYER_CHANGE
 ;28.04
 G1 E-.88 F2400
 G1 X125.75 Y108.159 E-.26044
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:28.2
 ;BEFORE_LAYER_CHANGE
 ;28.2
 G1 E-.88 F2400
 G1 X122.111 Y101.922 E-.32
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:28.36
 ;BEFORE_LAYER_CHANGE
 ;28.36
 G1 E-.88 F2400
 G1 X122.227 Y101.968 E-.32
+; printing object cat body id:0 copy 0
 M73 P64 R21
 ;LAYER_CHANGE
 ;Z:28.52
@@ -1205,12 +1382,14 @@ M73 P64 R21
 ;28.52
 G1 E-.88 F2400
 G1 X125.392 Y111.869 E-.06436
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:28.68
 ;BEFORE_LAYER_CHANGE
 ;28.68
 G1 E-.88 F2400
 G1 X110.032 Y98.809 E-.05038
+; printing object cat body id:0 copy 0
 M73 P64 R20
 ;LAYER_CHANGE
 ;Z:28.84
@@ -1218,12 +1397,14 @@ M73 P64 R20
 ;28.84
 G1 E-.88 F2400
 G1 X109.818 Y98.703 E-.04783
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:29
 ;BEFORE_LAYER_CHANGE
 ;29
 G1 E-.88 F2400
 G1 X109.456 Y98.661 E-.11366
+; printing object cat body id:0 copy 0
 M73 P65 R20
 ;LAYER_CHANGE
 ;Z:29.16
@@ -1231,18 +1412,21 @@ M73 P65 R20
 ;29.16
 G1 E-.88 F2400
 G1 X109.176 Y98.583 E-.14703
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:29.32
 ;BEFORE_LAYER_CHANGE
 ;29.32
 G1 E-.88 F2400
 G1 X109.018 Y98.497 E-.11931
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:29.48
 ;BEFORE_LAYER_CHANGE
 ;29.48
 G1 E-.88 F2400
 G1 X108.798 Y98.341 E-.10753
+; printing object cat body id:0 copy 0
 M73 P66 R20
 ;LAYER_CHANGE
 ;Z:29.64
@@ -1250,6 +1434,7 @@ M73 P66 R20
 ;29.64
 G1 E-.88 F2400
 G1 X96.723 Y101.541 E-.15639
+; printing object cat body id:0 copy 0
 M73 P66 R19
 ;LAYER_CHANGE
 ;Z:29.8
@@ -1257,18 +1442,21 @@ M73 P66 R19
 ;29.8
 G1 E-.88 F2400
 G1 X96.846 Y101.429 E-.32
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:29.96
 ;BEFORE_LAYER_CHANGE
 ;29.96
 G1 E-.88 F2400
 G1 X96.125 Y102.084 E-.15288
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:30.12
 ;BEFORE_LAYER_CHANGE
 ;30.12
 G1 E-.88 F2400
 G1 X95.609 Y102.646 E-.23365
+; printing object cat body id:0 copy 0
 M73 P67 R19
 ;LAYER_CHANGE
 ;Z:30.28
@@ -1276,18 +1464,21 @@ M73 P67 R19
 ;30.28
 G1 E-.84 F2400
 G1 X118.024 Y99.303 E-.05616
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:30.44
 ;BEFORE_LAYER_CHANGE
 ;30.44
 G1 E-.84 F2400
 G1 X103.158 Y102.513 E-.36
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:30.6
 ;BEFORE_LAYER_CHANGE
 ;30.6
 G1 E-.84 F2400
 G1 X113.837 Y100.147 E-.36
+; printing object cat body id:0 copy 0
 M73 P67 R18
 ;LAYER_CHANGE
 ;Z:30.76
@@ -1295,6 +1486,7 @@ M73 P67 R18
 ;30.76
 G1 E-.84 F2400
 G1 X113.835 Y100.147 E-.36
+; printing object cat body id:0 copy 0
 M73 P68 R18
 ;LAYER_CHANGE
 ;Z:30.92
@@ -1302,18 +1494,21 @@ M73 P68 R18
 ;30.92
 G1 E-.84 F2400
 G1 X113.834 Y100.146 E-.36
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:31.08
 ;BEFORE_LAYER_CHANGE
 ;31.08
 G1 E-.84 F2400
 G1 X116.825 Y100.421 E-.36
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:31.24
 ;BEFORE_LAYER_CHANGE
 ;31.24
 G1 E-.88 F2400
 G1 X95.004 Y103.66 E-.32
+; printing object cat body id:0 copy 0
 M73 P69 R18
 ;LAYER_CHANGE
 ;Z:31.4
@@ -1321,12 +1516,14 @@ M73 P69 R18
 ;31.4
 G1 E-.88 F2400
 G1 X94.984 Y103.744 E-.27204
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:31.56
 ;BEFORE_LAYER_CHANGE
 ;31.56
 G1 E-.88 F2400
 G1 X95.03 Y103.742 E-.17748
+; printing object cat body id:0 copy 0
 M73 P69 R17
 ;LAYER_CHANGE
 ;Z:31.72
@@ -1334,12 +1531,14 @@ M73 P69 R17
 ;31.72
 G1 E-.88 F2400
 G1 X94.77 Y104.255 E-.32
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:31.88
 ;BEFORE_LAYER_CHANGE
 ;31.88
 G1 E-.88 F2400
 G1 X118.464 Y102.009 E-.05889
+; printing object cat body id:0 copy 0
 M73 P70 R17
 ;LAYER_CHANGE
 ;Z:32.04
@@ -1347,18 +1546,21 @@ M73 P70 R17
 ;32.04
 G1 E-.88 F2400
 G1 X122.965 Y102.787 E-.31024
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:32.2
 ;BEFORE_LAYER_CHANGE
 ;32.2
 G1 E-.88 F2400
 G1 X122.998 Y102.903 E-.26633
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:32.36
 ;BEFORE_LAYER_CHANGE
 ;32.36
 G1 E-.88 F2400
 G1 X123.143 Y103.18 E-.28231
+; printing object cat body id:0 copy 0
 M73 P71 R17
 ;LAYER_CHANGE
 ;Z:32.52
@@ -1366,6 +1568,7 @@ M73 P71 R17
 ;32.52
 G1 E-.88 F2400
 G1 X123.417 Y103.685 E-.32
+; printing object cat body id:0 copy 0
 M73 P71 R16
 ;LAYER_CHANGE
 ;Z:32.68
@@ -1373,18 +1576,21 @@ M73 P71 R16
 ;32.68
 G1 E-.88 F2400
 G1 X94.535 Y105.524 E-.18733
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:32.84
 ;BEFORE_LAYER_CHANGE
 ;32.84
 G1 E-.88 F2400
 G1 X94.414 Y106.071 E-.23934
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:33
 ;BEFORE_LAYER_CHANGE
 ;33
 G1 E-.88 F2400
 G1 X111.277 Y100.369 E-.32
+; printing object cat body id:0 copy 0
 M73 P72 R16
 ;LAYER_CHANGE
 ;Z:33.16
@@ -1392,18 +1598,21 @@ M73 P72 R16
 ;33.16
 G1 E-.88 F2400
 G1 X94.29 Y107.159 E-.2819
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:33.32
 ;BEFORE_LAYER_CHANGE
 ;33.32
 G1 E-.88 F2400
 G1 X96.898 Y115.343 E-.31583
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:33.48
 ;BEFORE_LAYER_CHANGE
 ;33.48
 G1 E-.94703 F2400
 G1 X99.587 Y99.392 E-.09815
+; printing object cat body id:0 copy 0
 M73 P72 R15
 M73 P73 R15
 ;LAYER_CHANGE
@@ -1412,24 +1621,28 @@ M73 P73 R15
 ;33.64
 G1 E-.88 F2400
 G1 X118.999 Y102.599 E-.04425
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:33.8
 ;BEFORE_LAYER_CHANGE
 ;33.8
 G1 E-.88 F2400
 G1 X119.016 Y102.611 E-.03185
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:33.96
 ;BEFORE_LAYER_CHANGE
 ;33.96
 G1 E-.88 F2400
 G1 X118.261 Y102.538 E-.32
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:34.12
 ;BEFORE_LAYER_CHANGE
 ;34.12
 G1 E-.88 F2400
 G1 X118.252 Y102.55 E-.32
+; printing object cat body id:0 copy 0
 M73 P74 R15
 ;LAYER_CHANGE
 ;Z:34.28
@@ -1437,12 +1650,14 @@ M73 P74 R15
 ;34.28
 G1 E-.88 F2400
 G1 X118.196 Y102.555 E-.32
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:34.44
 ;BEFORE_LAYER_CHANGE
 ;34.44
 G1 E-.88 F2400
 G1 X118.155 Y102.562 E-.30918
+; printing object cat body id:0 copy 0
 M73 P74 R14
 ;LAYER_CHANGE
 ;Z:34.6
@@ -1450,6 +1665,7 @@ M73 P74 R14
 ;34.6
 G1 E-.88 F2400
 G1 X118.24 Y102.582 E-.25012
+; printing object cat body id:0 copy 0
 M73 P75 R14
 ;LAYER_CHANGE
 ;Z:34.76
@@ -1457,24 +1673,28 @@ M73 P75 R14
 ;34.76
 G1 E-.88 F2400
 G1 X96.84 Y103.28 E-.32
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:34.92
 ;BEFORE_LAYER_CHANGE
 ;34.92
 G1 E-.88 F2400
 G1 X96.615 Y103.742 E-.14741
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:35.08
 ;BEFORE_LAYER_CHANGE
 ;35.08
 G1 E-.88 F2400
 G1 X96.796 Y103.604 E-.26362
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:35.24
 ;BEFORE_LAYER_CHANGE
 ;35.24
 G1 E-.88 F2400
 G1 X96.794 Y103.744 E-.24554
+; printing object cat body id:0 copy 0
 M73 P76 R14
 ;LAYER_CHANGE
 ;Z:35.4
@@ -1482,6 +1702,7 @@ M73 P76 R14
 ;35.4
 G1 E-.88 F2400
 G1 X118.29 Y102.641 E-.05041
+; printing object cat body id:0 copy 0
 M73 P76 R13
 ;LAYER_CHANGE
 ;Z:35.56
@@ -1489,18 +1710,21 @@ M73 P76 R13
 ;35.56
 G1 E-.88 F2400
 G1 X118.213 Y102.65 E-.02459
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:35.72
 ;BEFORE_LAYER_CHANGE
 ;35.72
 G1 E-.88 F2400
 G1 X118.109 Y102.795 E-.05717
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:35.88
 ;BEFORE_LAYER_CHANGE
 ;35.88
 G1 E-.88 F2400
 G1 X118.054 Y102.789 E-.01941
+; printing object cat body id:0 copy 0
 M73 P77 R13
 ;LAYER_CHANGE
 ;Z:36.04
@@ -1508,18 +1732,21 @@ M73 P77 R13
 ;36.04
 G1 E-.88 F2400
 G1 X117.612 Y102.98 E-.16028
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:36.2
 ;BEFORE_LAYER_CHANGE
 ;36.2
 G1 E-.88 F2400
 G1 X117.547 Y102.992 E-.13097
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:36.36
 ;BEFORE_LAYER_CHANGE
 ;36.36
 G1 E-.88 F2400
 G1 X117.445 Y102.984 E-.11087
+; printing object cat body id:0 copy 0
 M73 P78 R13
 M73 P78 R12
 ;LAYER_CHANGE
@@ -1528,24 +1755,28 @@ M73 P78 R12
 ;36.52
 G1 E-.88 F2400
 G1 X117.199 Y102.993 E-.14585
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:36.68
 ;BEFORE_LAYER_CHANGE
 ;36.68
 G1 E-.88 F2400
 G1 X117.292 Y102.946 E-.03858
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:36.84
 ;BEFORE_LAYER_CHANGE
 ;36.84
 G1 E-.88 F2400
 G1 X117.033 Y102.956 E-.07504
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:37
 ;BEFORE_LAYER_CHANGE
 ;37
 G1 E-.88 F2400
 G1 X116.92 Y102.911 E-.05762
+; printing object cat body id:0 copy 0
 M73 P79 R12
 ;LAYER_CHANGE
 ;Z:37.16
@@ -1553,18 +1784,21 @@ M73 P79 R12
 ;37.16
 G1 E-.88 F2400
 G1 X116.603 Y102.879 E-.12625
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:37.32
 ;BEFORE_LAYER_CHANGE
 ;37.32
 G1 E-.88 F2400
 G1 X116.414 Y102.581 E-.12613
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:37.48
 ;BEFORE_LAYER_CHANGE
 ;37.48
 G1 E-.88 F2400
 G1 X114.526 Y102.376 E-.32
+; printing object cat body id:0 copy 0
 M73 P79 R11
 ;LAYER_CHANGE
 ;Z:37.64
@@ -1572,6 +1806,7 @@ M73 P79 R11
 ;37.64
 G1 E-.88 F2400
 G1 X114.398 Y102.368 E-.32
+; printing object cat body id:0 copy 0
 M73 P80 R11
 ;LAYER_CHANGE
 ;Z:37.8
@@ -1579,24 +1814,28 @@ M73 P80 R11
 ;37.8
 G1 E-.88 F2400
 G1 X114.268 Y102.364 E-.32
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:37.96
 ;BEFORE_LAYER_CHANGE
 ;37.96
 G1 E-.88 F2400
 G1 X114.141 Y102.36 E-.32
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:38.12
 ;BEFORE_LAYER_CHANGE
 ;38.12
 G1 E-.88 F2400
 G1 X114.013 Y102.358 E-.32
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:38.28
 ;BEFORE_LAYER_CHANGE
 ;38.28
 G1 E-.88 F2400
 G1 X113.921 Y102.359 E-.32
+; printing object cat body id:0 copy 0
 M73 P81 R11
 ;LAYER_CHANGE
 ;Z:38.44
@@ -1604,6 +1843,7 @@ M73 P81 R11
 ;38.44
 G1 E-.88 F2400
 G1 X113.2 Y102.293 E-.06823
+; printing object cat body id:0 copy 0
 M73 P81 R10
 ;LAYER_CHANGE
 ;Z:38.6
@@ -1611,12 +1851,14 @@ M73 P81 R10
 ;38.6
 G1 E-.88 F2400
 G1 X113.133 Y102.245 E-.07112
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:38.76
 ;BEFORE_LAYER_CHANGE
 ;38.76
 G1 E-.88 F2400
 G1 X120.698 Y116.537 E-.32
+; printing object cat body id:0 copy 0
 M73 P82 R10
 ;LAYER_CHANGE
 ;Z:38.92
@@ -1624,24 +1866,28 @@ M73 P82 R10
 ;38.92
 G1 E-.88 F2400
 G1 X120.636 Y116.544 E-.32
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:39.08
 ;BEFORE_LAYER_CHANGE
 ;39.08
 G1 E-.88 F2400
 G1 X120.587 Y116.553 E-.32
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:39.24
 ;BEFORE_LAYER_CHANGE
 ;39.24
 G1 E-.88 F2400
 G1 X98.749 Y117.194 E-.23896
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:39.4
 ;BEFORE_LAYER_CHANGE
 ;39.4
 G1 E-.88 F2400
 G1 X120.437 Y116.631 E-.27622
+; printing object cat body id:0 copy 0
 M73 P83 R10
 M73 P83 R9
 ;LAYER_CHANGE
@@ -1650,24 +1896,28 @@ M73 P83 R9
 ;39.56
 G1 E-.88 F2400
 G1 X98.861 Y117.189 E-.20532
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:39.72
 ;BEFORE_LAYER_CHANGE
 ;39.72
 G1 E-.88 F2400
 G1 X120.116 Y116.909 E-.1117
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:39.88
 ;BEFORE_LAYER_CHANGE
 ;39.88
 G1 E-.88 F2400
 G1 X120.378 Y116.442 E-.32
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:40.04
 ;BEFORE_LAYER_CHANGE
 ;40.04
 G1 E-.88 F2400
 G1 X99.886 Y102.851 E-.16187
+; printing object cat body id:0 copy 0
 M73 P84 R9
 ;LAYER_CHANGE
 ;Z:40.2
@@ -1675,18 +1925,21 @@ M73 P84 R9
 ;40.2
 G1 E-.88 F2400
 G1 X100.155 Y102.672 E-.32
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:40.36
 ;BEFORE_LAYER_CHANGE
 ;40.36
 G1 E-.88 F2400
 G1 X100.147 Y102.763 E-.32
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:40.52
 ;BEFORE_LAYER_CHANGE
 ;40.52
 G1 E-.88 F2400
 G1 X99.947 Y103.042 E-.20548
+; printing object cat body id:0 copy 0
 M73 P84 R8
 ;LAYER_CHANGE
 ;Z:40.68
@@ -1694,6 +1947,7 @@ M73 P84 R8
 ;40.68
 G1 E-.88 F2400
 G1 X100.083 Y102.995 E-.27321
+; printing object cat body id:0 copy 0
 M73 P85 R8
 ;LAYER_CHANGE
 ;Z:40.84
@@ -1701,24 +1955,28 @@ M73 P85 R8
 ;40.84
 G1 E-.88 F2400
 G1 X100.094 Y103.08 E-.26298
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:41
 ;BEFORE_LAYER_CHANGE
 ;41
 G1 E-.88 F2400
 G1 X100.098 Y103.175 E-.24297
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:41.16
 ;BEFORE_LAYER_CHANGE
 ;41.16
 G1 E-.88 F2400
 G1 X100.206 Y103.169 E-.27913
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:41.32
 ;BEFORE_LAYER_CHANGE
 ;41.32
 G1 E-.88 F2400
 G1 X101.644 Y102.027 E-.32
+; printing object cat body id:0 copy 0
 M73 P86 R8
 ;LAYER_CHANGE
 ;Z:41.48
@@ -1726,12 +1984,14 @@ M73 P86 R8
 ;41.48
 G1 E-.88 F2400
 G1 X101.901 Y101.936 E-.22498
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:41.64
 ;BEFORE_LAYER_CHANGE
 ;41.64
 G1 E-.88 F2400
 G1 X101.787 Y102.122 E-.32
+; printing object cat body id:0 copy 0
 M73 P86 R7
 ;LAYER_CHANGE
 ;Z:41.8
@@ -1739,12 +1999,14 @@ M73 P86 R7
 ;41.8
 G1 E-.88 F2400
 G1 X123.51 Y111.862 E-.24658
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:41.96
 ;BEFORE_LAYER_CHANGE
 ;41.96
 G1 E-.88 F2400
 G1 X123.937 Y112.535 E-.02612
+; printing object cat body id:0 copy 0
 M73 P87 R7
 ;LAYER_CHANGE
 ;Z:42.12
@@ -1752,24 +2014,28 @@ M73 P87 R7
 ;42.12
 G1 E-.88 F2400
 G1 X100.632 Y103.445 E-.24974
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:42.28
 ;BEFORE_LAYER_CHANGE
 ;42.28
 G1 E-.88 F2400
 G1 X102.483 Y102.057 E-.18732
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:42.44
 ;BEFORE_LAYER_CHANGE
 ;42.44
 G1 E-.88 F2400
 G1 X102.36 Y102.255 E-.31277
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:42.6
 ;BEFORE_LAYER_CHANGE
 ;42.6
 G1 E-.88 F2400
 G1 X119.384 Y105.39 E-.19586
+; printing object cat body id:0 copy 0
 M73 P88 R7
 M73 P88 R6
 ;LAYER_CHANGE
@@ -1778,18 +2044,21 @@ M73 P88 R6
 ;42.76
 G1 E-.88 F2400
 G1 X119.079 Y105.12 E-.30469
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:42.92
 ;BEFORE_LAYER_CHANGE
 ;42.92
 G1 E-.88 F2400
 G1 X118.948 Y105.124 E-.27353
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:43.08
 ;BEFORE_LAYER_CHANGE
 ;43.08
 G1 E-.88 F2400
 G1 X118.652 Y104.913 E-.32
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:43.24
 ;BEFORE_LAYER_CHANGE
@@ -1797,24 +2066,28 @@ G1 X118.652 Y104.913 E-.32
 G1 E-.88 F2400
 M73 P89 R6
 G1 X118.47 Y104.861 E-.27176
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:43.4
 ;BEFORE_LAYER_CHANGE
 ;43.4
 G1 E-.88 F2400
 G1 X118.097 Y104.591 E-.29134
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:43.56
 ;BEFORE_LAYER_CHANGE
 ;43.56
 G1 E-.88 F2400
 G1 X112.153 Y101.173 E-.32
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:43.72
 ;BEFORE_LAYER_CHANGE
 ;43.72
 G1 E-.88 F2400
 G1 X112.047 Y101.268 E-.32
+; printing object cat body id:0 copy 0
 M73 P89 R5
 M73 P90 R5
 ;LAYER_CHANGE
@@ -1823,24 +2096,28 @@ M73 P90 R5
 ;43.88
 G1 E-.88 F2400
 G1 X111.937 Y101.383 E-.32
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:44.04
 ;BEFORE_LAYER_CHANGE
 ;44.04
 G1 E-.88 F2400
 G1 X111.942 Y101.498 E-.28411
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:44.2
 ;BEFORE_LAYER_CHANGE
 ;44.2
 G1 E-.88 F2400
 G1 X111.759 Y101.6 E-.32
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:44.36
 ;BEFORE_LAYER_CHANGE
 ;44.36
 G1 E-.88 F2400
 G1 X112.222 Y101.846 E-.09764
+; printing object cat body id:0 copy 0
 M73 P91 R5
 ;LAYER_CHANGE
 ;Z:44.52
@@ -1848,18 +2125,21 @@ M73 P91 R5
 ;44.52
 G1 E-.88 F2400
 G1 X111.619 Y101.855 E-.32
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:44.68
 ;BEFORE_LAYER_CHANGE
 ;44.68
 G1 E-.88 F2400
 G1 X111.568 Y101.992 E-.32
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:44.84
 ;BEFORE_LAYER_CHANGE
 ;44.84
 G1 E-.88 F2400
 G1 X105.473 Y102.685 E-.11354
+; printing object cat body id:0 copy 0
 M73 P91 R4
 ;LAYER_CHANGE
 ;Z:45
@@ -1867,6 +2147,7 @@ M73 P91 R4
 ;45
 G1 E-.88 F2400
 G1 X105.461 Y102.862 E-.19337
+; printing object cat body id:0 copy 0
 M73 P92 R4
 ;LAYER_CHANGE
 ;Z:45.16
@@ -1874,24 +2155,28 @@ M73 P92 R4
 ;45.16
 G1 E-.88 F2400
 G1 X103.711 Y104.012 E-.26751
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:45.32
 ;BEFORE_LAYER_CHANGE
 ;45.32
 G1 E-.88 F2400
 G1 X118.126 Y115.037 E-.17309
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:45.48
 ;BEFORE_LAYER_CHANGE
 ;45.48
 G1 E-.88 F2400
 G1 X117.945 Y114.962 E-.26375
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:45.64
 ;BEFORE_LAYER_CHANGE
 ;45.64
 G1 E-.88 F2400
 G1 X124.685 Y114.325 E-.24709
+; printing object cat body id:0 copy 0
 M73 P93 R4
 ;LAYER_CHANGE
 ;Z:45.8
@@ -1899,6 +2184,7 @@ M73 P93 R4
 ;45.8
 G1 E-.88 F2400
 G1 X124.46 Y114.39 E-.32
+; printing object cat body id:0 copy 0
 M73 P93 R3
 ;LAYER_CHANGE
 ;Z:45.96
@@ -1906,18 +2192,21 @@ M73 P93 R3
 ;45.96
 G1 E-.88 F2400
 G1 X123.817 Y114.547 E-.1348
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:46.12
 ;BEFORE_LAYER_CHANGE
 ;46.12
 G1 E-.88 F2400
 G1 X123.852 Y114.534 E-.19796
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:46.28
 ;BEFORE_LAYER_CHANGE
 ;46.28
 G1 E-.88 F2400
 G1 X123.879 Y114.519 E-.25066
+; printing object cat body id:0 copy 0
 M73 P94 R3
 ;LAYER_CHANGE
 ;Z:46.44
@@ -1925,24 +2214,28 @@ M73 P94 R3
 ;46.44
 G1 E-.88 F2400
 G1 X123.764 Y114.519 E-.23948
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:46.6
 ;BEFORE_LAYER_CHANGE
 ;46.6
 G1 E-.88 F2400
 G1 X123.786 Y114.497 E-.28024
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:46.76
 ;BEFORE_LAYER_CHANGE
 ;46.76
 G1 E-.88 F2400
 G1 X123.802 Y114.473 E-.31912
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:46.92
 ;BEFORE_LAYER_CHANGE
 ;46.92
 G1 E-.88 F2400
 G1 X101.215 Y107.366 E-.28372
+; printing object cat body id:0 copy 0
 M73 P94 R2
 M73 P95 R2
 ;LAYER_CHANGE
@@ -1951,24 +2244,28 @@ M73 P95 R2
 ;47.08
 G1 E-.88 F2400
 G1 X123.641 Y114.418 E-.32
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:47.24
 ;BEFORE_LAYER_CHANGE
 ;47.24
 G1 E-.88 F2400
 G1 X123.553 Y114.38 E-.32
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:47.4
 ;BEFORE_LAYER_CHANGE
 ;47.4
 G1 E-.88 F2400
 G1 X123.46 Y114.334 E-.32
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:47.56
 ;BEFORE_LAYER_CHANGE
 ;47.56
 G1 E-.84 F2400
 G1 X106.121 Y106.229 E-.19244
+; printing object cat body id:0 copy 0
 M73 P96 R2
 ;LAYER_CHANGE
 ;Z:47.72
@@ -1976,12 +2273,14 @@ M73 P96 R2
 ;47.72
 G1 E-.88 F2400
 G1 X125.489 Y114.187 E-.11088
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:47.88
 ;BEFORE_LAYER_CHANGE
 ;47.88
 G1 E-.88 F2400
 G1 X120.237 Y113.489 E-.32
+; printing object cat body id:0 copy 0
 M73 P96 R1
 ;LAYER_CHANGE
 ;Z:48.04
@@ -1989,6 +2288,7 @@ M73 P96 R1
 ;48.04
 G1 E-.84 F2400
 G1 X119.6 Y112.628 E-.08892
+; printing object cat body id:0 copy 0
 M73 P97 R1
 ;LAYER_CHANGE
 ;Z:48.2
@@ -1996,24 +2296,28 @@ M73 P97 R1
 ;48.2
 G1 E-.88 F2400
 G1 X101.192 Y110.751 E-.20303
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:48.36
 ;BEFORE_LAYER_CHANGE
 ;48.36
 G1 E-.88 F2400
 G1 X101.345 Y110.789 E-.15485
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:48.52
 ;BEFORE_LAYER_CHANGE
 ;48.52
 G1 E-.88 F2400
 G1 X101.343 Y110.637 E-.21146
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:48.68
 ;BEFORE_LAYER_CHANGE
 ;48.68
 G1 E-.88 F2400
 G1 X101.579 Y110.742 E-.13565
+; printing object cat body id:0 copy 0
 M73 P98 R1
 ;LAYER_CHANGE
 ;Z:48.84
@@ -2021,6 +2325,7 @@ M73 P98 R1
 ;48.84
 G1 E-.88 F2400
 G1 X101.821 Y110.803 E-.07113
+; printing object cat body id:0 copy 0
 M73 P98 R0
 ;LAYER_CHANGE
 ;Z:49
@@ -2028,18 +2333,21 @@ M73 P98 R0
 ;49
 G1 E-.88 F2400
 G1 X103.394 Y107.663 E-.14901
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:49.16
 ;BEFORE_LAYER_CHANGE
 ;49.16
 G1 E-.88 F2400
 G1 X103.613 Y107.802 E-.13267
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:49.32
 ;BEFORE_LAYER_CHANGE
 ;49.32
 G1 E-.88 F2400
 G1 X102.214 Y110.174 E-.18113
+; printing object cat body id:0 copy 0
 M73 P99 R0
 ;LAYER_CHANGE
 ;Z:49.48
@@ -2047,42 +2355,49 @@ M73 P99 R0
 ;49.48
 G1 E-.84 F2400
 G1 X101.7 Y109.674 E-.36
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:49.64
 ;BEFORE_LAYER_CHANGE
 ;49.64
 G1 E-.84 F2400
 G1 X105.304 Y109.928 E-.08315
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:49.8
 ;BEFORE_LAYER_CHANGE
 ;49.8
 G1 E-.84 F2400
 G1 X104.774 Y109.784 E-.07853
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:49.96
 ;BEFORE_LAYER_CHANGE
 ;49.96
 G1 E-.84 F2400
 G1 X104.229 Y109.66 E-.06633
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:50.12
 ;BEFORE_LAYER_CHANGE
 ;50.12
 G1 E-.84 F2400
 G1 X103.585 Y109.582 E-.07638
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:50.28
 ;BEFORE_LAYER_CHANGE
 ;50.28
 G1 E-1.05069 F2400
 G1 X103.08 Y109.408 E-.01158
+; printing object cat body id:0 copy 0
 ;LAYER_CHANGE
 ;Z:50.44
 ;BEFORE_LAYER_CHANGE
 ;50.44
 G1 E-.84 F2400
 G1 X103.104 Y109.894 E-.11902
+; printing object cat body id:0 copy 0
 ; filament end gcode 
 M140 S0 ; turn off heatbed
 M104 S0 ; turn off temperature

@@ -14,7 +14,7 @@ import sys
 
 KEEP_CMD = re.compile(r"^(M73|M117|M600|T\d|M104|M109|M140|M190|G28|G29|G90|G91|M82|M83)\b", re.I)
 MOVE = re.compile(r"^G[0-3]\b", re.I)
-DROP_COMMENT = re.compile(r"^;(WIDTH|HEIGHT|TYPE|_|WIPE|FEATURE|LAYER_HEIGHT)|^; (printing object|stop printing)", re.I)
+DROP_COMMENT = re.compile(r"^;(WIDTH|HEIGHT|TYPE|_|WIPE|FEATURE|LAYER_HEIGHT)|^; stop printing object", re.I)
 MOVES_PER_LAYER = 2
 
 

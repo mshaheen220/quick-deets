@@ -29,7 +29,7 @@ from . import plates
 
 #: Bump whenever the shape or meaning of the analysis result changes. Cached
 #: results with a different version are discarded and the file is re-analyzed.
-ANALYZER_VERSION = 1
+ANALYZER_VERSION = 2
 
 _FLOAT = r"[-+]?\d*\.?\d+"
 _M73_RE = re.compile(r"^M73\b(?=.*\bP(?P<p>" + _FLOAT + r"))?(?=.*\bR(?P<r>" + _FLOAT + r"))?", re.I)
@@ -292,8 +292,47 @@ class PlateCollector(Collector):
         return info
 
 
+class ObjectCollector(Collector):
+    """Object names from Orca's ``; printing object <name> id:<n> copy <n>`` labels.
+
+    Requires Orca's "Label objects" option (on by default). Each distinct
+    ``(id, copy)`` pair is one physical object; objects sharing a name are
+    grouped and counted, in order of their first id.
+    """
+
+    key = "objects"
+    _RE = re.compile(r"^;\s*printing object\s+(.+?)\s+id:(\d+)\s+copy\s+(\d+)\s*$")
+
+    def __init__(self):
+        self.instances = {}  # (id, copy) -> name
+
+    def feed(self, line, cmd, offset, ctx):
+        if cmd or not line.startswith("; printing object"):
+            return
+        m = self._RE.match(line)
+        if m:
+            self.instances.setdefault((int(m.group(2)), int(m.group(3))), m.group(1))
+
+    def finish(self, ctx, size):
+        groups = {}  # name -> count; dicts keep insertion order
+        for key in sorted(self.instances):
+            name = self.instances[key]
+            groups[name] = groups.get(name, 0) + 1
+        return {
+            "total": len(self.instances),
+            "names": [{"name": n, "count": c} for n, c in groups.items()],
+        }
+
+
 #: Order matters only in that ConfigCollector must be first.
-COLLECTORS = [ConfigCollector, LayerCollector, TimeCollector, SwapCollector, PlateCollector]
+COLLECTORS = [
+    ConfigCollector,
+    LayerCollector,
+    TimeCollector,
+    SwapCollector,
+    PlateCollector,
+    ObjectCollector,
+]
 
 
 def analyze_lines(lines, size=None):

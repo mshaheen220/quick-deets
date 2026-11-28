@@ -19,6 +19,7 @@
 .qd-card-value { font-size: 26px; line-height: 1.25; font-weight: bold; margin-top: 4px; }
 .qd-card-sub { font-size: 12px; opacity: 0.8; margin-top: 2px; word-break: break-word; }
 .qd-badge { vertical-align: middle; font-size: 11px; margin-left: 4px; }
+.qd-card-list { margin: 6px 0 0 18px; font-size: 15px; font-weight: bold; line-height: 1.4; word-break: break-word; }
 
 .qd-swatch {
     display: inline-block; width: 0.8em; height: 0.8em; border-radius: 50%;

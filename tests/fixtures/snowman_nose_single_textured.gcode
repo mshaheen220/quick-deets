@@ -42,6 +42,7 @@ G1 E1.2 F2400
 M73 P75 R1
 M73 P76 R1
 M73 P77 R1
+; printing object snowman nose id:0 copy 0
 M73 P78 R1
 ;LAYER_CHANGE
 ;Z:0.36
@@ -51,6 +52,7 @@ G1 E-.84 F2400
 G1 X109.979 Y112.072 E-.02892
 M104 S200 ; set nozzle temperature
 M140 S55 ; set bed temperature
+; printing object snowman nose id:0 copy 0
 M73 P79 R1
 ;LAYER_CHANGE
 ;Z:0.52
@@ -58,6 +60,7 @@ M73 P79 R1
 ;0.52
 G1 E-.84 F2400
 G1 X110.142 Y111.365 E-.04779
+; printing object snowman nose id:0 copy 0
 M73 P80 R1
 ;LAYER_CHANGE
 ;Z:0.68
@@ -65,6 +68,7 @@ M73 P80 R1
 ;0.68
 G1 E-.84 F2400
 G1 X110.401 Y111.145 E-.17817
+; printing object snowman nose id:0 copy 0
 M73 P81 R1
 ;LAYER_CHANGE
 ;Z:0.84
@@ -72,6 +76,7 @@ M73 P81 R1
 ;0.84
 G1 E-.84 F2400
 G1 X110.41 Y111.129 E-.18754
+; printing object snowman nose id:0 copy 0
 M73 P82 R1
 ;LAYER_CHANGE
 ;Z:1
@@ -79,6 +84,7 @@ M73 P82 R1
 ;1
 G1 E-.84 F2400
 G1 X110.354 Y111.152 E-.16691
+; printing object snowman nose id:0 copy 0
 M73 P83 R1
 ;LAYER_CHANGE
 ;Z:1.16
@@ -86,6 +92,7 @@ M73 P83 R1
 ;1.16
 G1 E-.84 F2400
 G1 X110.027 Y111.202 E-.02318
+; printing object snowman nose id:0 copy 0
 M73 P84 R1
 ;LAYER_CHANGE
 ;Z:1.32
@@ -93,6 +100,7 @@ M73 P84 R1
 ;1.32
 G1 E-.84 F2400
 G1 X110.345 Y111.153 E-.18138
+; printing object snowman nose id:0 copy 0
 M73 P84 R0
 ;LAYER_CHANGE
 ;Z:1.48
@@ -100,6 +108,7 @@ M73 P84 R0
 ;1.48
 G1 E-.84 F2400
 G1 X109.555 Y111.804 E-.19008
+; printing object snowman nose id:0 copy 0
 M73 P85 R0
 ;LAYER_CHANGE
 ;Z:1.64
@@ -107,6 +116,7 @@ M73 P85 R0
 ;1.64
 G1 E-.84 F2400
 G1 X109.812 Y111.807 E-.07135
+; printing object snowman nose id:0 copy 0
 M73 P86 R0
 ;LAYER_CHANGE
 ;Z:1.8
@@ -114,12 +124,14 @@ M73 P86 R0
 ;1.8
 G1 E-.84 F2400
 G1 X109.572 Y111.721 E-.16934
+; printing object snowman nose id:0 copy 0
 ;LAYER_CHANGE
 ;Z:1.96
 ;BEFORE_LAYER_CHANGE
 ;1.96
 G1 E-.84 F2400
 G1 X109.87 Y111.729 E-.02551
+; printing object snowman nose id:0 copy 0
 M73 P87 R0
 ;LAYER_CHANGE
 ;Z:2.12
@@ -127,12 +139,14 @@ M73 P87 R0
 ;2.12
 G1 E-.84 F2400
 G1 X109.425 Y111.588 E-.22375
+; printing object snowman nose id:0 copy 0
 ;LAYER_CHANGE
 ;Z:2.28
 ;BEFORE_LAYER_CHANGE
 ;2.28
 G1 E-.84 F2400
 G1 X109.452 Y111.551 E-.20444
+; printing object snowman nose id:0 copy 0
 M73 P88 R0
 ;LAYER_CHANGE
 ;Z:2.44
@@ -140,6 +154,7 @@ M73 P88 R0
 ;2.44
 G1 E-.84 F2400
 G1 X110.867 Y109.797 E-.36
+; printing object snowman nose id:0 copy 0
 M73 P89 R0
 ;LAYER_CHANGE
 ;Z:2.6
@@ -147,6 +162,7 @@ M73 P89 R0
 ;2.6
 G1 E-.84 F2400
 G1 X110.128 Y109.316 E-.09794
+; printing object snowman nose id:0 copy 0
 M73 P90 R0
 ;LAYER_CHANGE
 ;Z:2.76
@@ -154,12 +170,14 @@ M73 P90 R0
 ;2.76
 G1 E-.84 F2400
 G1 X110.103 Y109.367 E-.09412
+; printing object snowman nose id:0 copy 0
 ;LAYER_CHANGE
 ;Z:2.92
 ;BEFORE_LAYER_CHANGE
 ;2.92
 G1 E-.84 F2400
 G1 X110.521 Y109.735 E-.08238
+; printing object snowman nose id:0 copy 0
 M73 P91 R0
 ;LAYER_CHANGE
 ;Z:3.08
@@ -167,6 +185,7 @@ M73 P91 R0
 ;3.08
 G1 E-.84 F2400
 G1 X110.318 Y110.421 E-.08226
+; printing object snowman nose id:0 copy 0
 M73 P92 R0
 ;LAYER_CHANGE
 ;Z:3.24
@@ -174,12 +193,14 @@ M73 P92 R0
 ;3.24
 G1 E-.84 F2400
 G1 X110.458 Y110.142 E-.12125
+; printing object snowman nose id:0 copy 0
 ;LAYER_CHANGE
 ;Z:3.4
 ;BEFORE_LAYER_CHANGE
 ;3.4
 G1 E-.84 F2400
 G1 X110.4 Y110.14 E-.08834
+; printing object snowman nose id:0 copy 0
 M73 P93 R0
 ;LAYER_CHANGE
 ;Z:3.56
@@ -187,12 +208,14 @@ M73 P93 R0
 ;3.56
 G1 E-.84 F2400
 G1 X110.198 Y109.68 E-.06935
+; printing object snowman nose id:0 copy 0
 ;LAYER_CHANGE
 ;Z:3.72
 ;BEFORE_LAYER_CHANGE
 ;3.72
 G1 E-.84 F2400
 G1 X110.012 Y109.626 E-.08587
+; printing object snowman nose id:0 copy 0
 M73 P94 R0
 ;LAYER_CHANGE
 ;Z:3.88
@@ -200,18 +223,21 @@ M73 P94 R0
 ;3.88
 G1 E-.84 F2400
 G1 X110.064 Y110.256 E-.07179
+; printing object snowman nose id:0 copy 0
 ;LAYER_CHANGE
 ;Z:4.04
 ;BEFORE_LAYER_CHANGE
 ;4.04
 G1 E-.84 F2400
 G1 X110.026 Y110.236 E-.072
+; printing object snowman nose id:0 copy 0
 ;LAYER_CHANGE
 ;Z:4.2
 ;BEFORE_LAYER_CHANGE
 ;4.2
 G1 E-.84 F2400
 G1 X109.892 Y109.839 E-.05429
+; printing object snowman nose id:0 copy 0
 M73 P95 R0
 ;LAYER_CHANGE
 ;Z:4.36
@@ -219,18 +245,21 @@ M73 P95 R0
 ;4.36
 G1 E-1.03981 F2400
 G1 X110.032 Y110.053 E-.01375
+; printing object snowman nose id:0 copy 0
 ;LAYER_CHANGE
 ;Z:4.52
 ;BEFORE_LAYER_CHANGE
 ;4.52
 G1 E-.84 F2400
 G1 X109.462 Y110.581 E-.14668
+; printing object snowman nose id:0 copy 0
 ;LAYER_CHANGE
 ;Z:4.68
 ;BEFORE_LAYER_CHANGE
 ;4.68
 G1 E-.84 F2400
 G1 X109.584 Y110.431 E-.12159
+; printing object snowman nose id:0 copy 0
 ; filament end gcode
 M73 P96 R0
 M73 P98 R0

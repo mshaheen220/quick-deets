@@ -57,13 +57,17 @@ M104 S220 ; set nozzle temperature
 G1 E-1.2 F2400
 G1 E1.2 F2400
 M73 P3 R142
+; printing object ferrero wrapper id:2 copy 0
 M73 P4 R142
 M73 P4 R141
+; printing object ferrero wrapper id:0 copy 0
 M73 P4 R140
 M73 P5 R140
+; printing object ferrero wrapper id:1 copy 0
 M73 P5 R139
 M73 P6 R139
 M73 P6 R138
+; printing object ferrero wrapper id:3 copy 0
 M73 P6 R137
 M73 P7 R137
 ;LAYER_CHANGE
@@ -74,9 +78,13 @@ G1 E-.84 F2400
 G1 X64.427 Y83.533 E-.36
 M104 S210 ; set nozzle temperature
 M140 S60 ; set bed temperature
+; printing object ferrero wrapper id:2 copy 0
 M73 P7 R136
+; printing object ferrero wrapper id:0 copy 0
 M73 P8 R136
+; printing object ferrero wrapper id:1 copy 0
 M73 P8 R135
+; printing object ferrero wrapper id:3 copy 0
 M73 P8 R134
 ;LAYER_CHANGE
 ;Z:0.52
@@ -84,18 +92,26 @@ M73 P8 R134
 ;0.52
 G1 E-.84 F2400
 G1 X61.537 Y65.359 E-.36
+; printing object ferrero wrapper id:2 copy 0
 M73 P9 R134
+; printing object ferrero wrapper id:0 copy 0
 M73 P9 R133
+; printing object ferrero wrapper id:1 copy 0
 M73 P10 R133
 M73 P10 R132
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:0.68
 ;BEFORE_LAYER_CHANGE
 ;0.68
 G1 E-1.1727 F2400
 G1 X67.115 Y86.286 E-.0273
+; printing object ferrero wrapper id:2 copy 0
 M73 P10 R131
+; printing object ferrero wrapper id:0 copy 0
 M73 P11 R131
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 M73 P11 R130
 ;LAYER_CHANGE
 ;Z:0.84
@@ -103,25 +119,37 @@ M73 P11 R130
 ;0.84
 G1 E-1.06057 F2400
 G1 X66.379 Y66.593 E-.0096
+; printing object ferrero wrapper id:2 copy 0
 M73 P12 R130
+; printing object ferrero wrapper id:0 copy 0
 M73 P12 R129
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:1
 ;BEFORE_LAYER_CHANGE
 ;1
 G1 E-.88 F2400
 G1 X82.553 Y84.33 E-.15165
+; printing object ferrero wrapper id:2 copy 0
 M73 P12 R128
 M73 P13 R128
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
 M73 P13 R127
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:1.16
 ;BEFORE_LAYER_CHANGE
 ;1.16
 G1 E-1.06057 F2400
 G1 X66.379 Y66.593 E-.0096
+; printing object ferrero wrapper id:2 copy 0
 M73 P14 R127
+; printing object ferrero wrapper id:0 copy 0
 M73 P14 R126
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 M73 P14 R125
 M73 P15 R125
 ;LAYER_CHANGE
@@ -130,21 +158,33 @@ M73 P15 R125
 ;1.32
 G1 E-.88 F2400
 G1 X80.255 Y65.752 E-.045
+; printing object ferrero wrapper id:2 copy 0
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
 M73 P15 R124
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:1.48
 ;BEFORE_LAYER_CHANGE
 ;1.48
 G1 E-.88 F2400
 G1 X62.835 Y64.252 E-.29334
+; printing object ferrero wrapper id:2 copy 0
+; printing object ferrero wrapper id:0 copy 0
 M73 P16 R124
+; printing object ferrero wrapper id:1 copy 0
 M73 P16 R123
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:1.64
 ;BEFORE_LAYER_CHANGE
 ;1.64
 G1 E-.88 F2400
 G1 X82.464 Y62.142 E-.0642
+; printing object ferrero wrapper id:2 copy 0
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 M73 P16 R122
 M73 P17 R122
 ;LAYER_CHANGE
@@ -153,6 +193,10 @@ M73 P17 R122
 ;1.8
 G1 E-.88 F2400
 G1 X62.314 Y64.643 E-.03565
+; printing object ferrero wrapper id:2 copy 0
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 M73 P17 R121
 ;LAYER_CHANGE
 ;Z:1.96
@@ -160,7 +204,11 @@ M73 P17 R121
 ;1.96
 G1 E-.88 F2400
 G1 X82.516 Y62.082 E-.06011
+; printing object ferrero wrapper id:2 copy 0
+; printing object ferrero wrapper id:0 copy 0
 M73 P18 R121
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 M73 P18 R120
 ;LAYER_CHANGE
 ;Z:2.12
@@ -168,6 +216,10 @@ M73 P18 R120
 ;2.12
 G1 E-.88 F2400
 G1 X82.787 Y84.518 E-.1609
+; printing object ferrero wrapper id:2 copy 0
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 M73 P18 R119
 ;LAYER_CHANGE
 ;Z:2.28
@@ -175,37 +227,57 @@ M73 P18 R119
 ;2.28
 G1 E-.88 F2400
 G1 X82.572 Y62.024 E-.05674
+; printing object ferrero wrapper id:2 copy 0
 M73 P19 R119
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:2.44
 ;BEFORE_LAYER_CHANGE
 ;2.44
 G1 E-.88 F2400
 G1 X62.348 Y64.461 E-.09751
+; printing object ferrero wrapper id:2 copy 0
 M73 P19 R118
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
 M73 P20 R118
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:2.6
 ;BEFORE_LAYER_CHANGE
 ;2.6
 G1 E-.88 F2400
 G1 X82.638 Y61.964 E-.05566
+; printing object ferrero wrapper id:2 copy 0
 M73 P20 R117
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:2.76
 ;BEFORE_LAYER_CHANGE
 ;2.76
 G1 E-.88 F2400
 G1 X62.302 Y64.414 E-.09543
+; printing object ferrero wrapper id:2 copy 0
 M73 P20 R116
 M73 P21 R116
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:2.92
 ;BEFORE_LAYER_CHANGE
 ;2.92
 G1 E-.88 F2400
 G1 X82.871 Y61.933 E-.12787
+; printing object ferrero wrapper id:2 copy 0
 M73 P21 R115
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 M73 P22 R115
 ;LAYER_CHANGE
 ;Z:3.08
@@ -213,22 +285,34 @@ M73 P22 R115
 ;3.08
 G1 E-.88 F2400
 G1 X62.285 Y64.343 E-.10733
+; printing object ferrero wrapper id:2 copy 0
+; printing object ferrero wrapper id:0 copy 0
 M73 P22 R114
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:3.24
 ;BEFORE_LAYER_CHANGE
 ;3.24
 G1 E-.88 F2400
 G1 X62.407 Y82.447 E-.18693
+; printing object ferrero wrapper id:2 copy 0
+; printing object ferrero wrapper id:0 copy 0
 M73 P23 R114
 M73 P23 R113
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:3.4
 ;BEFORE_LAYER_CHANGE
 ;3.4
 G1 E-.88 F2400
 G1 X82.876 Y84.808 E-.09064
+; printing object ferrero wrapper id:2 copy 0
+; printing object ferrero wrapper id:0 copy 0
 M73 P23 R112
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 M73 P24 R112
 ;LAYER_CHANGE
 ;Z:3.56
@@ -236,22 +320,34 @@ M73 P24 R112
 ;3.56
 G1 E-.88 F2400
 G1 X83.035 Y61.835 E-.14199
+; printing object ferrero wrapper id:2 copy 0
+; printing object ferrero wrapper id:0 copy 0
 M73 P24 R111
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:3.72
 ;BEFORE_LAYER_CHANGE
 ;3.72
 G1 E-.88 F2400
 G1 X62.383 Y82.567 E-.2129
+; printing object ferrero wrapper id:2 copy 0
+; printing object ferrero wrapper id:0 copy 0
 M73 P25 R111
 M73 P25 R110
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:3.88
 ;BEFORE_LAYER_CHANGE
 ;3.88
 G1 E-.88 F2400
 G1 X65.22 Y80.556 E-.11009
+; printing object ferrero wrapper id:2 copy 0
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
 M73 P25 R109
+; printing object ferrero wrapper id:3 copy 0
 M73 P26 R109
 ;LAYER_CHANGE
 ;Z:4.04
@@ -259,37 +355,57 @@ M73 P26 R109
 ;4.04
 G1 E-.88 F2400
 G1 X62.047 Y82.359 E-.05722
+; printing object ferrero wrapper id:2 copy 0
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
 M73 P26 R108
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:4.2
 ;BEFORE_LAYER_CHANGE
 ;4.2
 G1 E-.88 F2400
 G1 X83.159 Y61.704 E-.13538
+; printing object ferrero wrapper id:2 copy 0
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
 M73 P27 R108
 M73 P27 R107
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:4.36
 ;BEFORE_LAYER_CHANGE
 ;4.36
 G1 E-.88 F2400
 G1 X62.076 Y82.464 E-.09554
+; printing object ferrero wrapper id:2 copy 0
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
 M73 P27 R106
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:4.52
 ;BEFORE_LAYER_CHANGE
 ;4.52
 G1 E-.88 F2400
 G1 X83.213 Y61.647 E-.13099
+; printing object ferrero wrapper id:2 copy 0
 M73 P28 R106
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
 M73 P28 R105
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:4.68
 ;BEFORE_LAYER_CHANGE
 ;4.68
 G1 E-.88 F2400
 G1 X61.909 Y82.414 E-.03336
+; printing object ferrero wrapper id:2 copy 0
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
 M73 P29 R105
+; printing object ferrero wrapper id:3 copy 0
 M73 P29 R104
 ;LAYER_CHANGE
 ;Z:4.84
@@ -297,6 +413,10 @@ M73 P29 R104
 ;4.84
 G1 E-.88 F2400
 G1 X65.241 Y80.611 E-.08663
+; printing object ferrero wrapper id:2 copy 0
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 M73 P29 R103
 ;LAYER_CHANGE
 ;Z:5
@@ -304,7 +424,11 @@ M73 P29 R103
 ;5
 G1 E-.88 F2400
 G1 X61.936 Y82.522 E-.07088
+; printing object ferrero wrapper id:2 copy 0
 M73 P30 R103
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 M73 P30 R102
 ;LAYER_CHANGE
 ;Z:5.16
@@ -312,6 +436,10 @@ M73 P30 R102
 ;5.16
 G1 E-.88 F2400
 G1 X65.241 Y80.613 E-.08607
+; printing object ferrero wrapper id:2 copy 0
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 M73 P31 R102
 M73 P31 R101
 ;LAYER_CHANGE
@@ -320,6 +448,10 @@ M73 P31 R101
 ;5.32
 G1 E-.88 F2400
 G1 X62.198 Y82.862 E-.23965
+; printing object ferrero wrapper id:2 copy 0
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 M73 P31 R100
 ;LAYER_CHANGE
 ;Z:5.48
@@ -327,14 +459,22 @@ M73 P31 R100
 ;5.48
 G1 E-.88 F2400
 G1 X65.234 Y80.595 E-.09353
+; printing object ferrero wrapper id:2 copy 0
+; printing object ferrero wrapper id:0 copy 0
 M73 P32 R100
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:5.64
 ;BEFORE_LAYER_CHANGE
 ;5.64
 G1 E-.88 F2400
 G1 X62.037 Y82.789 E-.17427
+; printing object ferrero wrapper id:2 copy 0
 M73 P32 R99
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 M73 P33 R99
 ;LAYER_CHANGE
 ;Z:5.8
@@ -342,22 +482,34 @@ M73 P33 R99
 ;5.8
 G1 E-.88 F2400
 G1 X65.281 Y80.699 E-.04847
+; printing object ferrero wrapper id:2 copy 0
 M73 P33 R98
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:5.96
 ;BEFORE_LAYER_CHANGE
 ;5.96
 G1 E-.88 F2400
 G1 X61.745 Y82.621 E-.04343
+; printing object ferrero wrapper id:2 copy 0
 M73 P33 R97
+; printing object ferrero wrapper id:0 copy 0
 M73 P34 R97
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:6.12
 ;BEFORE_LAYER_CHANGE
 ;6.12
 G1 E-.88 F2400
 G1 X83.36 Y61.286 E-.05185
+; printing object ferrero wrapper id:2 copy 0
 M73 P34 R96
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 M73 P35 R96
 ;LAYER_CHANGE
 ;Z:6.28
@@ -365,7 +517,11 @@ M73 P35 R96
 ;6.28
 G1 E-.88 F2400
 G1 X61.962 Y82.896 E-.18322
+; printing object ferrero wrapper id:2 copy 0
 M73 P35 R95
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:6.44
 ;BEFORE_LAYER_CHANGE
@@ -377,17 +533,25 @@ M117 Change to Extruder 2
 M600
 ; MANUAL_TOOL_CHANGE T1
 M104 S200 ; set nozzle temperature
+; printing object ferrero wrapper id:2 copy 0
 G1 E2 F2400
 G1 X70.689 Y162.77 E.00596
 M73 P35 R94
+; printing object ferrero wrapper id:0 copy 0
 M73 P36 R94
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:6.6
 ;BEFORE_LAYER_CHANGE
 ;6.6
 G1 E-.88 F2400
 G1 X61.864 Y82.889 E-.15578
+; printing object ferrero wrapper id:2 copy 0
 M73 P36 R93
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 M73 P37 R93
 ;LAYER_CHANGE
 ;Z:6.76
@@ -395,22 +559,34 @@ M73 P37 R93
 ;6.76
 G1 E-.88 F2400
 G1 X65.244 Y80.618 E-.08385
+; printing object ferrero wrapper id:2 copy 0
 M73 P37 R92
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:6.92
 ;BEFORE_LAYER_CHANGE
 ;6.92
 G1 E-.88 F2400
 G1 X61.777 Y82.899 E-.13361
+; printing object ferrero wrapper id:2 copy 0
 M73 P37 R91
+; printing object ferrero wrapper id:0 copy 0
 M73 P38 R91
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:7.08
 ;BEFORE_LAYER_CHANGE
 ;7.08
 G1 E-.88 F2400
 G1 X65.231 Y80.587 E-.09716
+; printing object ferrero wrapper id:2 copy 0
 M73 P38 R90
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 M73 P39 R90
 ;LAYER_CHANGE
 ;Z:7.24
@@ -418,15 +594,23 @@ M73 P39 R90
 ;7.24
 G1 E-.88 F2400
 G1 X61.875 Y83.097 E-.21195
+; printing object ferrero wrapper id:2 copy 0
 M73 P39 R89
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:7.4
 ;BEFORE_LAYER_CHANGE
 ;7.4
 G1 E-.88 F2400
 G1 X65.29 Y80.714 E-.04126
+; printing object ferrero wrapper id:2 copy 0
 M73 P39 R88
+; printing object ferrero wrapper id:0 copy 0
 M73 P40 R88
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:7.56
 ;BEFORE_LAYER_CHANGE
@@ -439,9 +623,13 @@ M600
 ; MANUAL_TOOL_CHANGE T0
 M104 S210 ; set nozzle temperature
 ; Filament gcode
+; printing object ferrero wrapper id:2 copy 0
 G1 E2 F2400
 G1 X70.651 Y163.072 E.00503
 M73 P40 R87
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 M73 P41 R87
 ;LAYER_CHANGE
 ;Z:7.72
@@ -449,30 +637,46 @@ M73 P41 R87
 ;7.72
 G1 E-.88 F2400
 G1 X65.175 Y79.201 E-.32
+; printing object ferrero wrapper id:2 copy 0
 M73 P41 R86
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:7.88
 ;BEFORE_LAYER_CHANGE
 ;7.88
 G1 E-.88 F2400
 G1 X61.801 Y83.221 E-.22452
+; printing object ferrero wrapper id:2 copy 0
 M73 P41 R85
 M73 P42 R85
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:8.04
 ;BEFORE_LAYER_CHANGE
 ;8.04
 G1 E-.88 F2400
 G1 X65.302 Y80.736 E-.03126
+; printing object ferrero wrapper id:2 copy 0
 M73 P42 R84
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
 M73 P43 R84
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:8.2
 ;BEFORE_LAYER_CHANGE
 ;8.2
 G1 E-.88 F2400
 G1 X61.762 Y83.28 E-.22978
+; printing object ferrero wrapper id:2 copy 0
 M73 P43 R83
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 M73 P43 R82
 ;LAYER_CHANGE
 ;Z:8.36
@@ -480,7 +684,11 @@ M73 P43 R82
 ;8.36
 G1 E-.88 F2400
 G1 X65.303 Y80.738 E-.03003
+; printing object ferrero wrapper id:2 copy 0
 M73 P44 R82
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 M73 P44 R81
 ;LAYER_CHANGE
 ;Z:8.52
@@ -488,7 +696,11 @@ M73 P44 R81
 ;8.52
 G1 E-.88 F2400
 G1 X61.389 Y82.999 E-.04387
+; printing object ferrero wrapper id:2 copy 0
+; printing object ferrero wrapper id:0 copy 0
 M73 P45 R81
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 M73 P45 R80
 ;LAYER_CHANGE
 ;Z:8.68
@@ -496,17 +708,25 @@ M73 P45 R80
 ;8.68
 G1 E-.88 F2400
 G1 X65.253 Y80.641 E-.07371
+; printing object ferrero wrapper id:2 copy 0
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
 M73 P45 R79
 M73 P46 R79
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:8.84
 ;BEFORE_LAYER_CHANGE
 ;8.84
 G1 E-.88 F2400
 G1 X78.643 Y65.004 E-.32
+; printing object ferrero wrapper id:2 copy 0
 M73 P46 R78
+; printing object ferrero wrapper id:0 copy 0
 M73 P47 R78
 M73 P47 R77
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 M73 P47 R76
 M73 P48 R76
 ;LAYER_CHANGE
@@ -515,9 +735,13 @@ M73 P48 R76
 ;9
 G1 E-.88 F2400
 G1 X71.221 Y57.11 E-.10914
+; printing object ferrero wrapper id:2 copy 0
 M73 P48 R75
+; printing object ferrero wrapper id:0 copy 0
 M73 P49 R75
+; printing object ferrero wrapper id:1 copy 0
 M73 P49 R74
+; printing object ferrero wrapper id:3 copy 0
 M73 P50 R74
 M73 P50 R73
 ;LAYER_CHANGE
@@ -526,8 +750,12 @@ M73 P50 R73
 ;9.16
 G1 E-.88 F2400
 G1 X62.212 Y85.926 E-.05463
+; printing object ferrero wrapper id:2 copy 0
+; printing object ferrero wrapper id:0 copy 0
 M73 P50 R72
+; printing object ferrero wrapper id:1 copy 0
 M73 P51 R72
+; printing object ferrero wrapper id:3 copy 0
 M73 P51 R71
 ;LAYER_CHANGE
 ;Z:9.32
@@ -535,9 +763,13 @@ M73 P51 R71
 ;9.32
 G1 E-.84 F2400
 G1 X66.531 Y83.908 E-.36
+; printing object ferrero wrapper id:2 copy 0
 M73 P52 R71
 M73 P52 R70
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
 M73 P52 R69
+; printing object ferrero wrapper id:3 copy 0
 M73 P53 R69
 ;LAYER_CHANGE
 ;Z:9.48
@@ -545,10 +777,14 @@ M73 P53 R69
 ;9.48
 G1 E-.88 F2400
 G1 X84.097 Y60.654 E-.05366
+; printing object ferrero wrapper id:2 copy 0
 M73 P53 R68
+; printing object ferrero wrapper id:0 copy 0
 M73 P54 R68
 M73 P54 R67
+; printing object ferrero wrapper id:1 copy 0
 M73 P54 R66
+; printing object ferrero wrapper id:3 copy 0
 M73 P55 R66
 ;LAYER_CHANGE
 ;Z:9.64
@@ -556,7 +792,11 @@ M73 P55 R66
 ;9.64
 G1 E-.88 F2400
 G1 X74.977 Y56.998 E-.22676
+; printing object ferrero wrapper id:2 copy 0
 M73 P55 R65
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 M73 P56 R65
 M73 P56 R64
 ;LAYER_CHANGE
@@ -565,6 +805,10 @@ M73 P56 R64
 ;9.8
 G1 E-.88 F2400
 G1 X64.275 Y83.707 E-.22864
+; printing object ferrero wrapper id:2 copy 0
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 M73 P56 R63
 ;LAYER_CHANGE
 ;Z:9.96
@@ -572,31 +816,47 @@ M73 P56 R63
 ;9.96
 G1 E-.88 F2400
 G1 X82.14 Y83.551 E-.32
+; printing object ferrero wrapper id:2 copy 0
 M73 P57 R63
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
 M73 P57 R62
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:10.12
 ;BEFORE_LAYER_CHANGE
 ;10.12
 G1 E-.88 F2400
 G1 X64.276 Y83.707 E-.22833
+; printing object ferrero wrapper id:2 copy 0
+; printing object ferrero wrapper id:0 copy 0
 M73 P58 R62
+; printing object ferrero wrapper id:1 copy 0
 M73 P58 R61
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:10.28
 ;BEFORE_LAYER_CHANGE
 ;10.28
 G1 E-.88 F2400
 G1 X82.14 Y83.551 E-.32
+; printing object ferrero wrapper id:2 copy 0
+; printing object ferrero wrapper id:0 copy 0
 M73 P58 R60
+; printing object ferrero wrapper id:1 copy 0
 M73 P59 R60
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:10.44
 ;BEFORE_LAYER_CHANGE
 ;10.44
 G1 E-.88 F2400
 G1 X64.107 Y83.552 E-.32
+; printing object ferrero wrapper id:2 copy 0
+; printing object ferrero wrapper id:0 copy 0
 M73 P59 R59
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:10.6
 ;BEFORE_LAYER_CHANGE
@@ -608,18 +868,26 @@ M117 Change to Extruder 2
 M600
 ; MANUAL_TOOL_CHANGE T1
 M104 S200 ; set nozzle temperature
+; printing object ferrero wrapper id:2 copy 0
 G1 E2 F2400
 G1 X70.723 Y163.924 E.00196
 M73 P60 R59
 M73 P60 R58
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:10.76
 ;BEFORE_LAYER_CHANGE
 ;10.76
 G1 E-.88 F2400
 G1 X57.648 Y75.524 E-.23276
+; printing object ferrero wrapper id:2 copy 0
 M73 P60 R57
 M73 P61 R57
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 M73 P61 R56
 ;LAYER_CHANGE
 ;Z:10.92
@@ -627,10 +895,14 @@ M73 P61 R56
 ;10.92
 G1 E-.84 F2400
 G1 X86.78 Y74.034 E-.36
+; printing object ferrero wrapper id:2 copy 0
 M73 P62 R56
 M73 P62 R55
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
 M73 P62 R54
 M73 P63 R54
+; printing object ferrero wrapper id:3 copy 0
 M73 P63 R53
 ;LAYER_CHANGE
 ;Z:11.08
@@ -638,19 +910,27 @@ M73 P63 R53
 ;11.08
 G1 E-.84 F2400
 G1 X87.31 Y82.458 E-.36
+; printing object ferrero wrapper id:2 copy 0
 M73 P64 R53
+; printing object ferrero wrapper id:0 copy 0
 M73 P64 R52
+; printing object ferrero wrapper id:1 copy 0
 M73 P64 R51
 M73 P65 R51
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:11.24
 ;BEFORE_LAYER_CHANGE
 ;11.24
 G1 E-.84 F2400
 G1 X76.504 Y57.485 E-.1952
+; printing object ferrero wrapper id:2 copy 0
 M73 P65 R50
+; printing object ferrero wrapper id:0 copy 0
 M73 P66 R50
 M73 P66 R49
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 M73 P66 R48
 M73 P67 R48
 ;LAYER_CHANGE
@@ -659,20 +939,28 @@ M73 P67 R48
 ;11.4
 G1 E-.84 F2400
 G1 X71.032 Y87.928 E-.36
+; printing object ferrero wrapper id:2 copy 0
+; printing object ferrero wrapper id:0 copy 0
 M73 P67 R47
+; printing object ferrero wrapper id:1 copy 0
 M73 P68 R47
 M73 P68 R46
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:11.56
 ;BEFORE_LAYER_CHANGE
 ;11.56
 G1 E-.84 F2400
 G1 X65.961 Y89.111 E-.2771
+; printing object ferrero wrapper id:2 copy 0
 M73 P68 R45
 M73 P69 R45
+; printing object ferrero wrapper id:0 copy 0
 M73 P69 R44
+; printing object ferrero wrapper id:1 copy 0
 M73 P70 R44
 M73 P70 R43
+; printing object ferrero wrapper id:3 copy 0
 M73 P70 R42
 ;LAYER_CHANGE
 ;Z:11.72
@@ -686,23 +974,35 @@ M600
 ; MANUAL_TOOL_CHANGE T0
 M104 S210 ; set nozzle temperature
 ; Filament gcode
+; printing object ferrero wrapper id:2 copy 0
 G1 E2 F2400
 G1 X70.861 Y163.95 E.00139
 M73 P71 R42
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:11.88
 ;BEFORE_LAYER_CHANGE
 ;11.88
 G1 E-.84 F2400
 G1 X70.696 Y91.205 E-.12347
+; printing object ferrero wrapper id:2 copy 0
+; printing object ferrero wrapper id:0 copy 0
 M73 P71 R41
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:12.04
 ;BEFORE_LAYER_CHANGE
 ;12.04
 G1 E-.84 F2400
 G1 X70.765 Y91.224 E-.08969
+; printing object ferrero wrapper id:2 copy 0
 M73 P72 R41
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 M73 P72 R40
 ;LAYER_CHANGE
 ;Z:12.2
@@ -710,49 +1010,77 @@ M73 P72 R40
 ;12.2
 G1 E-.84 F2400
 G1 X70.764 Y91.241 E-.08635
+; printing object ferrero wrapper id:2 copy 0
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:12.36
 ;BEFORE_LAYER_CHANGE
 ;12.36
 G1 E-.84 F2400
 G1 X70.549 Y91.264 E-.18175
+; printing object ferrero wrapper id:2 copy 0
 M73 P72 R39
+; printing object ferrero wrapper id:0 copy 0
 M73 P73 R39
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:12.52
 ;BEFORE_LAYER_CHANGE
 ;12.52
 G1 E-.84 F2400
 G1 X70.647 Y91.285 E-.13126
+; printing object ferrero wrapper id:2 copy 0
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
 M73 P73 R38
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:12.68
 ;BEFORE_LAYER_CHANGE
 ;12.68
 G1 E-.84 F2400
 G1 X70.886 Y91.263 E-.02122
+; printing object ferrero wrapper id:2 copy 0
+; printing object ferrero wrapper id:0 copy 0
 M73 P74 R38
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:12.84
 ;BEFORE_LAYER_CHANGE
 ;12.84
 G1 E-.84 F2400
 G1 X70.881 Y91.281 E-.02004
+; printing object ferrero wrapper id:2 copy 0
 M73 P74 R37
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:13
 ;BEFORE_LAYER_CHANGE
 ;13
 G1 E-.84 F2400
 G1 X70.804 Y91.316 E-.05399
+; printing object ferrero wrapper id:2 copy 0
+; printing object ferrero wrapper id:0 copy 0
 M73 P75 R37
 M73 P75 R36
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:13.16
 ;BEFORE_LAYER_CHANGE
 ;13.16
 G1 E-.84 F2400
 G1 X70.801 Y91.334 E-.04985
+; printing object ferrero wrapper id:2 copy 0
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 M73 P75 R35
 ;LAYER_CHANGE
 ;Z:13.32
@@ -760,28 +1088,44 @@ M73 P75 R35
 ;13.32
 G1 E-.84 F2400
 G1 X71.098 Y90.681 E-.11798
+; printing object ferrero wrapper id:2 copy 0
+; printing object ferrero wrapper id:0 copy 0
 M73 P76 R35
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:13.48
 ;BEFORE_LAYER_CHANGE
 ;13.48
 G1 E-.84 F2400
 G1 X70.589 Y91.389 E-.13373
+; printing object ferrero wrapper id:2 copy 0
 M73 P76 R34
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:13.64
 ;BEFORE_LAYER_CHANGE
 ;13.64
 G1 E-.84 F2400
 G1 X70.583 Y91.407 E-.13373
+; printing object ferrero wrapper id:2 copy 0
+; printing object ferrero wrapper id:0 copy 0
 M73 P77 R34
+; printing object ferrero wrapper id:1 copy 0
 M73 P77 R33
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:13.8
 ;BEFORE_LAYER_CHANGE
 ;13.8
 G1 E-.84 F2400
 G1 X70.713 Y91.426 E-.0807
+; printing object ferrero wrapper id:2 copy 0
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 M73 P77 R32
 ;LAYER_CHANGE
 ;Z:13.96
@@ -789,72 +1133,112 @@ M73 P77 R32
 ;13.96
 G1 E-.84 F2400
 G1 X70.574 Y91.443 E-.13906
+; printing object ferrero wrapper id:2 copy 0
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
 M73 P78 R32
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:14.12
 ;BEFORE_LAYER_CHANGE
 ;14.12
 G1 E-.84 F2400
 G1 X70.778 Y91.435 E-.04174
+; printing object ferrero wrapper id:2 copy 0
+; printing object ferrero wrapper id:0 copy 0
 M73 P78 R31
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:14.28
 ;BEFORE_LAYER_CHANGE
 ;14.28
 G1 E-.84 F2400
 G1 X70.773 Y91.452 E-.03947
+; printing object ferrero wrapper id:2 copy 0
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
 M73 P79 R31
 M73 P79 R30
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:14.44
 ;BEFORE_LAYER_CHANGE
 ;14.44
 G1 E-.84 F2400
 G1 X70.799 Y91.467 E-.023
+; printing object ferrero wrapper id:2 copy 0
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:14.6
 ;BEFORE_LAYER_CHANGE
 ;14.6
 G1 E-.84 F2400
 G1 X70.798 Y91.485 E-.02074
+; printing object ferrero wrapper id:2 copy 0
 M73 P79 R29
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
 M73 P80 R29
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:14.76
 ;BEFORE_LAYER_CHANGE
 ;14.76
 G1 E-.84 F2400
 G1 X70.75 Y91.523 E-.04625
+; printing object ferrero wrapper id:2 copy 0
+; printing object ferrero wrapper id:0 copy 0
 M73 P80 R28
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:14.92
 ;BEFORE_LAYER_CHANGE
 ;14.92
 G1 E-.84 F2400
 G1 X70.75 Y91.541 E-.04428
+; printing object ferrero wrapper id:2 copy 0
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
 M73 P81 R28
 M73 P81 R27
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:15.08
 ;BEFORE_LAYER_CHANGE
 ;15.08
 G1 E-.84 F2400
 G1 X70.735 Y91.545 E-.04492
+; printing object ferrero wrapper id:2 copy 0
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:15.24
 ;BEFORE_LAYER_CHANGE
 ;15.24
 G1 E-.84 F2400
 G1 X70.637 Y91.577 E-.09071
+; printing object ferrero wrapper id:2 copy 0
 M73 P81 R26
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
 M73 P82 R26
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:15.4
 ;BEFORE_LAYER_CHANGE
 ;15.4
 G1 E-.84 F2400
 G1 X70.941 Y90.938 E-.06384
+; printing object ferrero wrapper id:2 copy 0
 M73 P82 R25
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 M73 P83 R25
 ;LAYER_CHANGE
 ;Z:15.56
@@ -862,7 +1246,11 @@ M73 P83 R25
 ;15.56
 G1 E-.84 F2400
 G1 X71.022 Y90.949 E-.08496
+; printing object ferrero wrapper id:2 copy 0
 M73 P83 R24
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 M73 P83 R23
 ;LAYER_CHANGE
 ;Z:15.72
@@ -870,17 +1258,25 @@ M73 P83 R23
 ;15.72
 G1 E-.84 F2400
 G1 X70.958 Y90.959 E-.0618
+; printing object ferrero wrapper id:2 copy 0
 M73 P84 R23
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
 M73 P84 R22
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:15.88
 ;BEFORE_LAYER_CHANGE
 ;15.88
 G1 E-.84 F2400
 G1 X70.949 Y90.973 E-.07019
+; printing object ferrero wrapper id:2 copy 0
 M73 P85 R22
 M73 P85 R21
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
 M73 P85 R20
+; printing object ferrero wrapper id:3 copy 0
 M73 P86 R20
 ;LAYER_CHANGE
 ;Z:16.04
@@ -888,9 +1284,13 @@ M73 P86 R20
 ;16.04
 G1 E-.84 F2400
 G1 X70.951 Y90.965 E-.08824
+; printing object ferrero wrapper id:2 copy 0
 M73 P86 R19
+; printing object ferrero wrapper id:0 copy 0
 M73 P87 R19
 M73 P87 R18
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 M73 P87 R17
 M73 P88 R17
 ;LAYER_CHANGE
@@ -899,9 +1299,13 @@ M73 P88 R17
 ;16.2
 G1 E-.84 F2400
 G1 X70.815 Y90.934 E-.02999
+; printing object ferrero wrapper id:2 copy 0
 M73 P88 R16
+; printing object ferrero wrapper id:0 copy 0
 M73 P89 R16
 M73 P89 R15
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 M73 P89 R14
 M73 P90 R14
 ;LAYER_CHANGE
@@ -910,8 +1314,12 @@ M73 P90 R14
 ;16.36
 G1 E-.84 F2400
 G1 X70.806 Y90.863 E-.03034
+; printing object ferrero wrapper id:2 copy 0
 M73 P90 R13
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
 M73 P91 R13
+; printing object ferrero wrapper id:3 copy 0
 M73 P91 R12
 ;LAYER_CHANGE
 ;Z:16.52
@@ -919,25 +1327,37 @@ M73 P91 R12
 ;16.52
 G1 E-1.08077 F2400
 G1 X68.389 Y89.43 E-.03241
+; printing object ferrero wrapper id:2 copy 0
+; printing object ferrero wrapper id:0 copy 0
 M73 P91 R11
+; printing object ferrero wrapper id:1 copy 0
 M73 P92 R11
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:16.68
 ;BEFORE_LAYER_CHANGE
 ;16.68
 G1 E-1.04519 F2400
 G1 X68.428 Y89.443 E-.01268
+; printing object ferrero wrapper id:2 copy 0
 M73 P92 R10
+; printing object ferrero wrapper id:0 copy 0
 M73 P93 R10
+; printing object ferrero wrapper id:1 copy 0
 M73 P93 R9
+; printing object ferrero wrapper id:3 copy 0
 ;LAYER_CHANGE
 ;Z:16.84
 ;BEFORE_LAYER_CHANGE
 ;16.84
 G1 E-1.03825 F2400
 G1 X68.429 Y89.449 E-.01406
+; printing object ferrero wrapper id:2 copy 0
+; printing object ferrero wrapper id:0 copy 0
 M73 P93 R8
 M73 P94 R8
+; printing object ferrero wrapper id:1 copy 0
+; printing object ferrero wrapper id:3 copy 0
 M73 P94 R7
 ;LAYER_CHANGE
 ;Z:17
@@ -945,10 +1365,14 @@ M73 P94 R7
 ;17
 G1 E-1.06777 F2400
 G1 X68.384 Y89.44 E-.037
+; printing object ferrero wrapper id:2 copy 0
 M73 P95 R7
 M73 P95 R6
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
 M73 P95 R5
 M73 P96 R5
+; printing object ferrero wrapper id:3 copy 0
 M73 P96 R4
 ;LAYER_CHANGE
 ;Z:17.16
@@ -956,10 +1380,14 @@ M73 P96 R4
 ;17.16
 G1 E-1.07913 F2400
 G1 X60.943 Y87.393 E-.03299
+; printing object ferrero wrapper id:2 copy 0
 M73 P97 R4
 M73 P97 R3
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
 M73 P97 R2
 M73 P98 R2
+; printing object ferrero wrapper id:3 copy 0
 M73 P98 R1
 ;LAYER_CHANGE
 ;Z:17.32
@@ -967,8 +1395,12 @@ M73 P98 R1
 ;17.32
 G1 E-.84 F2400
 G1 X70.968 Y90.982 E-.14732
+; printing object ferrero wrapper id:2 copy 0
 M73 P99 R1
+; printing object ferrero wrapper id:0 copy 0
+; printing object ferrero wrapper id:1 copy 0
 M73 P99 R0
+; printing object ferrero wrapper id:3 copy 0
 ; filament end gcode
 M140 S0 ; turn off heatbed
 M104 S0 ; turn off temperature

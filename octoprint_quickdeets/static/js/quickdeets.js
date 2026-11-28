@@ -43,7 +43,9 @@
      * @param {string} f.icon      Font Awesome 6 classes, e.g. "fa-solid fa-layer-group"
      * @param {number} [f.order]   sort order (lower first), default 100
      * @param {boolean} [f.sidebar] also show in the compact sidebar panel
-     * @param {function} f.render  (snapshot) => {value, sub?, badge?, tone?} or null to hide
+     * @param {function} f.render  (snapshot) => {value, sub?, badge?, tone?, swatch?, list?} or null to hide
+     *        list: array of strings; the tab card shows them as a list instead of `value`
+     *              (the sidebar still shows `value`, so keep it a short summary)
      *        tone: "ok" | "warn" | "alert" | "muted" | "info"
      */
     function registerField(f) {
@@ -143,6 +145,26 @@
         }
     });
 
+    registerField({
+        id: "objects",
+        label: "Objects",
+        icon: "fa-solid fa-cubes",
+        order: 50,
+        sidebar: true,
+        render: function (s) {
+            var o = s.objects || {};
+            if (!o.names || !o.names.length) return { value: "–", sub: "no object labels in file", tone: "muted" };
+            var names = o.names.map(function (g) {
+                return g.count > 1 ? g.name + " (" + g.count + ")" : g.name;
+            });
+            return {
+                value: names.join(", "), // used by the sidebar
+                list: names, // used by the tab card
+                sub: o.total > 1 ? o.total + " objects" : ""
+            };
+        }
+    });
+
     // ---- view model ----------------------------------------------------------
 
     function QuickDeetsViewModel(parameters) {
@@ -192,6 +214,7 @@
                         sub: r.sub || "",
                         badge: r.badge || "",
                         swatch: r.swatch || "",
+                        list: r.list || [],
                         css: ["qd-card", "qd-field-" + f.id, r.tone ? "qd-tone-" + r.tone : "", r.cls || ""].join(" ")
                     };
                 })

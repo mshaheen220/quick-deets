@@ -8,6 +8,7 @@ QuickDeets adds a **QuickDeets** tab and a compact sidebar panel to OctoPrint. T
 | **Time left** | Time remaining for the whole print. Uses the slicer's own estimate (`M73` lines) when the file has them, otherwise OctoPrint's estimate. |
 | **Next color swap** | Countdown to the next filament change (`M600`, or a tool-changing `T` command), the layer it happens on, the color to load, and how many swaps are left. Shows **Swap now** while the printer is waiting for filament. |
 | **Build plate** | Which plate the gcode was sliced for: **Smooth**, **Textured** or **CryoGrip** |
+| **Objects** | The objects on the plate, by name. Several objects with the same name are shown once with a count, e.g. `sack collar (2)` |
 
 Before you print, the dashboard shows the whole file: total layers, total time, the number of swaps and the plate. This is useful for checking that the right plate is on the printer. While printing, it updates live.
 
@@ -56,6 +57,7 @@ QuickDeets relies on these Orca defaults. Check them if a field looks wrong:
 - **Time estimates:** M73 lines must be enabled. In *Printer settings*, the option **Disable set remaining print time** must be **off**; search for "remaining print time" in Orca's settings to find it. It's off by default for Marlin.
 - **Color changes:** *Printer settings → Machine G-code → Change filament G-code* contains `M600`. Per-layer color changes added in Orca's preview slider also use `M600`.
 - **G-code flavor:** Marlin 2.
+- **Object names:** these come from Orca's **Label objects** option in the process settings. It's on by default; search for "label objects" if the Objects card says there are no labels.
 
 ## Troubleshooting
 
@@ -79,6 +81,9 @@ QuickDeets looks for `M600` (and tool-changing `T` commands). If your filament-c
 
 **The layer number doesn't move.**
 Live tracking needs OctoPrint to be streaming the file. Prints started from the printer's own SD card or storage only get OctoPrint's time estimate.
+
+**Objects says "no object labels in file".**
+Orca's **Label objects** option is off, or the file came from another slicer. Turn it on and re-slice.
 
 **After an OctoPrint or plugin update, the numbers look stale.**
 Click **Re-analyze** on the tab.

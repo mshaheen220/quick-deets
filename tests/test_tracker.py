@@ -28,6 +28,7 @@ def test_idle_shows_full_print(cat):
     assert s["swaps"]["total"] == 2 and s["swaps"]["remaining"] == 2
     assert s["swaps"]["next"]["layer"] == 117
     assert s["plate"]["kind"] == "smooth"
+    assert s["objects"] == {"total": 1, "names": [{"name": "cat body", "count": 1}]}
 
 
 def test_layer_tracks_filepos(cat):
@@ -96,6 +97,7 @@ def test_no_analysis_falls_back_to_octoprint():
     assert s["time"] == {"remaining_s": 600, "source": "octoprint:linear", "total_s": None}
     assert s["swaps"]["total"] == 0
     assert s["plate"]["kind"] == "none"
+    assert s["objects"] == {"total": 0, "names": []}
 
 
 def test_no_m73_uses_approx_swap_eta():

@@ -52,6 +52,7 @@ M104 S220 ; set nozzle temperature
 G1 E-1.2 F2400
 G1 E1.2 F2400
 M73 P19 R20
+; printing object elf hat id:0 copy 0
 M73 P20 R20
 M73 P21 R20
 M73 P21 R19
@@ -62,6 +63,7 @@ M73 P22 R19
 ;0.36
 G1 E-.84 F2400
 G1 X102.219 Y115.907 E-.36
+; printing object elf hat id:0 copy 0
 M73 P23 R19
 ;LAYER_CHANGE
 ;Z:0.52
@@ -69,6 +71,7 @@ M73 P23 R19
 ;0.52
 G1 E-1.11329 F2400
 G1 X107.405 Y107.509 E-.04338
+; printing object elf hat id:0 copy 0
 M73 P24 R19
 M73 P25 R19
 M73 P25 R18
@@ -78,12 +81,14 @@ M73 P25 R18
 ;0.68
 G1 E-.84 F2400
 G1 X101.291 Y114.925 E-.36
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:0.84
 ;BEFORE_LAYER_CHANGE
 ;0.84
 G1 E-.88 F2400
 G1 X118.8 Y104.333 E-.28524
+; printing object elf hat id:0 copy 0
 M73 P26 R18
 ;LAYER_CHANGE
 ;Z:1
@@ -91,6 +96,7 @@ M73 P26 R18
 ;1
 G1 E-.88 F2400
 G1 X118.796 Y104.095 E-.25356
+; printing object elf hat id:0 copy 0
 M73 P27 R18
 ;LAYER_CHANGE
 ;Z:1.16
@@ -98,6 +104,7 @@ M73 P27 R18
 ;1.16
 G1 E-.88 F2400
 G1 X101.695 Y103.173 E-.31227
+; printing object elf hat id:0 copy 0
 M73 P28 R18
 ;LAYER_CHANGE
 ;Z:1.32
@@ -105,12 +112,14 @@ M73 P28 R18
 ;1.32
 G1 E-.88 F2400
 G1 X101.79 Y102.822 E-.32
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:1.48
 ;BEFORE_LAYER_CHANGE
 ;1.48
 G1 E-.88 F2400
 G1 X102.062 Y102.349 E-.19445
+; printing object elf hat id:0 copy 0
 M73 P29 R18
 M73 P29 R17
 ;LAYER_CHANGE
@@ -119,6 +128,7 @@ M73 P29 R17
 ;1.64
 G1 E-.88 F2400
 G1 X102.117 Y102.253 E-.20289
+; printing object elf hat id:0 copy 0
 M73 P30 R17
 ;LAYER_CHANGE
 ;Z:1.8
@@ -126,12 +136,14 @@ M73 P30 R17
 ;1.8
 G1 E-.88 F2400
 G1 X102.109 Y102.253 E-.25108
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:1.96
 ;BEFORE_LAYER_CHANGE
 ;1.96
 G1 E-.88 F2400
 G1 X115.426 Y119.085 E-.25948
+; printing object elf hat id:0 copy 0
 M73 P31 R17
 ;LAYER_CHANGE
 ;Z:2.12
@@ -139,6 +151,7 @@ M73 P31 R17
 ;2.12
 G1 E-.88 F2400
 G1 X115.525 Y118.995 E-.13727
+; printing object elf hat id:0 copy 0
 M73 P32 R17
 ;LAYER_CHANGE
 ;Z:2.28
@@ -146,12 +159,14 @@ M73 P32 R17
 ;2.28
 G1 E-.88 F2400
 G1 X115.672 Y118.85 E-.10175
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:2.44
 ;BEFORE_LAYER_CHANGE
 ;2.44
 G1 E-.84 F2400
 G1 X115.411 Y100.516 E-.17928
+; printing object elf hat id:0 copy 0
 M73 P32 R16
 M73 P33 R16
 ;LAYER_CHANGE
@@ -160,6 +175,7 @@ M73 P33 R16
 ;2.6
 G1 E-.84 F2400
 G1 X99.457 Y110.513 E-.36
+; printing object elf hat id:0 copy 0
 M73 P34 R16
 ;LAYER_CHANGE
 ;Z:2.76
@@ -167,6 +183,7 @@ M73 P34 R16
 ;2.76
 G1 E-.88 F2400
 G1 X116.14 Y118.234 E-.20332
+; printing object elf hat id:0 copy 0
 M73 P35 R16
 ;LAYER_CHANGE
 ;Z:2.92
@@ -174,6 +191,7 @@ M73 P35 R16
 ;2.92
 G1 E-.84 F2400
 G1 X106.275 Y112.007 E-.36
+; printing object elf hat id:0 copy 0
 M73 P36 R16
 ;LAYER_CHANGE
 ;Z:3.08
@@ -181,6 +199,7 @@ M73 P36 R16
 ;3.08
 G1 E-.88 F2400
 G1 X101.041 Y114.405 E-.15428
+; printing object elf hat id:0 copy 0
 M73 P36 R15
 M73 P37 R15
 ;LAYER_CHANGE
@@ -195,6 +214,7 @@ M600
 ; MANUAL_TOOL_CHANGE T1
 M104 S220 ; set nozzle temperature
 ; filament start gcode
+; printing object elf hat id:0 copy 0
 G1 E2 F2400
 G1 X109.462 Y119.863 E.01251
 ;LAYER_CHANGE
@@ -203,6 +223,7 @@ G1 X109.462 Y119.863 E.01251
 ;3.4
 G1 E-.88 F2400
 G1 X112.486 Y101.237 E-.13642
+; printing object elf hat id:0 copy 0
 M73 P38 R15
 ;LAYER_CHANGE
 ;Z:3.56
@@ -210,12 +231,14 @@ M73 P38 R15
 ;3.56
 G1 E-.88 F2400
 G1 X111.455 Y101.459 E-.32
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:3.72
 ;BEFORE_LAYER_CHANGE
 ;3.72
 G1 E-.88 F2400
 G1 X111.734 Y101.75 E-.12804
+; printing object elf hat id:0 copy 0
 M73 P39 R15
 ;LAYER_CHANGE
 ;Z:3.88
@@ -223,12 +246,14 @@ M73 P39 R15
 ;3.88
 G1 E-.88 F2400
 G1 X111.72 Y101.936 E-.08804
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:4.04
 ;BEFORE_LAYER_CHANGE
 ;4.04
 G1 E-.88 F2400
 G1 X111.571 Y102.062 E-.12898
+; printing object elf hat id:0 copy 0
 M73 P40 R15
 ;LAYER_CHANGE
 ;Z:4.2
@@ -236,6 +261,7 @@ M73 P40 R15
 ;4.2
 G1 E-.88 F2400
 G1 X111.25 Y102.162 E-.25149
+; printing object elf hat id:0 copy 0
 M73 P40 R14
 M73 P41 R14
 ;LAYER_CHANGE
@@ -244,12 +270,14 @@ M73 P41 R14
 ;4.36
 G1 E-.88 F2400
 G1 X111.314 Y102.304 E-.21975
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:4.52
 ;BEFORE_LAYER_CHANGE
 ;4.52
 G1 E-.88 F2400
 G1 X111.482 Y102.461 E-.15191
+; printing object elf hat id:0 copy 0
 M73 P42 R14
 ;LAYER_CHANGE
 ;Z:4.68
@@ -257,12 +285,14 @@ M73 P42 R14
 ;4.68
 G1 E-.88 F2400
 G1 X111.565 Y102.612 E-.11775
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:4.84
 ;BEFORE_LAYER_CHANGE
 ;4.84
 G1 E-.88 F2400
 G1 X111.047 Y102.723 E-.32
+; printing object elf hat id:0 copy 0
 M73 P43 R14
 ;LAYER_CHANGE
 ;Z:5
@@ -270,12 +300,14 @@ M73 P43 R14
 ;5
 G1 E-.88 F2400
 G1 X105.058 Y104.916 E-.32
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:5.16
 ;BEFORE_LAYER_CHANGE
 ;5.16
 G1 E-.88 F2400
 G1 X104.767 Y105.376 E-.11923
+; printing object elf hat id:0 copy 0
 M73 P44 R14
 ;LAYER_CHANGE
 ;Z:5.32
@@ -283,6 +315,7 @@ M73 P44 R14
 ;5.32
 G1 E-.88 F2400
 G1 X105.046 Y105.32 E-.22515
+; printing object elf hat id:0 copy 0
 M73 P44 R13
 M73 P45 R13
 ;LAYER_CHANGE
@@ -291,12 +324,14 @@ M73 P45 R13
 ;5.48
 G1 E-.88 F2400
 G1 X118.684 Y110.381 E-.13935
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:5.64
 ;BEFORE_LAYER_CHANGE
 ;5.64
 G1 E-.88 F2400
 G1 X118.672 Y110.639 E-.1788
+; printing object elf hat id:0 copy 0
 M73 P46 R13
 ;LAYER_CHANGE
 ;Z:5.8
@@ -304,12 +339,14 @@ M73 P46 R13
 ;5.8
 G1 E-.88 F2400
 G1 X118.655 Y110.888 E-.20991
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:5.96
 ;BEFORE_LAYER_CHANGE
 ;5.96
 G1 E-.88 F2400
 G1 X118.647 Y111.308 E-.30558
+; printing object elf hat id:0 copy 0
 M73 P47 R13
 ;LAYER_CHANGE
 ;Z:6.12
@@ -317,12 +354,14 @@ M73 P47 R13
 ;6.12
 G1 E-.88 F2400
 G1 X118.577 Y110.92 E-.07391
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:6.28
 ;BEFORE_LAYER_CHANGE
 ;6.28
 G1 E-.88 F2400
 G1 X118.587 Y111.544 E-.23271
+; printing object elf hat id:0 copy 0
 M73 P48 R13
 ;LAYER_CHANGE
 ;Z:6.44
@@ -330,6 +369,7 @@ M73 P48 R13
 ;6.44
 G1 E-.88 F2400
 G1 X118.546 Y112.02 E-.32
+; printing object elf hat id:0 copy 0
 M73 P48 R12
 M73 P49 R12
 ;LAYER_CHANGE
@@ -338,12 +378,14 @@ M73 P49 R12
 ;6.6
 G1 E-.88 F2400
 G1 X118.529 Y111.783 E-.13451
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:6.76
 ;BEFORE_LAYER_CHANGE
 ;6.76
 G1 E-.88 F2400
 G1 X118.498 Y111.859 E-.08088
+; printing object elf hat id:0 copy 0
 M73 P50 R12
 ;LAYER_CHANGE
 ;Z:6.92
@@ -351,12 +393,14 @@ M73 P50 R12
 ;6.92
 G1 E-.88 F2400
 G1 X118.474 Y112.398 E-.18422
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:7.08
 ;BEFORE_LAYER_CHANGE
 ;7.08
 G1 E-.88 F2400
 G1 X118.443 Y112.389 E-.08363
+; printing object elf hat id:0 copy 0
 M73 P51 R12
 ;LAYER_CHANGE
 ;Z:7.24
@@ -364,12 +408,14 @@ M73 P51 R12
 ;7.24
 G1 E-.88 F2400
 G1 X118.381 Y113.197 E-.32
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:7.4
 ;BEFORE_LAYER_CHANGE
 ;7.4
 G1 E-.88 F2400
 G1 X118.348 Y113.333 E-.30803
+; printing object elf hat id:0 copy 0
 M73 P52 R12
 ;LAYER_CHANGE
 ;Z:7.56
@@ -377,6 +423,7 @@ M73 P52 R12
 ;7.56
 G1 E-.88 F2400
 G1 X118.316 Y113.446 E-.24964
+; printing object elf hat id:0 copy 0
 M73 P52 R11
 M73 P53 R11
 ;LAYER_CHANGE
@@ -385,12 +432,14 @@ M73 P53 R11
 ;7.72
 G1 E-.88 F2400
 G1 X118.271 Y113.682 E-.30212
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:7.88
 ;BEFORE_LAYER_CHANGE
 ;7.88
 G1 E-.88 F2400
 G1 X118.259 Y113.608 E-.2289
+; printing object elf hat id:0 copy 0
 M73 P54 R11
 ;LAYER_CHANGE
 ;Z:8.04
@@ -398,12 +447,14 @@ M73 P54 R11
 ;8.04
 G1 E-.88 F2400
 G1 X118.227 Y113.719 E-.24769
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:8.2
 ;BEFORE_LAYER_CHANGE
 ;8.2
 G1 E-.88 F2400
 G1 X118.222 Y113.399 E-.10585
+; printing object elf hat id:0 copy 0
 M73 P55 R11
 ;LAYER_CHANGE
 ;Z:8.36
@@ -411,12 +462,14 @@ M73 P55 R11
 ;8.36
 G1 E-.88 F2400
 G1 X118.191 Y113.498 E-.1315
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:8.52
 ;BEFORE_LAYER_CHANGE
 ;8.52
 G1 E-.88 F2400
 G1 X118.16 Y113.532 E-.16289
+; printing object elf hat id:0 copy 0
 M73 P56 R11
 ;LAYER_CHANGE
 ;Z:8.68
@@ -424,6 +477,7 @@ M73 P56 R11
 ;8.68
 G1 E-.88 F2400
 G1 X114.067 Y107.356 E-.10806
+; printing object elf hat id:0 copy 0
 M73 P56 R10
 M73 P57 R10
 ;LAYER_CHANGE
@@ -432,12 +486,14 @@ M73 P57 R10
 ;8.84
 G1 E-.88 F2400
 G1 X114.261 Y107.621 E-.16351
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:9
 ;BEFORE_LAYER_CHANGE
 ;9
 G1 E-.88 F2400
 G1 X114.166 Y107.756 E-.10854
+; printing object elf hat id:0 copy 0
 M73 P58 R10
 ;LAYER_CHANGE
 ;Z:9.16
@@ -445,12 +501,14 @@ M73 P58 R10
 ;9.16
 G1 E-.88 F2400
 G1 X114.215 Y107.956 E-.12403
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:9.32
 ;BEFORE_LAYER_CHANGE
 ;9.32
 G1 E-.88 F2400
 G1 X114.241 Y108.148 E-.13522
+; printing object elf hat id:0 copy 0
 M73 P59 R10
 ;LAYER_CHANGE
 ;Z:9.48
@@ -458,12 +516,14 @@ M73 P59 R10
 ;9.48
 G1 E-.88 F2400
 G1 X114.269 Y108.342 E-.15165
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:9.64
 ;BEFORE_LAYER_CHANGE
 ;9.64
 G1 E-.88 F2400
 G1 X109.444 Y108.377 E-.18959
+; printing object elf hat id:0 copy 0
 M73 P60 R10
 ;LAYER_CHANGE
 ;Z:9.8
@@ -471,6 +531,7 @@ M73 P60 R10
 ;9.8
 G1 E-.88 F2400
 G1 X109.64 Y108.518 E-.20928
+; printing object elf hat id:0 copy 0
 M73 P60 R9
 ;LAYER_CHANGE
 ;Z:9.96
@@ -478,6 +539,7 @@ M73 P60 R9
 ;9.96
 G1 E-.88 F2400
 G1 X109.79 Y108.68 E-.2554
+; printing object elf hat id:0 copy 0
 M73 P61 R9
 ;LAYER_CHANGE
 ;Z:10.12
@@ -485,6 +547,7 @@ M73 P61 R9
 ;10.12
 G1 E-.88 F2400
 G1 X110.155 Y108.775 E-.21515
+; printing object elf hat id:0 copy 0
 M73 P62 R9
 ;LAYER_CHANGE
 ;Z:10.28
@@ -492,12 +555,14 @@ M73 P62 R9
 ;10.28
 G1 E-.88 F2400
 G1 X108.43 Y109.825 E-.22816
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:10.44
 ;BEFORE_LAYER_CHANGE
 ;10.44
 G1 E-.88 F2400
 G1 X108.523 Y110.001 E-.15275
+; printing object elf hat id:0 copy 0
 M73 P63 R9
 ;LAYER_CHANGE
 ;Z:10.6
@@ -505,12 +570,14 @@ M73 P63 R9
 ;10.6
 G1 E-.88 F2400
 G1 X109.01 Y109.924 E-.27021
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:10.76
 ;BEFORE_LAYER_CHANGE
 ;10.76
 G1 E-.88 F2400
 G1 X109.07 Y110.121 E-.17787
+; printing object elf hat id:0 copy 0
 M73 P64 R9
 ;LAYER_CHANGE
 ;Z:10.92
@@ -518,6 +585,7 @@ M73 P64 R9
 ;10.92
 G1 E-.88 F2400
 G1 X109.387 Y110.173 E-.20521
+; printing object elf hat id:0 copy 0
 M73 P64 R8
 ;LAYER_CHANGE
 ;Z:11.08
@@ -525,6 +593,7 @@ M73 P64 R8
 ;11.08
 G1 E-.88 F2400
 G1 X109.289 Y110.457 E-.05661
+; printing object elf hat id:0 copy 0
 M73 P65 R8
 ;LAYER_CHANGE
 ;Z:11.24
@@ -532,6 +601,7 @@ M73 P65 R8
 ;11.24
 G1 E-.88 F2400
 G1 X110.1 Y110.29 E-.32
+; printing object elf hat id:0 copy 0
 M73 P66 R8
 ;LAYER_CHANGE
 ;Z:11.4
@@ -539,12 +609,14 @@ M73 P66 R8
 ;11.4
 G1 E-.88 F2400
 G1 X109.781 Y110.647 E-.07317
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:11.56
 ;BEFORE_LAYER_CHANGE
 ;11.56
 G1 E-.88 F2400
 G1 X110.203 Y110.677 E-.16524
+; printing object elf hat id:0 copy 0
 M73 P67 R8
 ;LAYER_CHANGE
 ;Z:11.72
@@ -552,12 +624,14 @@ M73 P67 R8
 ;11.72
 G1 E-.88 F2400
 G1 X110.251 Y110.874 E-.1087
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:11.88
 ;BEFORE_LAYER_CHANGE
 ;11.88
 G1 E-.88 F2400
 G1 X113.021 Y110.724 E-.17133
+; printing object elf hat id:0 copy 0
 M73 P68 R8
 ;LAYER_CHANGE
 ;Z:12.04
@@ -565,6 +639,7 @@ M73 P68 R8
 ;12.04
 G1 E-.88 F2400
 G1 X113.049 Y110.915 E-.21912
+; printing object elf hat id:0 copy 0
 M73 P68 R7
 ;LAYER_CHANGE
 ;Z:12.2
@@ -572,6 +647,7 @@ M73 P68 R7
 ;12.2
 G1 E-.88 F2400
 G1 X113.174 Y111.122 E-.23986
+; printing object elf hat id:0 copy 0
 M73 P69 R7
 ;LAYER_CHANGE
 ;Z:12.36
@@ -579,12 +655,14 @@ M73 P69 R7
 ;12.36
 G1 E-.88 F2400
 G1 X113.345 Y111.338 E-.23026
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:12.52
 ;BEFORE_LAYER_CHANGE
 ;12.52
 G1 E-.88 F2400
 G1 X113.592 Y111.575 E-.17229
+; printing object elf hat id:0 copy 0
 M73 P70 R7
 ;LAYER_CHANGE
 ;Z:12.68
@@ -592,6 +670,7 @@ M73 P70 R7
 ;12.68
 G1 E-.88 F2400
 G1 X113.878 Y111.835 E-.0781
+; printing object elf hat id:0 copy 0
 M73 P71 R7
 ;LAYER_CHANGE
 ;Z:12.84
@@ -599,12 +678,14 @@ M73 P71 R7
 ;12.84
 G1 E-.88 F2400
 G1 X113.666 Y111.954 E-.18316
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:13
 ;BEFORE_LAYER_CHANGE
 ;13
 G1 E-.88 F2400
 G1 X113.392 Y112.084 E-.32
+; printing object elf hat id:0 copy 0
 M73 P72 R7
 ;LAYER_CHANGE
 ;Z:13.16
@@ -612,6 +693,7 @@ M73 P72 R7
 ;13.16
 G1 E-.88 F2400
 G1 X113.653 Y112.309 E-.23152
+; printing object elf hat id:0 copy 0
 M73 P72 R6
 ;LAYER_CHANGE
 ;Z:13.32
@@ -619,6 +701,7 @@ M73 P72 R6
 ;13.32
 G1 E-.88 F2400
 G1 X113.724 Y112.505 E-.21017
+; printing object elf hat id:0 copy 0
 M73 P73 R6
 ;LAYER_CHANGE
 ;Z:13.48
@@ -626,12 +709,14 @@ M73 P73 R6
 ;13.48
 G1 E-.88 F2400
 G1 X113.712 Y112.681 E-.22233
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:13.64
 ;BEFORE_LAYER_CHANGE
 ;13.64
 G1 E-.88 F2400
 G1 X114.054 Y112.959 E-.08754
+; printing object elf hat id:0 copy 0
 M73 P74 R6
 ;LAYER_CHANGE
 ;Z:13.8
@@ -639,12 +724,14 @@ M73 P74 R6
 ;13.8
 G1 E-.88 F2400
 G1 X113.509 Y112.99 E-.32
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:13.96
 ;BEFORE_LAYER_CHANGE
 ;13.96
 G1 E-.88 F2400
 G1 X113.985 Y113.284 E-.13674
+; printing object elf hat id:0 copy 0
 M73 P75 R6
 ;LAYER_CHANGE
 ;Z:14.12
@@ -652,12 +739,14 @@ M73 P75 R6
 ;14.12
 G1 E-.88 F2400
 G1 X113.988 Y113.453 E-.15415
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:14.28
 ;BEFORE_LAYER_CHANGE
 ;14.28
 G1 E-.88 F2400
 G1 X113.978 Y113.618 E-.1758
+; printing object elf hat id:0 copy 0
 M73 P76 R6
 ;LAYER_CHANGE
 ;Z:14.44
@@ -665,6 +754,7 @@ M73 P76 R6
 ;14.44
 G1 E-.88 F2400
 G1 X113.992 Y113.789 E-.18595
+; printing object elf hat id:0 copy 0
 M73 P76 R5
 ;LAYER_CHANGE
 ;Z:14.6
@@ -672,6 +762,7 @@ M73 P76 R5
 ;14.6
 G1 E-.88 F2400
 G1 X114.368 Y114.098 E-.05028
+; printing object elf hat id:0 copy 0
 M73 P77 R5
 ;LAYER_CHANGE
 ;Z:14.76
@@ -679,12 +770,14 @@ M73 P77 R5
 ;14.76
 G1 E-.88 F2400
 G1 X114.383 Y114.271 E-.0887
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:14.92
 ;BEFORE_LAYER_CHANGE
 ;14.92
 G1 E-.88 F2400
 G1 X114.3 Y114.406 E-.18621
+; printing object elf hat id:0 copy 0
 M73 P78 R5
 ;LAYER_CHANGE
 ;Z:15.08
@@ -692,18 +785,21 @@ M73 P78 R5
 ;15.08
 G1 E-.88 F2400
 G1 X114.25 Y114.548 E-.26038
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:15.24
 ;BEFORE_LAYER_CHANGE
 ;15.24
 G1 E-.88 F2400
 G1 X112.167 Y114.585 E-.14506
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:15.4
 ;BEFORE_LAYER_CHANGE
 ;15.4
 G1 E-.88 F2400
 G1 X112.683 Y114.654 E-.28105
+; printing object elf hat id:0 copy 0
 M73 P79 R5
 ;LAYER_CHANGE
 ;Z:15.56
@@ -711,12 +807,14 @@ M73 P79 R5
 ;15.56
 G1 E-.88 F2400
 G1 X112.702 Y114.819 E-.1804
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:15.72
 ;BEFORE_LAYER_CHANGE
 ;15.72
 G1 E-.88 F2400
 G1 X113.232 Y114.961 E-.239
+; printing object elf hat id:0 copy 0
 M73 P80 R5
 ;LAYER_CHANGE
 ;Z:15.88
@@ -724,6 +822,7 @@ M73 P80 R5
 ;15.88
 G1 E-.88 F2400
 G1 X113.253 Y115.122 E-.05437
+; printing object elf hat id:0 copy 0
 M73 P80 R4
 ;LAYER_CHANGE
 ;Z:16.04
@@ -731,12 +830,14 @@ M73 P80 R4
 ;16.04
 G1 E-.88 F2400
 G1 X115.516 Y119.756 E-.05416
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:16.2
 ;BEFORE_LAYER_CHANGE
 ;16.2
 G1 E-.88 F2400
 G1 X115.096 Y120.201 E-.21343
+; printing object elf hat id:0 copy 0
 M73 P81 R4
 ;LAYER_CHANGE
 ;Z:16.36
@@ -744,18 +845,21 @@ M73 P81 R4
 ;16.36
 G1 E-.88 F2400
 G1 X115.068 Y120.182 E-.08708
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:16.52
 ;BEFORE_LAYER_CHANGE
 ;16.52
 G1 E-.88 F2400
 G1 X114.712 Y120.435 E-.13736
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:16.68
 ;BEFORE_LAYER_CHANGE
 ;16.68
 G1 E-.84 F2400
 G1 X111.829 Y121.273 E-.20575
+; printing object elf hat id:0 copy 0
 M73 P82 R4
 ;LAYER_CHANGE
 ;Z:16.84
@@ -763,24 +867,28 @@ M73 P82 R4
 ;16.84
 G1 E-.84 F2400
 G1 X111.998 Y121.293 E-.14398
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:17
 ;BEFORE_LAYER_CHANGE
 ;17
 G1 E-.84 F2400
 G1 X112.071 Y121.264 E-.12906
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:17.16
 ;BEFORE_LAYER_CHANGE
 ;17.16
 G1 E-.84 F2400
 G1 X112.201 Y121.245 E-.08545
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:17.32
 ;BEFORE_LAYER_CHANGE
 ;17.32
 G1 E-.84 F2400
 G1 X112.18 Y121.183 E-.11924
+; printing object elf hat id:0 copy 0
 M73 P83 R4
 ;LAYER_CHANGE
 ;Z:17.48
@@ -788,12 +896,14 @@ M73 P83 R4
 ;17.48
 G1 E-.84 F2400
 G1 X113.014 Y116.626 E-.16874
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:17.64
 ;BEFORE_LAYER_CHANGE
 ;17.64
 G1 E-.84 F2400
 G1 X111.853 Y117.845 E-.36
+; printing object elf hat id:0 copy 0
 M73 P84 R4
 ;LAYER_CHANGE
 ;Z:17.8
@@ -801,6 +911,7 @@ M73 P84 R4
 ;17.8
 G1 E-.84 F2400
 G1 X112.887 Y116.985 E-.08287
+; printing object elf hat id:0 copy 0
 M73 P84 R3
 ;LAYER_CHANGE
 ;Z:17.96
@@ -808,12 +919,14 @@ M73 P84 R3
 ;17.96
 G1 E-.84 F2400
 G1 X113.256 Y117.041 E-.2327
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:18.12
 ;BEFORE_LAYER_CHANGE
 ;18.12
 G1 E-1.03845 F2400
 G1 X113.407 Y118.777 E-.01402
+; printing object elf hat id:0 copy 0
 M73 P85 R3
 ;LAYER_CHANGE
 ;Z:18.28
@@ -821,12 +934,14 @@ M73 P85 R3
 ;18.28
 G1 E-1.11701 F2400
 G1 X113.336 Y118.741 E-.0415
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:18.44
 ;BEFORE_LAYER_CHANGE
 ;18.44
 G1 E-.84 F2400
 G1 X113.286 Y117.39 E-.11658
+; printing object elf hat id:0 copy 0
 M73 P86 R3
 ;LAYER_CHANGE
 ;Z:18.6
@@ -834,18 +949,21 @@ M73 P86 R3
 ;18.6
 G1 E-.84 F2400
 G1 X113.437 Y117.5 E-.16565
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:18.76
 ;BEFORE_LAYER_CHANGE
 ;18.76
 G1 E-.84 F2400
 G1 X113.28 Y117.614 E-.17501
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:18.92
 ;BEFORE_LAYER_CHANGE
 ;18.92
 G1 E-.84 F2400
 G1 X113.314 Y117.709 E-.15796
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:19.08
 ;BEFORE_LAYER_CHANGE
@@ -858,6 +976,7 @@ M600
 ; MANUAL_TOOL_CHANGE T2
 M104 S220 ; set nozzle temperature
 ; filament start gcode
+; printing object elf hat id:0 copy 0
 G1 E2 F2400
 G1 X112.78 Y120.077 E.00856
 M73 P87 R3
@@ -867,18 +986,21 @@ M73 P87 R3
 ;19.24
 G1 E-.84 F2400
 G1 X113.319 Y117.792 E-.12541
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:19.4
 ;BEFORE_LAYER_CHANGE
 ;19.4
 G1 E-1.04713 F2400
 G1 X113.432 Y118.854 E-.01229
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:19.56
 ;BEFORE_LAYER_CHANGE
 ;19.56
 G1 E-.84 F2400
 G1 X113.395 Y117.46 E-.16481
+; printing object elf hat id:0 copy 0
 M73 P88 R3
 ;LAYER_CHANGE
 ;Z:19.72
@@ -886,6 +1008,7 @@ M73 P88 R3
 ;19.72
 G1 E-.84 F2400
 G1 X113.042 Y117.377 E-.14829
+; printing object elf hat id:0 copy 0
 M73 P88 R2
 ;LAYER_CHANGE
 ;Z:19.88
@@ -893,6 +1016,7 @@ M73 P88 R2
 ;19.88
 G1 E-.84 F2400
 G1 X113.296 Y117.214 E-.12699
+; printing object elf hat id:0 copy 0
 M73 P89 R2
 ;LAYER_CHANGE
 ;Z:20.04
@@ -900,18 +1024,21 @@ M73 P89 R2
 ;20.04
 G1 E-.84 F2400
 G1 X113.519 Y118.614 E-.06433
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:20.2
 ;BEFORE_LAYER_CHANGE
 ;20.2
 G1 E-1.12223 F2400
 G1 X113.362 Y118.799 E-.03872
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:20.36
 ;BEFORE_LAYER_CHANGE
 ;20.36
 G1 E-.88 F2400
 G1 X112.356 Y117.093 E-.19035
+; printing object elf hat id:0 copy 0
 M73 P90 R2
 ;LAYER_CHANGE
 ;Z:20.52
@@ -919,18 +1046,21 @@ M73 P90 R2
 ;20.52
 G1 E-.88 F2400
 G1 X112.647 Y116.865 E-.08072
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:20.68
 ;BEFORE_LAYER_CHANGE
 ;20.68
 G1 E-.88 F2400
 G1 X112.643 Y116.798 E-.09818
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:20.84
 ;BEFORE_LAYER_CHANGE
 ;20.84
 G1 E-.88 F2400
 G1 X112.699 Y116.721 E-.08486
+; printing object elf hat id:0 copy 0
 M73 P91 R2
 ;LAYER_CHANGE
 ;Z:21
@@ -938,18 +1068,21 @@ M73 P91 R2
 ;21
 G1 E-.88 F2400
 G1 X112.576 Y116.717 E-.15229
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:21.16
 ;BEFORE_LAYER_CHANGE
 ;21.16
 G1 E-.88 F2400
 G1 X112.546 Y116.689 E-.17827
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:21.32
 ;BEFORE_LAYER_CHANGE
 ;21.32
 G1 E-.88 F2400
 G1 X112.863 Y116.558 E-.05708
+; printing object elf hat id:0 copy 0
 M73 P92 R2
 ;LAYER_CHANGE
 ;Z:21.48
@@ -957,6 +1090,7 @@ M73 P92 R2
 ;21.48
 G1 E-.88 F2400
 G1 X112.615 Y116.609 E-.17012
+; printing object elf hat id:0 copy 0
 M73 P92 R1
 ;LAYER_CHANGE
 ;Z:21.64
@@ -964,12 +1098,14 @@ M73 P92 R1
 ;21.64
 G1 E-.88 F2400
 G1 X112.623 Y116.593 E-.17619
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:21.8
 ;BEFORE_LAYER_CHANGE
 ;21.8
 G1 E-.88 F2400
 G1 X115.743 Y118.902 E-.13859
+; printing object elf hat id:0 copy 0
 M73 P93 R1
 ;LAYER_CHANGE
 ;Z:21.96
@@ -977,18 +1113,21 @@ M73 P93 R1
 ;21.96
 G1 E-.88 F2400
 G1 X111.06 Y118.682 E-.04324
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:22.12
 ;BEFORE_LAYER_CHANGE
 ;22.12
 G1 E-.88 F2400
 G1 X111.126 Y118.278 E-.20331
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:22.28
 ;BEFORE_LAYER_CHANGE
 ;22.28
 G1 E-.88 F2400
 G1 X111.133 Y118.336 E-.18352
+; printing object elf hat id:0 copy 0
 M73 P94 R1
 ;LAYER_CHANGE
 ;Z:22.44
@@ -996,18 +1135,21 @@ M73 P94 R1
 ;22.44
 G1 E-.88 F2400
 G1 X111.115 Y118.666 E-.05729
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:22.6
 ;BEFORE_LAYER_CHANGE
 ;22.6
 G1 E-.88 F2400
 G1 X111.148 Y118.704 E-.05062
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:22.76
 ;BEFORE_LAYER_CHANGE
 ;22.76
 G1 E-.88 F2400
 G1 X111.205 Y118.539 E-.12823
+; printing object elf hat id:0 copy 0
 M73 P95 R1
 ;LAYER_CHANGE
 ;Z:22.92
@@ -1015,18 +1157,21 @@ M73 P95 R1
 ;22.92
 G1 E-.88 F2400
 G1 X111.26 Y118.514 E-.1496
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:23.08
 ;BEFORE_LAYER_CHANGE
 ;23.08
 G1 E-.88 F2400
 G1 X115.443 Y118.321 E-.14846
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:23.24
 ;BEFORE_LAYER_CHANGE
 ;23.24
 G1 E-.84 F2400
 G1 X113.093 Y116.833 E-.15351
+; printing object elf hat id:0 copy 0
 M73 P96 R1
 M73 P96 R0
 ;LAYER_CHANGE
@@ -1035,12 +1180,14 @@ M73 P96 R0
 ;23.4
 G1 E-.84 F2400
 G1 X111.716 Y118.214 E-.36
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:23.56
 ;BEFORE_LAYER_CHANGE
 ;23.56
 G1 E-.84 F2400
 G1 X113.473 Y117.05 E-.20689
+; printing object elf hat id:0 copy 0
 M73 P97 R0
 ;LAYER_CHANGE
 ;Z:23.72
@@ -1048,18 +1195,21 @@ M73 P97 R0
 ;23.72
 G1 E-.84 F2400
 G1 X113.094 Y117.2 E-.09736
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:23.88
 ;BEFORE_LAYER_CHANGE
 ;23.88
 G1 E-1.06167 F2400
 G1 X113.424 Y118.849 E-.00938
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:24.04
 ;BEFORE_LAYER_CHANGE
 ;24.04
 G1 E-.84 F2400
 G1 X113.206 Y117.421 E-.14374
+; printing object elf hat id:0 copy 0
 M73 P98 R0
 ;LAYER_CHANGE
 ;Z:24.2
@@ -1067,24 +1217,28 @@ M73 P98 R0
 ;24.2
 G1 E-.84 F2400
 G1 X113.383 Y117.565 E-.14575
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:24.36
 ;BEFORE_LAYER_CHANGE
 ;24.36
 G1 E-.84 F2400
 G1 X113.537 Y117.752 E-.18289
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:24.52
 ;BEFORE_LAYER_CHANGE
 ;24.52
 G1 E-.84 F2400
 G1 X113.33 Y117.954 E-.10669
+; printing object elf hat id:0 copy 0
 ;LAYER_CHANGE
 ;Z:24.68
 ;BEFORE_LAYER_CHANGE
 ;24.68
 G1 E-.84 F2400
 G1 X113.596 Y118.239 E-.14119
+; printing object elf hat id:0 copy 0
 M73 P99 R0
 ;LAYER_CHANGE
 ;Z:24.84
@@ -1092,6 +1246,7 @@ M73 P99 R0
 ;24.84
 G1 E-.84 F2400
 G1 X113.439 Y118.583 E-.03949
+; printing object elf hat id:0 copy 0
 ; filament end gcode 
 M140 S0 ; turn off heatbed
 M104 S0 ; turn off temperature

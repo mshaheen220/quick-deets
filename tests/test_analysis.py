@@ -16,21 +16,32 @@ EXPECTED = {
     "cat_body_2swaps_smooth.gcode": dict(
         layers=315, swaps=2, swap_layers=[117, 132], swap_tools=[0, 2],
         swap_colours=["#ff0000", "#FFFFFF"], plate="smooth", plate_raw="High Temp Plate",
-        est=3546, first_r=59,
+        est=3546, first_r=59, objects=[("cat body", 1)],
     ),
     "ferrero_bases_4swaps_smooth.gcode": dict(
         layers=108, swaps=4, swap_layers=[40, 47, 66, 73], swap_tools=[1, 0, 1, 0],
         swap_colours=["#ae8301", "#6c4938", "#ae8301", "#6c4938"], plate="smooth",
-        plate_raw="High Temp Plate", est=8883, first_r=None,
+        plate_raw="High Temp Plate", est=8883, first_r=None, objects=[("ferrero wrapper", 4)],
     ),
     "elf_hat_2swaps_textured.gcode": dict(
         layers=155, swaps=2, swap_layers=[20, 119], swap_tools=[1, 2],
         swap_colours=["#4E742D", "#FFFFFF"], plate="textured", plate_raw="Textured PEI Plate",
-        est=1520, first_r=None,
+        est=1520, first_r=None, objects=[("elf hat", 1)],
     ),
     "snowman_nose_single_textured.gcode": dict(
         layers=29, swaps=0, swap_layers=[], swap_tools=[], swap_colours=[],
         plate="textured", plate_raw="Textured PEI Plate", est=384, first_r=None,
+        objects=[("snowman nose", 1)],
+    ),
+    "toy_sack_collar_1swap_smooth.gcode": dict(
+        layers=85, swaps=1, swap_layers=[23], swap_tools=[1], swap_colours=["#BF312E"],
+        plate="smooth", plate_raw="High Temp Plate", est=3137, first_r=52,
+        objects=[("sack collar", 2)],
+    ),
+    "elf_arms_puck_3objects_textured.gcode": dict(
+        layers=140, swaps=0, swap_layers=[], swap_tools=[], swap_colours=[],
+        plate="textured", plate_raw="Textured PEI Plate", est=2332, first_r=38,
+        objects=[("elf arm (left)", 1), ("elf arm (right)", 1), ("elf stem puck", 1)],
     ),
 }
 
@@ -82,6 +93,13 @@ def test_time(analyzed):
     assert abs(t["m73_remaining_min"][0] * 60 - exp["est"]) <= 90
     if exp["first_r"] is not None:
         assert t["m73_remaining_min"][0] == exp["first_r"]
+
+
+def test_objects(analyzed):
+    name, r, exp = analyzed
+    o = r["objects"]
+    assert [(g["name"], g["count"]) for g in o["names"]] == exp["objects"]
+    assert o["total"] == sum(c for _, c in exp["objects"])
 
 
 def test_swaps_sit_between_layer_markers(analyzed):
@@ -166,6 +184,30 @@ def test_t_commands_count_as_swaps_only_when_tool_changes():
     )
     ev = r["swaps"]["events"]
     assert [(e["kind"], e["layer"], e["tool"]) for e in ev] == [("T", 2, 1), ("M600", 3, 0)]
+
+
+def test_object_grouping_and_order():
+    r = run(
+        "; printing object gnome nose id:2 copy 0\n"
+        "; printing object elf shoe (left) id:0 copy 0\n"
+        "; printing object elf shoe (left) id:1 copy 0\n"
+        "; stop printing object elf shoe (left) id:1 copy 0\n"
+        "; printing object elf shoe (left) id:0 copy 0\n"   # same instance again, next layer
+        "; printing object elf shoe (left) id:0 copy 1\n"   # a copy counts as another object
+        "; printing object   spaced  name  id:3 copy 0\n"
+    )
+    assert r["objects"] == {
+        "total": 5,
+        "names": [
+            {"name": "elf shoe (left)", "count": 3},
+            {"name": "gnome nose", "count": 1},
+            {"name": "spaced  name", "count": 1},
+        ],
+    }
+
+
+def test_no_object_labels():
+    assert run("G1 X1 E1\n")["objects"] == {"total": 0, "names": []}
 
 
 def test_m600_lookalikes_ignored():
