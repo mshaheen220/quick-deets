@@ -1,0 +1,18 @@
+<h3>QuickDeets <small>v{{ plugin_quickdeets_version }}</small></h3>
+<form class="form-horizontal" onsubmit="return false;">
+    <div class="control-group">
+        <label class="control-label" for="qd-update-interval">Live update interval</label>
+        <div class="controls">
+            <div class="input-append">
+                <input id="qd-update-interval" type="number" min="0.5" step="0.5" class="input-mini"
+                       data-bind="value: settings.plugins.quickdeets.update_interval">
+                <span class="add-on">s</span>
+            </div>
+            <span class="help-block">How often the dashboard refreshes while printing. Takes effect at the next print.</span>
+        </div>
+    </div>
+</form>
+<p class="muted">
+    Build plate detection reads <code>; PLATE_TYPE = {curr_bed_type}</code> from your start gcode, falling back to
+    OrcaSlicer's config footer. See the README for setup.
+</p>

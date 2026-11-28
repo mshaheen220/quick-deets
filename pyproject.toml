@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "OctoPrint-QuickDeets"
+version = "0.1.0"
+description = "At-a-glance print details for OctoPrint: layer, time left, next color swap and build plate."
+authors = [{ name = "Michael Shaheen" }]
+readme = { file = "README.md", content-type = "text/markdown" }
+dynamic = ["license"]
+requires-python = ">=3.9, <4"
+# OctoPrint itself is provided by the host install; list only extra runtime deps here.
+dependencies = []
+
+[project.optional-dependencies]
+develop = ["pytest>=8"]
+
+[project.entry-points."octoprint.plugin"]
+quickdeets = "octoprint_quickdeets"
+
+[project.urls]
+Homepage = "https://github.com/mshaheen220/quick-deets"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+include = ["octoprint_quickdeets", "octoprint_quickdeets.*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+*.egg
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local OctoPrint dev data (docker compose basedir)
+.octoprint/
+
+# Local sample gcode (trimmed test fixtures under tests/fixtures/ ARE committed)
+samples/
+*.gcode
+*.gco
+*.bgcode
+!tests/fixtures/*.gcode
+
+# OS / IDE
+.DS_Store
+.idea/
+*.swp
+.vscode/*
+!.vscode/settings.json

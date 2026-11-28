@@ -1,0 +1,11 @@
+# Dev/test image: Python 3.11 + OctoPrint 2.0.2. The repo is bind-mounted at /plugin.
+FROM python:3.11-slim
+
+RUN apt-get update \
+ && apt-get install -y --no-install-recommends build-essential git \
+ && rm -rf /var/lib/apt/lists/*
+
+RUN pip install --no-cache-dir "OctoPrint==2.0.2" pytest
+
+WORKDIR /plugin
+EXPOSE 5000

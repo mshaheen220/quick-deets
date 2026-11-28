@@ -1,0 +1,25 @@
+# Dev environment: OctoPrint 2.0.2 on Python 3.11 with this plugin installed editable.
+#   docker compose up octoprint     -> http://localhost:5000 (enable the Virtual Printer to test prints)
+#   docker compose run --rm test    -> run the unit tests
+services:
+  octoprint:
+    build: { context: docker, dockerfile: Dockerfile.dev }
+    image: quickdeets-dev
+    ports: ["5000:5000"]
+    volumes:
+      - .:/plugin
+      - ./.octoprint:/octoprint
+    command: >
+      sh -c "pip install -q --no-build-isolation -e /plugin &&
+             octoprint serve --iknowwhatimdoing --basedir /octoprint --host 0.0.0.0 --port 5000"
+
+  test:
+    image: quickdeets-dev
+    volumes:
+      - .:/plugin
+      # Optional: full sample gcode for the extended tests
+      - ${QUICKDEETS_SAMPLES_HOST:-./samples}:/samples:ro
+    environment:
+      QUICKDEETS_SAMPLES: /samples
+      PYTHONDONTWRITEBYTECODE: "1"
+    command: python -m pytest -q

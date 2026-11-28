@@ -1,0 +1,16 @@
+<div class="qd-sidebar" aria-live="polite">
+    <div class="muted" data-bind="visible: !hasJob()">No file selected</div>
+    <table class="table table-condensed qd-sidebar-table" data-bind="visible: hasJob">
+        <tbody data-bind="foreach: sidebarCards">
+            <tr data-bind="attr: {class: css}">
+                <th scope="row"><i data-bind="attr: {class: icon}" aria-hidden="true"></i> <span data-bind="text: label"></span></th>
+                <td>
+                    <span class="qd-swatch" aria-hidden="true" data-bind="visible: swatch, style: {backgroundColor: swatch}"></span>
+                    <span data-bind="text: value"></span>
+                    <span class="badge qd-badge" data-bind="visible: badge, text: badge"></span>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <div class="qd-sidebar-status muted" data-bind="text: statusText, visible: hasJob() && snapshot().analysis_status !== 'ready'"></div>
+</div>

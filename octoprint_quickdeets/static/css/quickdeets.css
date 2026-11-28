@@ -1,0 +1,53 @@
+/* QuickDeets - small layout layer on top of OctoPrint's Bootstrap 2 theme.
+   Colors use currentColor / translucent fills so they follow dark themes too. */
+
+.qd-header { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 10px; }
+.qd-file { font-weight: bold; word-break: break-all; }
+
+.qd-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 10px;
+}
+.qd-card {
+    border: 1px solid rgba(128, 128, 128, 0.35);
+    border-left-width: 4px;
+    border-radius: 4px;
+    padding: 10px 12px;
+}
+.qd-card-label { font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; opacity: 0.75; }
+.qd-card-value { font-size: 26px; line-height: 1.25; font-weight: bold; margin-top: 4px; }
+.qd-card-sub { font-size: 12px; opacity: 0.8; margin-top: 2px; word-break: break-word; }
+.qd-badge { vertical-align: middle; font-size: 11px; margin-left: 4px; }
+
+.qd-swatch {
+    display: inline-block; width: 0.8em; height: 0.8em; border-radius: 50%;
+    border: 1px solid rgba(128, 128, 128, 0.6); vertical-align: middle; margin-right: 4px;
+}
+
+.qd-tone-ok    { border-left-color: #468847; }
+.qd-tone-info  { border-left-color: #3a87ad; }
+.qd-tone-warn  { border-left-color: #f89406; }
+.qd-tone-alert { border-left-color: #b94a48; background: rgba(185, 74, 72, 0.12); }
+.qd-tone-muted { opacity: 0.7; }
+.qd-plate-textured { border-left-color: #8a6d3b; }
+.qd-plate-smooth   { border-left-color: #3a87ad; }
+.qd-plate-cryogrip { border-left-color: #2fa4c7; }
+
+.qd-state-printing { background-color: #468847; }
+.qd-state-paused   { background-color: #f89406; }
+.qd-state-done     { background-color: #3a87ad; }
+
+.qd-footer { display: flex; justify-content: space-between; align-items: center; margin-top: 12px; font-size: 11px; }
+.qd-footer .qd-version { margin-left: auto; }
+
+.qd-sidebar-table { margin-bottom: 4px; }
+.qd-sidebar-table th { font-weight: normal; white-space: nowrap; width: 45%; }
+.qd-sidebar-table td { font-weight: bold; }
+.qd-sidebar-table tr.qd-tone-alert td { color: #b94a48; }
+.qd-sidebar-status { font-size: 11px; }
+
+@media (max-width: 480px) {
+    .qd-grid { grid-template-columns: 1fr 1fr; }
+    .qd-card-value { font-size: 20px; }
+}
