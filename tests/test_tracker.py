@@ -29,6 +29,7 @@ def test_idle_shows_full_print(cat):
     assert s["swaps"]["next"]["layer"] == 117
     assert s["plate"]["kind"] == "smooth"
     assert s["objects"] == {"total": 1, "names": [{"name": "cat body", "count": 1}]}
+    assert s["plate_name"] is None
 
 
 def test_layer_tracks_filepos(cat):
@@ -159,3 +160,8 @@ def test_four_swap_list_order():
     assert [e["colour"] for e in ev] == ["#ae8301", "#6c4938", "#ae8301", "#6c4938"]
     times = [e["in_s"] for e in ev]
     assert times == sorted(times)
+
+
+def test_plate_name_in_snapshot():
+    a = analysis.analyze_lines([b"; PLATE_NAME = sack collar - white rope\n"])
+    assert tracker.LiveJob("x.gcode", analysis=a).snapshot("idle")["plate_name"] == "sack collar - white rope"

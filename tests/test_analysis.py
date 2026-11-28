@@ -145,6 +145,27 @@ def test_plate_type_marker_wins_over_config():
                           "recognized": True, "source": "marker"}
 
 
+def test_plate_name_marker():
+    r = run(";TYPE:Custom\n; PLATE_TYPE = High Temp Plate\n"
+            "; PLATE_NAME = sack collar - white rope, wood from 3.56 (layer 23)\nG90\n"
+            "; PLATE_NAME = later lines are ignored\n")
+    assert r["plate_name"] == {"name": "sack collar - white rope, wood from 3.56 (layer 23)", "marker": True}
+    assert r["plate"]["kind"] == "smooth" and r["plate"]["source"] == "marker"
+
+
+@pytest.mark.parametrize("text,expected", [
+    ("; PLATE_NAME = \n", {"name": None, "marker": True}),              # unnamed plate
+    ("; PLATE_NAME = {plate_name}\n", {"name": None, "marker": True}),  # not expanded
+    ("G1 X1\n", {"name": None, "marker": False}),                       # line not added
+])
+def test_plate_name_absent(text, expected):
+    assert run(text)["plate_name"] == expected
+
+
+def test_existing_fixtures_have_no_plate_name(analyzed):
+    assert analyzed[1]["plate_name"] == {"name": None, "marker": False}
+
+
 def test_unrendered_placeholder_is_unrecognized():
     # If the placeholder isn't expanded (e.g. pasted into the wrong field)
     r = run("; PLATE_TYPE = {curr_bed_type}\n")

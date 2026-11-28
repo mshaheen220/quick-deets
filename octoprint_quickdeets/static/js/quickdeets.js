@@ -62,6 +62,18 @@
     // ---- built-in fields -----------------------------------------------------
 
     registerField({
+        id: "platename",
+        label: "Plate",
+        icon: "fa-solid fa-tag",
+        order: 5,
+        sidebar: true,
+        render: function (s) {
+            // only shown when the file carries "; PLATE_NAME = {plate_name}"
+            return s.plate_name ? { value: s.plate_name, cls: "qd-text-value" } : null;
+        }
+    });
+
+    registerField({
         id: "layer",
         label: "Layer",
         icon: "fa-solid fa-layer-group",

@@ -29,7 +29,7 @@ from . import plates
 
 #: Bump whenever the shape or meaning of the analysis result changes. Cached
 #: results with a different version are discarded and the file is re-analyzed.
-ANALYZER_VERSION = 2
+ANALYZER_VERSION = 3
 
 _FLOAT = r"[-+]?\d*\.?\d+"
 _M73_RE = re.compile(r"^M73\b(?=.*\bP(?P<p>" + _FLOAT + r"))?(?=.*\bR(?P<r>" + _FLOAT + r"))?", re.I)
@@ -292,6 +292,33 @@ class PlateCollector(Collector):
         return info
 
 
+class PlateNameCollector(Collector):
+    """The user-given Orca plate name from ``; PLATE_NAME = {plate_name}`` in start gcode.
+
+    Orca leaves the value empty for plates that were never named.
+    """
+
+    key = "plate_name"
+    _RE = re.compile(r"^;\s*PLATE_NAME\s*[=:]\s*(.*?)\s*$")
+
+    def __init__(self):
+        self.name = None
+        self.found = False
+
+    def feed(self, line, cmd, offset, ctx):
+        if self.found or cmd or "PLATE_NAME" not in line:
+            return
+        m = self._RE.match(line)
+        if m:
+            self.found = True
+            value = m.group(1)
+            # empty = plate never named; braces = placeholder wasn't expanded
+            self.name = value if value and value != "{plate_name}" else None
+
+    def finish(self, ctx, size):
+        return {"name": self.name, "marker": self.found}
+
+
 class ObjectCollector(Collector):
     """Object names from Orca's ``; printing object <name> id:<n> copy <n>`` labels.
 
@@ -331,6 +358,7 @@ COLLECTORS = [
     TimeCollector,
     SwapCollector,
     PlateCollector,
+    PlateNameCollector,
     ObjectCollector,
 ]
 

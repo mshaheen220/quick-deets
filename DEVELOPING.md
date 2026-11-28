@@ -88,6 +88,7 @@ Instead, the analysis records the **byte offset** where each interesting line st
 | `TimeCollector` | `time` | `M73 P.. R..` offsets with remaining minutes and percent |
 | `SwapCollector` | `swaps` | `M600` and tool-changing `T<n>` events, each with offset, layer, the preceding `M117` message, tool and color |
 | `PlateCollector` | `plate` | `; PLATE_TYPE = …` marker, or else Orca's `curr_bed_type`, classified by `plates.py` |
+| `PlateNameCollector` | `plate_name` | The user-given Orca plate name from a `; PLATE_NAME = {plate_name}` start-gcode line. An empty or unexpanded value counts as no name. |
 | `ObjectCollector` | `objects` | Names from `; printing object <name> id:<n> copy <n>`, grouped by name with counts (each distinct id+copy is one object) |
 
 `ConfigCollector` runs first. It fills `ctx.config`, which the other collectors read in `finish()`.

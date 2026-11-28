@@ -4,6 +4,7 @@ QuickDeets adds a **QuickDeets** tab and a compact sidebar panel to OctoPrint. T
 
 | Field | What it shows |
 |---|---|
+| **Plate** | The plate's name as you set it in OrcaSlicer (*Edit Plate Name*), e.g. `sack collar - white rope, wood from 3.56 (layer 23)`. Needs the `PLATE_NAME` start G-code line below. Hidden when the file has no name. |
 | **Layer** | Current layer of total layers, plus the current Z height |
 | **Time left** | Time remaining for the whole print. Uses the slicer's own estimate (`M73` lines) when the file has them, otherwise OctoPrint's estimate. |
 | **Next color swap** | Countdown to the next filament change (`M600`, or a tool-changing `T` command), the layer it happens on, the color to load, and how many swaps are left. Shows **Swap now** while the printer is waiting for filament. |
@@ -32,15 +33,21 @@ Restart OctoPrint after installing.
 
 ## OrcaSlicer setup
 
-### Build plate line (recommended)
+### Start G-code lines (recommended)
 
-In OrcaSlicer, open your printer profile and go to *Printer settings → Machine G-code → Machine start G-code*. Add this as the **first line**:
+In OrcaSlicer, open your printer profile and go to *Printer settings → Machine G-code → Machine start G-code*. Add these as the **first two lines**:
 
 ```gcode
 ; PLATE_TYPE = {curr_bed_type}
+; PLATE_NAME = {plate_name}
 ```
 
-When Orca exports the file, it replaces `{curr_bed_type}` with the plate chosen on the *Plate* dropdown, e.g. `; PLATE_TYPE = Textured PEI Plate`.
+Despite its name, the machine start G-code isn't run when the printer starts up. Orca copies it into the top of every gcode file it exports, filling in the placeholders for the plate being sliced. For example, Orca writes `; PLATE_TYPE = Textured PEI Plate` and `; PLATE_NAME = sack collar - white rope`. Lines starting with `;` are comments, so the printer ignores them.
+
+- `PLATE_TYPE` is the bed type from the plate's *Plate type* setting. It's used for the **Build plate** card.
+- `PLATE_NAME` is the name you gave the plate with *Edit Plate Name*. It's used for the **Plate** card. Plates you haven't named leave it empty, and the card is hidden.
+
+If you use several printer profiles, add the lines to each one you slice with.
 
 QuickDeets also reads `curr_bed_type` from the config block that Orca writes at the end of every gcode file. Your existing files are detected without this line. The start-gcode line is a more reliable marker, and QuickDeets uses it first whenever it's present.
 
@@ -66,7 +73,7 @@ QuickDeets relies on these Orca defaults. Check them if a field looks wrong:
 QuickDeets analyzes each file once, in the background, when it's uploaded or first selected. Large files take a few seconds on a Raspberry Pi. If the message doesn't go away, click **Re-analyze**, then check `octoprint.log` for lines starting with `octoprint.plugins.quickdeets`.
 
 **The build plate shows "Unknown — no plate info in file".**
-The file wasn't sliced by OrcaSlicer, or a post-processing script removed the config block. Add the `; PLATE_TYPE = {curr_bed_type}` line above and re-slice.
+The file wasn't sliced by OrcaSlicer, or a post-processing script removed the config block. Add the `; PLATE_TYPE = {curr_bed_type}` start G-code line above and re-slice.
 
 **The build plate shows `{curr_bed_type}` with "unrecognized".**
 The placeholder wasn't expanded. Make sure the line is in *Machine start G-code*, not in a filament or process G-code field.

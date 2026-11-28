@@ -76,6 +76,7 @@ class LiveJob:
             "time": self._time(a, pos, state, octo_time_left, octo_time_left_origin),
             "swaps": self._swaps(a, pos, state, octo_time_left),
             "plate": a.get("plate") or {"kind": "none", "label": None, "raw": None, "recognized": False},
+            "plate_name": (a.get("plate_name") or {}).get("name"),
             "objects": a.get("objects") or {"total": 0, "names": []},
         }
 
