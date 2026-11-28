@@ -2,7 +2,6 @@
    Colors use currentColor / translucent fills so they follow dark themes too. */
 
 .qd-header { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 10px; }
-.qd-file { font-weight: bold; word-break: break-all; }
 
 .qd-grid {
     display: grid;
@@ -21,8 +20,11 @@
 .qd-badge { vertical-align: middle; font-size: 11px; margin-left: 4px; }
 .qd-card-list { margin: 6px 0 0 18px; font-size: 15px; font-weight: bold; line-height: 1.4; word-break: break-word; }
 .qd-field-swaplist { grid-column: span 2; }
-.qd-field-platename { grid-column: 1 / -1; }
-.qd-text-value .qd-card-value { font-size: 18px; word-break: break-word; }
+.qd-field-job { grid-column: span 2; }
+.qd-rows { width: 100%; margin-top: 6px; font-size: 14px; table-layout: auto; border-collapse: collapse; }
+.qd-rows th { text-align: left; font-weight: normal; opacity: 0.75; white-space: nowrap; padding: 3px 12px 3px 0; vertical-align: top; width: 7.5em; min-width: 7.5em; overflow: visible; }
+.qd-rows td { font-weight: bold; padding: 3px 0; word-break: break-word; }
+.qd-rows tr.qd-row-alert td { color: #b94a48; }
 .qd-field-swaplist .qd-card-list { list-style: none; margin-left: 0; font-weight: normal; }
 .qd-field-swaplist .qd-card-list li { padding: 2px 0; }
 .qd-card-list li.qd-swap-done { opacity: 0.5; }

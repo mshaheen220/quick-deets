@@ -21,6 +21,7 @@ Write a ``Collector`` subclass with a unique ``key``, implement ``feed`` and
 results are recomputed. See DEVELOPING.md.
 """
 
+import csv
 import os
 import re
 import time
@@ -29,7 +30,7 @@ from . import plates
 
 #: Bump whenever the shape or meaning of the analysis result changes. Cached
 #: results with a different version are discarded and the file is re-analyzed.
-ANALYZER_VERSION = 3
+ANALYZER_VERSION = 4
 
 _FLOAT = r"[-+]?\d*\.?\d+"
 _M73_RE = re.compile(r"^M73\b(?=.*\bP(?P<p>" + _FLOAT + r"))?(?=.*\bR(?P<r>" + _FLOAT + r"))?", re.I)
@@ -53,6 +54,34 @@ def strip_comment(line):
     """Return the command part of a gcode line (comment and whitespace removed)."""
     i = line.find(";")
     return (line if i < 0 else line[:i]).strip()
+
+
+_PROJECT_SUFFIX_RE = re.compile(r"\s*\([^()]*\.3mf\)\s*$", re.I)
+
+
+def _split_list(value):
+    """Split an Orca per-filament list (``a;b;"c;d"``) honouring double quotes."""
+    if not value:
+        return []
+    return [v.strip() for v in next(csv.reader([value], delimiter=";", quotechar='"'))]
+
+
+def filament_slots(config):
+    """Per-slot filament info from Orca's config footer.
+
+    Returns a list (index = tool/slot number) of ``{"name", "type", "colour"}``.
+    The name is the filament preset name, minus the ``(Project.3mf)`` suffix Orca
+    adds to presets stored inside a project.
+    """
+    names = [_PROJECT_SUFFIX_RE.sub("", n) for n in _split_list(config.get("filament_settings_id"))]
+    types = _split_list(config.get("filament_type"))
+    colours = _split_list(config.get("filament_colour"))
+    count = max(len(names), len(types), len(colours))
+
+    def at(lst, i):
+        return (lst[i] or None) if i < len(lst) else None
+
+    return [{"name": at(names, i), "type": at(types, i), "colour": at(colours, i)} for i in range(count)]
 
 
 class Context:
@@ -248,9 +277,7 @@ class SwapCollector(Collector):
         self._block_open = True
 
     def finish(self, ctx, size):
-        colours = [
-            c.strip() for c in ctx.config.get("filament_colour", "").split(";") if c.strip()
-        ]
+        slots = filament_slots(ctx.config)
         for ev in self.events:
             tool = ev.get("tool")
             if tool is None and ev.get("message"):
@@ -258,7 +285,9 @@ class SwapCollector(Collector):
                 if m:
                     tool = int(m.group(1)) - 1  # Orca's message is 1-based
                     ev["tool"] = tool
-            ev["colour"] = colours[tool] if tool is not None and 0 <= tool < len(colours) else None
+            slot = slots[tool] if tool is not None and 0 <= tool < len(slots) else {}
+            ev["colour"] = slot.get("colour")
+            ev["filament"] = slot.get("name")
         return {
             "events": self.events,
             "total": len(self.events),
@@ -290,6 +319,51 @@ class PlateCollector(Collector):
         info = plates.classify(raw)
         info["source"] = source
         return info
+
+
+class FilamentCollector(Collector):
+    """Which filament slot is loaded where in the file.
+
+    Orca marks the starting slot and every manual change with
+    ``; MANUAL_TOOL_CHANGE T<n>`` (the first one sits just before layer 1);
+    real ``T<n>`` commands count too. ``timeline`` holds the offsets where the
+    loaded slot changes, so the tracker can bisect on the print's file position.
+    If a file has no markers, the first slot in Orca's ``; filament: 1,3`` header
+    is used as the only entry.
+    """
+
+    key = "filaments"
+    _MARKER_RE = re.compile(r";\s*MANUAL_TOOL_CHANGE\s+T(\d+)")
+
+    def __init__(self):
+        self.offsets = []
+        self.tools = []
+
+    def _add(self, offset, tool):
+        if not self.tools or self.tools[-1] != tool:
+            self.offsets.append(offset)
+            self.tools.append(tool)
+
+    def feed(self, line, cmd, offset, ctx):
+        if cmd:
+            m = _T_RE.match(cmd)
+            if m:
+                self._add(offset, int(m.group(1)))
+        elif "MANUAL_TOOL_CHANGE" in line:
+            m = self._MARKER_RE.match(line)
+            if m:
+                self._add(offset, int(m.group(1)))
+
+    def finish(self, ctx, size):
+        if not self.tools:
+            used = [_to_int(x) for x in (ctx.config.get("filament") or "").split(",")]
+            used = [u for u in used if u]
+            if used:
+                self.offsets, self.tools = [0], [used[0] - 1]  # header is 1-based
+        return {
+            "slots": filament_slots(ctx.config),
+            "timeline": {"offsets": self.offsets, "tools": self.tools},
+        }
 
 
 class PlateNameCollector(Collector):
@@ -360,6 +434,7 @@ COLLECTORS = [
     PlateCollector,
     PlateNameCollector,
     ObjectCollector,
+    FilamentCollector,
 ]
 
 

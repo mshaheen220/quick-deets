@@ -77,7 +77,37 @@ class LiveJob:
             "swaps": self._swaps(a, pos, state, octo_time_left),
             "plate": a.get("plate") or {"kind": "none", "label": None, "raw": None, "recognized": False},
             "plate_name": (a.get("plate_name") or {}).get("name"),
+            "filament": self._filament(a, pos, state),
             "objects": a.get("objects") or {"total": 0, "names": []},
+        }
+
+    def _filament(self, a, pos, state):
+        """The filament loaded at ``pos``.
+
+        ``when`` is "first" before printing, "now" while printing, "loading"
+        while the printer waits at a swap (the new filament), "last" when done.
+        """
+        f = a.get("filaments") or {}
+        tl = f.get("timeline") or {}
+        offs, tools = tl.get("offsets") or [], tl.get("tools") or []
+        if not tools:
+            return None
+        if state == "done":
+            i, when = len(tools) - 1, "last"
+        elif state in ("printing", "paused"):
+            i = max(bisect_right(offs, pos or 0) - 1, 0)
+            when = "loading" if self.awaiting_swap else "now"
+        else:
+            i, when = 0, "first"
+        tool = tools[i]
+        slots = f.get("slots") or []
+        slot = slots[tool] if 0 <= tool < len(slots) else {}
+        return {
+            "tool": tool,
+            "name": slot.get("name"),
+            "type": slot.get("type"),
+            "colour": slot.get("colour"),
+            "when": when,
         }
 
     @staticmethod
@@ -164,5 +194,6 @@ def _swap_info(ev):
         "layer": ev.get("layer"),
         "message": ev.get("message"),
         "colour": ev.get("colour"),
+        "filament": ev.get("filament"),
         "kind": ev.get("kind"),
     }

@@ -1,6 +1,5 @@
 <div class="qd-root" aria-live="polite">
     <div class="qd-header">
-        <span class="qd-file" data-bind="text: fileName() || 'No file selected'"></span>
         <span class="label qd-status" data-bind="text: statusText, visible: hasJob, css: 'qd-state-' + state()"></span>
     </div>
 
@@ -11,7 +10,19 @@
     <div class="qd-grid" role="list" data-bind="visible: hasJob, foreach: cards">
         <div role="listitem" data-bind="attr: {class: css, 'aria-label': label + ': ' + value}">
             <div class="qd-card-label"><i data-bind="attr: {class: icon}" aria-hidden="true"></i> <span data-bind="text: label"></span></div>
-            <div class="qd-card-value" data-bind="visible: !list.length">
+            <table class="qd-rows" data-bind="visible: rows.length">
+                <tbody data-bind="foreach: rows">
+                    <tr data-bind="css: cls">
+                        <th scope="row" data-bind="text: label"></th>
+                        <td>
+                            <span class="qd-swatch" aria-hidden="true" data-bind="visible: swatch, style: {backgroundColor: swatch}"></span>
+                            <span data-bind="text: value"></span>
+                            <span class="badge qd-badge" data-bind="visible: badge, text: badge"></span>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <div class="qd-card-value" data-bind="visible: !list.length && !rows.length">
                 <span class="qd-swatch" aria-hidden="true" data-bind="visible: swatch, style: {backgroundColor: swatch}"></span>
                 <span data-bind="text: value"></span>
                 <span class="badge qd-badge" data-bind="visible: badge, text: badge"></span>

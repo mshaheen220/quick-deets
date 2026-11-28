@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "OctoPrint-QuickDeets"
-version = "0.4.0"
+version = "0.5.0"
 description = "At-a-glance print details for OctoPrint: layer, time left, next color swap and build plate."
 authors = [{ name = "Michael Shaheen" }]
 readme = { file = "README.md", content-type = "text/markdown" }

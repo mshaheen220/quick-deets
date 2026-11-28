@@ -102,6 +102,50 @@ def test_objects(analyzed):
     assert o["total"] == sum(c for _, c in exp["objects"])
 
 
+FILAMENT_TIMELINES = {
+    "cat_body_2swaps_smooth.gcode": ["Insignia - White", "Comgrow - Red", "Insignia - White"],
+    "ferrero_bases_4swaps_smooth.gcode": ["3DHoJor - Brown", "GeeeTech - Gold", "3DHoJor - Brown",
+                                          "GeeeTech - Gold", "3DHoJor - Brown"],
+    "elf_hat_2swaps_textured.gcode": ["Insignia - White", "Insignia - Jungle Green", "Insignia - White"],
+    "snowman_nose_single_textured.gcode": ["Deeplee - Orange"],
+    "toy_sack_collar_1swap_smooth.gcode": ["GeeeTech - Gold", "Insignia - Brick Red"],
+    "elf_arms_puck_3objects_textured.gcode": ["Insignia - Jungle Green"],
+}
+
+
+def test_filament_timeline(analyzed):
+    name, r, exp = analyzed
+    f = r["filaments"]
+    names = [f["slots"][t]["name"] for t in f["timeline"]["tools"]]
+    assert names == FILAMENT_TIMELINES[name]
+    assert f["timeline"]["offsets"] == sorted(f["timeline"]["offsets"])
+    # the starting filament is set before the first layer
+    assert f["timeline"]["offsets"][0] < r["layers"]["offsets"][0]
+    # every swap switches to the filament the next timeline entry names
+    assert [e["filament"] for e in r["swaps"]["events"]] == names[1:]
+
+
+def test_filament_slots_parsing():
+    slots = analysis.filament_slots({
+        "filament_settings_id": '"3DHoJor - Brown";"GeeeTech - Gold(Ferrero Rocher Clicker.3mf)";'
+                                '"Odd; name (Spool #31)";',
+        "filament_type": "PLA;PLA;PETG",
+        "filament_colour": "#6c4938;#ae8301;#FFFFFF",
+    })
+    assert [x["name"] for x in slots] == ["3DHoJor - Brown", "GeeeTech - Gold", "Odd; name (Spool #31)", None]
+    assert slots[2] == {"name": "Odd; name (Spool #31)", "type": "PETG", "colour": "#FFFFFF"}
+    assert analysis.filament_slots({}) == []
+
+
+def test_filament_header_fallback_and_t_commands():
+    # no MANUAL_TOOL_CHANGE markers: first slot of the "; filament:" header
+    r = run("; filament: 2,3\n;LAYER_CHANGE\nG1 X1 E1\n")
+    assert r["filaments"]["timeline"] == {"offsets": [0], "tools": [1]}
+    # real T commands, consecutive duplicates collapsed
+    r = run("T1\n;LAYER_CHANGE\nG1 X1 E1\nT1\nT0\n")
+    assert r["filaments"]["timeline"]["tools"] == [1, 0]
+
+
 def test_swaps_sit_between_layer_markers(analyzed):
     name, r, exp = analyzed
     offs = r["layers"]["offsets"]
@@ -271,3 +315,6 @@ def test_all_full_samples_self_consistent():
         assert r["swaps"]["total"] == (r["swaps"]["slicer_total"] or 0), p
         assert r["time"]["m73_offsets"], p
         assert r["plate"]["kind"] != "none", p
+        tools = r["filaments"]["timeline"]["tools"]
+        assert tools and r["filaments"]["slots"][tools[0]]["name"], p
+        assert len(tools) == r["swaps"]["total"] + 1, p

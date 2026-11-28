@@ -89,6 +89,7 @@ Instead, the analysis records the **byte offset** where each interesting line st
 | `SwapCollector` | `swaps` | `M600` and tool-changing `T<n>` events, each with offset, layer, the preceding `M117` message, tool and color |
 | `PlateCollector` | `plate` | `; PLATE_TYPE = …` marker, or else Orca's `curr_bed_type`, classified by `plates.py` |
 | `PlateNameCollector` | `plate_name` | The user-given Orca plate name from a `; PLATE_NAME = {plate_name}` start-gcode line. An empty or unexpanded value counts as no name. |
+| `FilamentCollector` | `filaments` | Per-slot filament name/type/colour from Orca's config (`filament_settings_id` etc., minus the `(Project.3mf)` suffix), and a timeline of which slot is loaded from `; MANUAL_TOOL_CHANGE T<n>` markers and `T<n>` commands. If a file has no markers, the first slot in the `; filament:` header is used. |
 | `ObjectCollector` | `objects` | Names from `; printing object <name> id:<n> copy <n>`, grouped by name with counts (each distinct id+copy is one object) |
 
 `ConfigCollector` runs first. It fills `ctx.config`, which the other collectors read in `finish()`.
@@ -134,6 +135,8 @@ QuickDeets.registerField({
 
 - `tone` is one of `ok`, `info`, `warn`, `alert`, `muted`. It sets the card's colored edge.
 - `swatch` is an optional CSS color shown as a dot.
+- `rows` is an optional array of `{label, value, swatch, badge, cls}`. The tab card shows a small label/value table instead of `value`. The Print card uses this.
+- `tab: false` makes a field sidebar-only. The plate name, plate type and filament fields use it, because on the tab they're rows of the Print card.
 - `list` is an optional array of strings, or of `{text, swatch, cls}` objects for per-row color dots and styling. The tab card shows it as a bulleted list instead of `value`; the sidebar still shows `value`, so keep that a one-line summary. The Objects field uses this.
 - `cls` is an optional extra CSS class.
 - If `render` throws, that card shows "?" instead of breaking the page.

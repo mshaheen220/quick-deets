@@ -72,7 +72,7 @@ def test_swap_countdown_and_progression(cat):
     s = job.snapshot("printing", filepos=line_end(cat, ev1["offset"]))
     assert s["swaps"]["awaiting"] is True
     assert s["swaps"]["current"] == {"layer": 117, "message": "Change to Extruder 1",
-                                     "colour": "#ff0000", "kind": "M600"}
+                                     "colour": "#ff0000", "filament": "Comgrow - Red", "kind": "M600"}
     assert s["swaps"]["remaining"] == 1
     assert s["swaps"]["next"]["layer"] == 132
     assert s["swaps"]["next"]["colour"] == "#FFFFFF"
@@ -165,3 +165,27 @@ def test_four_swap_list_order():
 def test_plate_name_in_snapshot():
     a = analysis.analyze_lines([b"; PLATE_NAME = sack collar - white rope\n"])
     assert tracker.LiveJob("x.gcode", analysis=a).snapshot("idle")["plate_name"] == "sack collar - white rope"
+
+
+def test_filament_through_a_print(cat):
+    job = tracker.LiveJob("cat.gcode", analysis=cat)
+    ev1, ev2 = cat["swaps"]["events"]
+
+    def fil(**kw):
+        f = job.snapshot(**kw)["filament"]
+        return f["name"], f["colour"], f["when"]
+
+    assert fil(state="idle") == ("Insignia - White", "#FFFFFF", "first")
+    assert job.snapshot("idle")["filament"]["type"] == "PLA"
+    assert fil(state="printing", filepos=cat["layers"]["offsets"][50]) == ("Insignia - White", "#FFFFFF", "now")
+    job.on_swap_sent()
+    assert fil(state="paused", filepos=line_end(cat, ev1["offset"]) + 40) == ("Comgrow - Red", "#ff0000", "loading")
+    job.on_motion_sent()
+    assert fil(state="printing", filepos=line_end(cat, ev1["offset"]) + 400) == ("Comgrow - Red", "#ff0000", "now")
+    assert fil(state="printing", filepos=line_end(cat, ev2["offset"]) + 400) == ("Insignia - White", "#FFFFFF", "now")
+    assert fil(state="done") == ("Insignia - White", "#FFFFFF", "last")
+
+
+def test_no_filament_info():
+    s = tracker.LiveJob("x.gcode", analysis=analysis.analyze_lines([b"G1 X1 E1\n"])).snapshot("idle")
+    assert s["filament"] is None

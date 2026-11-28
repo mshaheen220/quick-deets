@@ -4,13 +4,16 @@ QuickDeets adds a **QuickDeets** tab and a compact sidebar panel to OctoPrint. T
 
 | Field | What it shows |
 |---|---|
-| **Plate** | The plate's name as you set it in OrcaSlicer (*Edit Plate Name*), e.g. `sack collar - white rope, wood from 3.56 (layer 23)`. Needs the `PLATE_NAME` start G-code line below. Hidden when the file has no name. |
+| **Print** | The file name, the plate name you set in OrcaSlicer (*Edit Plate Name*), the plate type (**Smooth**, **Textured** or **CryoGrip**) and the filament. Before printing, the filament row shows the first filament. During a print it shows the filament loaded now, and **Load now** with the new filament while the printer waits at a swap. The plate name needs the `PLATE_NAME` start G-code line below. |
+| **Objects** | The objects on the plate, by name. Several objects with the same name are shown once with a count, e.g. `sack collar (2)` |
 | **Layer** | Current layer of total layers, plus the current Z height |
 | **Time left** | Time remaining for the whole print. Uses the slicer's own estimate (`M73` lines) when the file has them, otherwise OctoPrint's estimate. |
-| **Next color swap** | Countdown to the next filament change (`M600`, or a tool-changing `T` command), the layer it happens on, the color to load, and how many swaps are left. Shows **Swap now** while the printer is waiting for filament. |
-| **Color swaps** | Every color change in the file, in order: the color, the layer, your swap message, and when it happens. Before printing, times count from the start of the print. During a print, they count down from now, finished swaps get a ✓, and the one the printer is waiting on is marked **now**. Hidden for single-color prints. |
-| **Build plate** | Which plate the gcode was sliced for: **Smooth**, **Textured** or **CryoGrip** |
-| **Objects** | The objects on the plate, by name. Several objects with the same name are shown once with a count, e.g. `sack collar (2)` |
+| **Next color swap** | Countdown to the next filament change (`M600`, or a tool-changing `T` command), the layer it happens on, the filament to load, and how many swaps are left. Shows **Swap now** while the printer is waiting for filament. |
+| **Color swaps** | Every filament change in the file, in order: the color, the layer, the filament name, and when it happens. Before printing, times count from the start of the print. During a print, they count down from now, finished swaps get a ✓, and the one the printer is waiting on is marked **now**. Hidden for single-color prints. |
+
+The sidebar panel shows the same information as short rows.
+
+Filament names are the filament preset names from your Orca project. Orca numbers the filaments in a project as slots 1, 2, 3…, and its default color-change message, "Change to Extruder 2", just means "filament slot 2". QuickDeets shows the filament's name instead. Messages you write yourself in the color-change G-code are still shown.
 
 Before you print, the dashboard shows the whole file: total layers, total time, the number of swaps and the plate. This is useful for checking that the right plate is on the printer. While printing, it updates live.
 
@@ -44,8 +47,8 @@ In OrcaSlicer, open your printer profile and go to *Printer settings → Machine
 
 Despite its name, the machine start G-code isn't run when the printer starts up. Orca copies it into the top of every gcode file it exports, filling in the placeholders for the plate being sliced. For example, Orca writes `; PLATE_TYPE = Textured PEI Plate` and `; PLATE_NAME = sack collar - white rope`. Lines starting with `;` are comments, so the printer ignores them.
 
-- `PLATE_TYPE` is the bed type from the plate's *Plate type* setting. It's used for the **Build plate** card.
-- `PLATE_NAME` is the name you gave the plate with *Edit Plate Name*. It's used for the **Plate** card. Plates you haven't named leave it empty, and the card is hidden.
+- `PLATE_TYPE` is the bed type from the plate's *Plate type* setting. It's used for the plate type row of the **Print** card.
+- `PLATE_NAME` is the name you gave the plate with *Edit Plate Name*. It's used for the plate name row of the **Print** card. Plates you haven't named leave it empty, and the row is hidden.
 
 If you use several printer profiles, add the lines to each one you slice with.
 

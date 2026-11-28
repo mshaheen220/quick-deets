@@ -42,17 +42,53 @@
      * @param {string} f.label     card title
      * @param {string} f.icon      Font Awesome 6 classes, e.g. "fa-solid fa-layer-group"
      * @param {number} [f.order]   sort order (lower first), default 100
-     * @param {boolean} [f.sidebar] also show in the compact sidebar panel
+     * @param {boolean} [f.sidebar] show in the compact sidebar panel (default false)
+     * @param {boolean} [f.tab]     show as a card on the tab (default true)
      * @param {function} f.render  (snapshot) => {value, sub?, badge?, tone?, swatch?, list?} or null to hide
      *        list: array of strings or {text, swatch?, cls?}; the tab card shows them as a list
      *              instead of `value` (the sidebar still shows `value`, so keep it a short summary)
+     *        rows: array of {label, value, swatch?, badge?, cls?}; the tab card shows a small
+     *              label/value table instead of `value`
      *        tone: "ok" | "warn" | "alert" | "muted" | "info"
      */
     function registerField(f) {
         fields = fields.filter(function (x) { return x.id !== f.id; });
-        fields.push(Object.assign({ order: 100, sidebar: false }, f));
+        fields.push(Object.assign({ order: 100, sidebar: false, tab: true }, f));
         fields.sort(function (a, b) { return a.order - b.order; });
         if (QuickDeets._vm) QuickDeets._vm.refreshFields();
+    }
+
+    function plateInfo(s) {
+        var p = s.plate || {};
+        if (p.kind === "none") return { value: "Unknown", sub: "no plate info in file", tone: "muted" };
+        if (!p.recognized) return { value: p.raw, badge: "unrecognized", tone: "warn" };
+        return { value: p.label, sub: p.source === "marker" ? "from PLATE_TYPE" : "from slicer config", cls: "qd-plate-" + p.kind };
+    }
+
+    var FILAMENT_LABEL = { first: "First filament", now: "Filament", loading: "Load now", last: "Last filament" };
+
+    function filamentInfo(s) {
+        var f = s.filament;
+        if (!f) return null;
+        return {
+            label: FILAMENT_LABEL[f.when] || "Filament",
+            value: f.name || ("Slot " + (f.tool + 1)),
+            swatch: f.colour,
+            badge: f.type || "",
+            cls: f.when === "loading" ? "qd-row-alert" : ""
+        };
+    }
+
+    // Orca's default change-filament message ("Change to Extruder N") just names the
+    // filament slot; on a single-extruder printer the filament name says it better.
+    var GENERIC_SWAP_MSG = /^change to extruder \d+$/i;
+
+    /** Text parts describing a swap: filament name, plus the M117 message if it's custom. */
+    function swapParts(e) {
+        var parts = [];
+        if (e.filament) parts.push(e.filament);
+        if (e.message && !(e.filament && GENERIC_SWAP_MSG.test(e.message))) parts.push(e.message);
+        return parts;
     }
 
     var QuickDeets = (global.QuickDeets = global.QuickDeets || {});
@@ -65,11 +101,12 @@
         id: "platename",
         label: "Plate",
         icon: "fa-solid fa-tag",
-        order: 5,
+        order: 2,
         sidebar: true,
+        tab: false, // part of the Print card on the tab
         render: function (s) {
             // only shown when the file carries "; PLATE_NAME = {plate_name}"
-            return s.plate_name ? { value: s.plate_name, cls: "qd-text-value" } : null;
+            return s.plate_name ? { value: s.plate_name } : null;
         }
     });
 
@@ -117,7 +154,7 @@
                 var c = w.current || {};
                 return {
                     value: "Swap now",
-                    sub: "printer waiting for filament" + (c.message ? " · " + c.message : ""),
+                    sub: ["printer waiting for filament"].concat(swapParts(c).map(function (t, i) { return i ? t : "load " + t; })).join(" · "),
                     swatch: c.colour,
                     badge: w.remaining ? w.remaining + " more after this" : "last swap",
                     tone: "alert"
@@ -127,7 +164,7 @@
             var n = w.next,
                 bits = [];
             if (n.layer) bits.push("layer " + n.layer);
-            if (n.message) bits.push(n.message);
+            bits = bits.concat(swapParts(n));
             return {
                 value: fmtDuration(n.in_s),
                 sub: bits.join(" · "),
@@ -159,7 +196,7 @@
                     else if (e.in_s === null || e.in_s === undefined) when = "";
                     else when = (idle ? "at " : "in ") + fmtDuration(e.in_s) + (e.source === "approx" ? " (approx)" : "");
                     var bits = ["Layer " + e.layer];
-                    if (e.message) bits.push(e.message);
+                    bits = bits.concat(swapParts(e));
                     if (when) bits.push(when);
                     return {
                         text: (e.status === "done" ? "✓ " : "") + bits.join(" · "),
@@ -172,21 +209,42 @@
     });
 
     registerField({
-        id: "plate",
-        label: "Build plate",
-        icon: "fa-solid fa-border-all",
-        order: 40,
-        sidebar: true,
+        id: "job",
+        label: "Print",
+        icon: "fa-solid fa-file-lines",
+        order: 1,
+        sidebar: false,
         render: function (s) {
-            var p = s.plate || {};
-            if (p.kind === "none") return { value: "Unknown", sub: "no plate info in file", tone: "muted" };
-            if (!p.recognized) return { value: p.raw, badge: "unrecognized", tone: "warn" };
-            return {
-                value: p.label,
-                sub: p.source === "marker" ? "from PLATE_TYPE" : "from slicer config",
-                tone: "info",
-                cls: "qd-plate-" + p.kind
-            };
+            var rows = [{ label: "File", value: (s.file || {}).name }];
+            if (s.plate_name) rows.push({ label: "Plate", value: s.plate_name });
+            var p = plateInfo(s);
+            rows.push({ label: "Plate type", value: p.value, badge: p.badge, cls: p.cls });
+            var f = filamentInfo(s);
+            if (f) rows.push(f);
+            return { value: (s.file || {}).name, rows: rows };
+        }
+    });
+
+    registerField({
+        id: "plate",
+        label: "Plate type",
+        icon: "fa-solid fa-border-all",
+        order: 3,
+        sidebar: true,
+        tab: false, // part of the Print card on the tab
+        render: plateInfo
+    });
+
+    registerField({
+        id: "filament",
+        label: "Filament",
+        icon: "fa-solid fa-circle-half-stroke",
+        order: 4,
+        sidebar: true,
+        tab: false, // part of the Print card on the tab
+        render: function (s) {
+            var f = filamentInfo(s);
+            return f ? { value: f.value, swatch: f.swatch, tone: f.cls ? "alert" : undefined } : null;
         }
     });
 
@@ -194,7 +252,7 @@
         id: "objects",
         label: "Objects",
         icon: "fa-solid fa-cubes",
-        order: 50,
+        order: 6,
         sidebar: true,
         render: function (s) {
             var o = s.objects || {};
@@ -225,10 +283,6 @@
 
         self.state = ko.pureComputed(function () { return self.snapshot().state || "none"; });
         self.hasJob = ko.pureComputed(function () { return self.state() !== "none"; });
-        self.fileName = ko.pureComputed(function () {
-            var f = self.snapshot().file;
-            return f ? f.name : "";
-        });
         self.statusText = ko.pureComputed(function () {
             var s = self.snapshot();
             if (s.analysis_status === "pending") return "Analyzing gcode…";
@@ -241,7 +295,7 @@
             self.fieldVersion();
             var snap = self.snapshot();
             return fields
-                .filter(function (f) { return !sidebarOnly || f.sidebar; })
+                .filter(function (f) { return sidebarOnly ? f.sidebar : f.tab !== false; })
                 .map(function (f) {
                     var r = null;
                     try {
@@ -259,6 +313,15 @@
                         sub: r.sub || "",
                         badge: r.badge || "",
                         swatch: r.swatch || "",
+                        rows: (r.rows || []).map(function (row) {
+                            return {
+                                label: row.label,
+                                value: row.value === undefined || row.value === null ? "–" : String(row.value),
+                                swatch: row.swatch || "",
+                                badge: row.badge || "",
+                                cls: row.cls || ""
+                            };
+                        }),
                         list: (r.list || []).map(function (item) {
                             return typeof item === "string"
                                 ? { text: item, swatch: "", cls: "" }
