@@ -1,7 +1,6 @@
 <div class="qd-root" aria-live="polite">
-    <div class="qd-header">
-        <span class="label qd-status" data-bind="text: statusText, visible: hasJob, css: 'qd-state-' + state()"></span>
-    </div>
+    <!-- only while analyzing / on errors; print state is in OctoPrint's State panel -->
+    <div class="qd-notice muted" data-bind="text: statusText, visible: hasJob() && snapshot().analysis_status !== 'ready'"></div>
 
     <div class="qd-empty muted" data-bind="visible: !hasJob()">
         Select or upload a gcode file to see its details.

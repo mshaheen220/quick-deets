@@ -1,7 +1,7 @@
 /* QuickDeets - small layout layer on top of OctoPrint's Bootstrap 2 theme.
    Colors use currentColor / translucent fills so they follow dark themes too. */
 
-.qd-header { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 10px; }
+.qd-notice { margin-bottom: 8px; font-size: 12px; }
 
 .qd-grid {
     display: grid;
@@ -44,9 +44,6 @@
 .qd-plate-smooth   { border-left-color: #3a87ad; }
 .qd-plate-cryogrip { border-left-color: #2fa4c7; }
 
-.qd-state-printing { background-color: #468847; }
-.qd-state-paused   { background-color: #f89406; }
-.qd-state-done     { background-color: #3a87ad; }
 
 .qd-footer { display: flex; justify-content: space-between; align-items: center; margin-top: 12px; font-size: 11px; }
 .qd-footer .qd-version { margin-left: auto; }

@@ -288,7 +288,7 @@
             if (s.analysis_status === "pending") return "Analyzing gcode…";
             if (s.analysis_status === "error") return "Analysis failed – see octoprint.log";
             if (s.analysis_status === "unavailable") return "Printer-side file: only OctoPrint's estimate is available";
-            return { idle: "Selected", printing: "Printing", paused: "Paused", done: "Finished" }[s.state] || "";
+            return "";
         });
 
         function build(sidebarOnly) {
